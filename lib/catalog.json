@@ -1,0 +1,149 @@
+[
+  {
+    "name": "Jaap Sahib",
+    "title": "ਜਾਪੁ ਸਾਹਿਬ",
+    "slug": "jaap-sahib",
+    "start": 1,
+    "end": 34
+  },
+  {
+    "name": "Akal Ustat",
+    "title": "ਅਕਾਲ ਉਸਤਤਿ",
+    "slug": "akal-ustat",
+    "start": 35,
+    "end": 79
+  },
+  {
+    "name": "Bachittar Natak",
+    "title": "ਬਚਿਤ੍ਰ ਨਾਟਕ",
+    "slug": "bachittar-natak",
+    "start": 80,
+    "end": 161
+  },
+  {
+    "name": "Chandi Charitar I",
+    "title": "ਚੰਡੀ ਚਰਿਤ੍ਰ ਉਕਤਿ ਬਿਲਾਸ",
+    "slug": "chandi-charitar-i",
+    "start": 162,
+    "end": 197
+  },
+  {
+    "name": "Chandi Charitar II",
+    "title": "ਚੰਡੀ ਚਰਿਤ੍ਰ ਦੂਜਾ",
+    "slug": "chandi-charitar-ii",
+    "start": 198,
+    "end": 243
+  },
+  {
+    "name": "Chandi Di Vaar",
+    "title": "ਵਾਰ ਸ੍ਰੀ ਭਗਉਤੀ ਜੀ ਕੀ",
+    "slug": "chandi-di-vaar",
+    "start": 244,
+    "end": 258
+  },
+  {
+    "name": "Gian Prabodh",
+    "title": "ਗਿਆਨ ਪ੍ਰਬੋਧ",
+    "slug": "gian-prabodh",
+    "start": 259,
+    "end": 317
+  },
+  {
+    "name": "Chaubis Avtar",
+    "title": "ਚੌਬੀਸ ਅਵਤਾਰ",
+    "slug": "chaubis-avtar",
+    "start": 318,
+    "end": 1095
+  },
+  {
+    "name": "Brahma Avtar",
+    "title": "ਬ੍ਰਹਮਾ ਅਵਤਾਰ",
+    "slug": "brahma-avtar",
+    "start": 1095,
+    "end": 1156
+  },
+  {
+    "name": "Rudra Avtar",
+    "title": "ਰੁਦ੍ਰ ਅਵਤਾਰ",
+    "slug": "rudra-avtar",
+    "start": 1156,
+    "end": 1316
+  },
+  {
+    "name": "Shabad Hazare Patshahi 10",
+    "title": "ਸ਼ਬਦ ਹਜ਼ਾਰੇ ਪਾਤਸ਼ਾਹੀ ੧੦",
+    "slug": "shabad-hazare-patshahi-10",
+    "start": 1317,
+    "end": 1321
+  },
+  {
+    "name": "33 Savaiye",
+    "title": "੩੩ ਸਵੱਯੇ",
+    "slug": "33-savaiye",
+    "start": 1321,
+    "end": 1326
+  },
+  {
+    "name": "Khalsa Mahima",
+    "title": "ਖ਼ਾਲਸਾ ਮਹਿਮਾ",
+    "slug": "khalsa-mahima",
+    "start": 1326,
+    "end": 1327
+  },
+  {
+    "name": "Shastar Naam Mala",
+    "title": "ਸ਼ਸਤ੍ਰ ਨਾਮ ਮਾਲਾ",
+    "slug": "shastar-naam-mala",
+    "start": 1327,
+    "end": 1496
+  },
+  {
+    "name": "Charitropakhyan",
+    "title": "ਚਰਿਤ੍ਰੋਪਾਖਿਆਨ",
+    "slug": "charitropakhyan",
+    "start": 1496,
+    "end": 2747
+  },
+  {
+    "name": "Zafarnama",
+    "title": "ਜ਼ਫ਼ਰਨਾਮਾ",
+    "slug": "zafarnama",
+    "start": 2748,
+    "end": 2757
+  },
+  {
+    "name": "Hikayats",
+    "title": "ਹਿਕਾਇਤਾਂ",
+    "slug": "hikayats",
+    "start": 2758,
+    "end": 2820
+  },
+  {
+    "name": "Tav Prasad Savaiye",
+    "title": "ਤ੍ਵ ਪ੍ਰਸਾਦਿ ਸਵੱਯੇ",
+    "slug": "tav-prasad-savaiye",
+    "start": 38,
+    "end": 40
+  },
+  {
+    "name": "Benti Chaupai",
+    "title": "ਬੇਨਤੀ ਚੌਪਈ",
+    "slug": "benti-chaupai",
+    "start": 2743,
+    "end": 2747
+  },
+  {
+    "name": "Ram Avtar",
+    "title": "ਰਾਮ ਅਵਤਾਰ",
+    "slug": "ram-avtar",
+    "start": 393,
+    "end": 547
+  },
+  {
+    "name": "Krishna Avtar",
+    "title": "ਕ੍ਰਿਸਨ ਅਵਤਾਰ",
+    "slug": "krishna-avtar",
+    "start": 547,
+    "end": 992
+  }
+]

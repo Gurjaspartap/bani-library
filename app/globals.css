@@ -1,0 +1,36 @@
+﻿@import "tailwindcss";
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f2eb; color: #243b39; font-family: Arial, Helvetica, sans-serif; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button:focus-visible, input:focus-visible { outline: 3px solid #b8792e; outline-offset: 4px; }
+.reader-shell { max-width: 1050px; width: 100%; margin: auto; padding: 48px 24px; }
+.eyebrow { font-size: 11px; letter-spacing: .22em; font-weight: 700; color: #926c37; }
+h1 { font-family: Georgia, serif; font-size: clamp(36px, 6vw, 60px); font-weight: 400; letter-spacing: -.04em; margin: 16px 0; }
+header > p:last-child { color: #677470; line-height: 1.7; }
+.setup { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; padding: 28px 0; margin-top: 24px; border-block: 1px solid #dcded3; }
+.setup label { display: flex; flex-direction: column; gap: 12px; font-weight: 600; font-size: 13px; min-width: 0; }
+.setup input { width: 100%; font-weight: 400; }
+.setup input:not([type=file]) { padding: 10px; border: 1px solid #c8cec2; border-radius: 6px; background: #fffdf8; }
+small { font-size: 12px; font-weight: 400; color: #69736d; line-height: 1.5; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; margin: 24px 0; font-size: 13px; }
+.toolbar button { border: 1px solid #315b50; background: #315b50; color: #fff; padding: 11px 18px; border-radius: 6px; }
+.paper { background: #fffdf8; border: 1px solid #e0dfd4; border-radius: 12px; padding: 32px clamp(16px, 5vw, 64px); }
+.paper h2 { text-align: center; font-family: Georgia, serif; font-size: 24px; padding-bottom: 24px; border-bottom: 1px solid #ece9e0; }
+.empty { text-align: center; padding: 70px 16px; }
+.empty > span { font-size: 52px; color: #a27b41; }
+.empty h3 { font: 26px Georgia, serif; margin: 20px 0; }
+.paper ol { list-style: none; padding: 0; }
+.paper li { scroll-margin-block: 100px; border-radius: 8px; border-left: 3px solid transparent; }
+.paper li.current { background: #e8eee4; border-left-color: #42674f; }
+.paper button { width: 100%; text-align: start; padding: 18px; background: transparent; border: 0; border-radius: 8px; color: inherit; }
+.paper button[aria-pressed=true] { box-shadow: inset 0 0 0 1px #b8c6af; }
+.paper small { display: block; margin-bottom: 10px; }
+.paper button span { display: block; font-family: "Nirmala UI", "Raavi", sans-serif; font-size: 30px; line-height: 1.9; overflow-wrap: anywhere; }
+.player { margin-top: 24px; border-radius: 12px; background: #e8e9de; padding: 22px; }
+.player audio { display: block; width: 100%; }
+.player p { font-size: 13px; line-height: 1.6; }
+@media (max-width: 700px) { .reader-shell { padding: 30px 16px; } .setup { grid-template-columns: 1fr; } }
+
