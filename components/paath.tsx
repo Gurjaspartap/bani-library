@@ -1,5 +1,6 @@
 "use client";
 
+import {LineNote,useReaderMode} from "./reader-modes";
 import ReadingTheme from "@/components/ReadingTheme";
 import Link from "next/link";
 import {retime, type Marks} from "@/lib/retime";
@@ -51,7 +52,11 @@ export default function Paath({title, name, voice, sources, lines:original, word
   const [browsing, setBrowsing] = useState(false);
   const [index, select] = useState(0);
   const [follow, setFollow] = useState(true);
-  const [english, translate] = useState(true);
+  const {mode,controls,attrs}=useReaderMode(next=>{
+    if(next==="plain")audio.current?.pause();
+    if(next!=="inline")setSyncing(false);
+  });
+  const english=mode==="inline";
   const [playing, setPlaying] = useState(false);
   const [error, report] = useState("");
   function saveMarks(next: Marks) {
@@ -75,10 +80,11 @@ export default function Paath({title, name, voice, sources, lines:original, word
     .filter(token => Object.hasOwn(contextual, token)))], [lines,index,contextual]);
   useEffect(() => {
     const box = panel.current;
-    if (!box) return;
+    if (!box || mode==="side") return;
     const current = box.querySelector<HTMLElement>("[aria-current]");
     box.scrollTop = current ? Math.max(0,current.offsetTop - box.clientHeight / 2) : 0;
-  }, [index, activeWord, showWords]);
+  }, [index, activeWord, showWords, mode]);
+  useEffect(()=>{if(mode==="side" && panel.current)panel.current.scrollTop=0;},[index,mode]);
   const first = lines.findIndex(line => line.start !== null);
   const options = useMemo(()=>lines.map((line,i) => line.verse !== lines[i-1]?.verse &&
     <option key={i} value={line.verse}>{verses ? "Verse" : "Line"} {line.verse}</option>),[lines,verses]);
@@ -149,14 +155,14 @@ export default function Paath({title, name, voice, sources, lines:original, word
     const list = paper.current!;
     const row = list.children[index] as HTMLElement;
     row.setAttribute("aria-current", "true");
-    if (follow && !browsing) {
+    if (mode!=="plain" && follow && !browsing) {
       const top = row.offsetTop + row.offsetHeight / 2 - list.clientHeight * .43;
       const smooth = Math.abs(top - list.scrollTop) < list.clientHeight * 1.6 &&
         !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       list.scrollTo({top, behavior: smooth ? "smooth" : "instant"});
     }
     return () => row.removeAttribute("aria-current");
-  }, [index, follow, english, browsing, showWords, drafts]);
+  }, [index, follow, mode, browsing, showWords, drafts]);
 
   function jump(i: number, resume = playing) {
     const media = audio.current!;
@@ -192,7 +198,6 @@ export default function Paath({title, name, voice, sources, lines:original, word
   }
 
   // Keep the text tree stable while the playback controls update.
-  const translated=useMemo(()=>drafts ? lines.filter(line=>meaning(drafts,line.text)).length : 0,[lines,drafts]);
   const rows = useMemo(() => lines.map((line, i) => {
     const translation=line.english ?? (drafts && meaning(drafts,line.text));
     return <section key={i} data-line={i}>
@@ -200,15 +205,15 @@ export default function Paath({title, name, voice, sources, lines:original, word
         {line.start !== null && <button className="stamp" aria-label={`Play from line ${i+1}`}>▶ {clock(line.start)}</button>}
         <button type="button" className="flag-line" data-flag-line={"Line "+(i+1)+(line.start===null?"":" · "+clock(line.start))} aria-label={"Flag issue on line "+(i+1)}>⚑ Flag</button>
       </small>
-      <button lang="pa" data-line={i}>
+      {mode==="plain" ? <div lang="pa">{line.text}</div> : <button lang="pa" data-line={i}>
         {line.text.split(/\s+/).map((token, j) =>
           <span key={j} data-word={(line.tokenIndexes?.includes(j) ?? Object.hasOwn(glossary,token)) ? token : undefined}>{token} </span>)}
-      </button>
+      </button>}
       {translation && <p lang="en">{translation}</p>}
     </section>;
-  }), [lines, glossary, verses, drafts]);
+  }), [lines, glossary, verses, drafts, mode]);
 
-  return <main className="paath">
+  return <main className="paath" {...attrs}>
     <header>
       <Link href="/" aria-label="Bani library"><BookOpen aria-hidden="true" /> Library</Link>
       <strong lang="pa">{title}</strong>
@@ -216,19 +221,17 @@ export default function Paath({title, name, voice, sources, lines:original, word
       {textLink ? <Link href={textLink}>Full text</Link> : <Link href="/import"><Plus size={16}/> Add bani</Link>}
     <ReadingTheme/>
     </header>
+    <div className="reader-head">
+    {controls}
     <nav>
       {parts}
       <select aria-label={verses ? "Jump to verse" : "Jump to line"} value={lines[index].verse}
         onChange={e => jump(lines.findIndex(l => l.verse === Number(e.target.value)))}>
         {options}
       </select>
-      {(verses || drafts) && <button aria-pressed={english} onClick={() => translate(!english)}>
-        {verses ? "English" : "English · Study notes"}
-        {drafts && translated<lines.length && ` (${translated}/${lines.length})`}
-      </button>}
-      {words && <button aria-pressed={lyrics} onClick={() => {setLyrics(!lyrics); define("");}}>Lyrics</button>}
+      {english && words && <button aria-pressed={lyrics} onClick={() => {setLyrics(!lyrics); define("");}}>Lyrics</button>}
       <button aria-pressed={follow} onClick={() => {setBrowsing(false); setFollow(!follow);}}>Auto-scroll</button>
-      {!verses && <button aria-pressed={syncing} onClick={()=>{
+      {english && !verses && <button aria-pressed={syncing} onClick={()=>{
         audio.current?.pause();
         setSyncing(!syncing);
         report("");
@@ -237,14 +240,14 @@ export default function Paath({title, name, voice, sources, lines:original, word
       {adjust && <button onClick={()=>saveMarks({})}>Reset sync</button>}
       <button className="words-toggle" aria-expanded={showWords} aria-controls="meanings"
         onClick={() => toggleWords(!showWords)}>Glossary</button>
-    </nav>
-    <div className={showWords ? "reading-area expanded" : "reading-area"}>
+    </nav></div>
+    <div className={mode==="side" || showWords ? "reading-area expanded" : "reading-area"}>
     <div ref={paper} className={english ? "verses" : "verses original"}
       onWheel={explore} onTouchMove={explore}
       onKeyDown={e => {if (["PageDown","PageUp","Home","End","ArrowUp","ArrowDown"].includes(e.key)) explore();}}
       onClick={e => {
         const target = e.target as HTMLElement;
-        if(target.closest("[data-flag-line]"))return;
+        if(mode==="plain" || target.closest("[data-flag-line]"))return;
         const row = target.closest("section");
         if (!row) return;
         const i = Number(row.dataset.line);
@@ -262,6 +265,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
           saveMarks(next);
           return;
         }
+        if(mode==="side" && !target.closest(".stamp")){jump(i);return;}
         const word = target.dataset.word;
         if (i >= first && (lyrics || target.closest(".stamp"))) jump(i, true);
         else if (word && (Object.hasOwn(glossary,word) || (wordLines?.includes(lines[i].text) && studyWords?.[word]))) {
@@ -269,7 +273,8 @@ export default function Paath({title, name, voice, sources, lines:original, word
           define(word);
         } else jump(i);
       }}>{rows}</div>
-    <aside ref={panel} id="meanings" aria-label="Word meanings">
+    <aside ref={panel} id="meanings" aria-label={mode==="side"?"Line and word meanings":"Word meanings"}>
+      {mode==="side" && <LineNote n={index+1} line={lines[index].text} note={lines[index].english ?? (drafts && meaning(drafts,lines[index].text))}/>}
       <div className="glossary-heading">
         <h2>Word meanings</h2>
         <small>Line {index + 1} of {lines.length}</small>
