@@ -6,7 +6,7 @@ import type {Bani} from "@/lib/library";
 import Paath from "./paath";
 import {useEnglish} from "./use-english";
 
-type Track = {id:number; audio:string; data:string; duration:number};
+type Track = {id:number; audio:string; data:string; duration:number; voice?:string};
 type Cue = {text:string; start:number; end:number; tokenIndexes:number[]; words:number[]};
 type Playback = {
   tracks:Track[]; glossary:Record<string,string>; part:number;
@@ -43,7 +43,7 @@ export default function TrackReader({item,base}:{item:Bani;base:string}) {
   </div></main>;
   const track=data.tracks[part];
   return <Paath key={part} title={item.title} name={item.name}
-    voice={(track.id===0?"Baba Bhag Singh":"Kabaal Singh")+" · Estimated word timing"}
+    voice={(track.voice ?? (track.id===0?"Baba Bhag Singh":"Kabaal Singh"))+" · Estimated word timing"}
     textLink={"/read/"+item.slug} glossary={data.glossary} studyWords={drafts?.words} wordLines={drafts?.wordLines}
     sources={[(track.audio.startsWith("banis/")?"/":base)+track.audio]}
     lines={data.lines} words={data.words} drafts={drafts?.lines} references={drafts?.sources}

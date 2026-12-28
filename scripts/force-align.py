@@ -6,7 +6,7 @@ import numpy as np
 import torch, torchaudio, uroman
 
 work=Path("generated/alignment")
-work.mkdir(exist_ok=True)
+work.mkdir(parents=True,exist_ok=True)
 read=lambda p: json.loads(Path(p).read_text(encoding="utf8"))
 roman=uroman.Uroman()
 bundle=torchaudio.pipelines.MMS_FA
@@ -52,19 +52,22 @@ def spell(word):
     return re.sub("[^a-z]", "", roman.romanize_string(word,lcode="pan").lower())
 
 @torch.inference_mode()
-def acoustic(path):
+def acoustic(path,cache=None):
     global model
-    cache=work/(path.stem+".npy")
+    cache=cache or work/(path.stem+".npy")
     if cache.exists(): return np.load(cache)
-    if model is None: model=bundle.get_model(with_star=False).eval().half().cuda()
-    raw=subprocess.check_output(["ffmpeg","-v","error","-i",str(path),"-ac","1","-ar","16000","-f","s16le","-"])
+    if model is None:
+        model=bundle.get_model(with_star=False).eval()
+        if torch.cuda.is_available(): model=model.half().cuda()
+    param=next(model.parameters())
+    raw=subprocess.check_output(["ffmpeg","-nostdin","-v","error","-protocol_whitelist","file,pipe","-i",str(path),"-ac","1","-ar","16000","-f","s16le","-"])
     audio=np.frombuffer(raw,dtype="<i2")
     out=[]
     # Twenty seconds of central audio with two seconds of overlapping context.
     for pos in range(0,len(audio),320000):
         start=max(0,pos-32000)
-        x=torch.from_numpy(audio[start:pos+352000].astype("float32")/32768).cuda()
-        scores=model(x[None].half())[0][0].float().cpu().numpy()
+        x=torch.from_numpy(audio[start:pos+352000].astype("float32")/32768).to(param)
+        scores=model(x[None])[0][0].float().cpu().numpy()
         skip=(pos-start)//320
         out.append(scores[skip:skip+1000])
     scores=np.concatenate(out)
@@ -117,31 +120,11 @@ def run(folder,track):
     if saved.exists() and dest.read_bytes()==saved.read_bytes() and "--openings" not in sys.argv: return
     print("Processing",folder.name,dest.name,flush=True)
     rows=transcript(read(backup if backup.exists() else dest),track["id"])
-    chars=""
-    groups=[]
-    for row in rows:
-        tokens=row["text"].split()
-        offsets=[]
-        for j in row["tokenIndexes"]:
-            offsets.append(len(chars))
-            chars+=spell(tokens[j]) or "a"
-        groups.append(offsets)
     scores=acoustic(Path("public")/track["audio"])
     if abs(len(scores)/50-track["duration"])>1: raise ValueError("duration mismatch")
-    times,confidence=match(scores,chars)
     old=np.array([r["start"] for r in rows])
-    for row,offsets in zip(rows,groups):
-        if not offsets: raise ValueError("empty line")
-        row["words"]=[int(times[j])*2 for j in offsets]
-        row["start"]=row["words"][0]/100
-    # The gap before this recitation confuses the first consonant.
-    if track["id"]==0 and rows[0]["words"][1]>642:
-        rows[0]["start"]=6.42
-        rows[0]["words"][0]=642
-    for i,row in enumerate(rows):
-        row["end"]=rows[i+1]["start"] if i+1<len(rows) else track["duration"]
+    quality=align_rows(rows,scores,track["duration"],track["id"])
     error=np.abs(old-[r["start"] for r in rows])
-    quality=float(np.mean(confidence>-3))
     print(folder.name,dest.name,"matched",round(quality,3),"shift",np.percentile(error,[50,95,100]),flush=True)
     saved.parent.mkdir(exist_ok=True)
     saved.write_text(json.dumps(rows,ensure_ascii=False),encoding="utf8")
@@ -155,21 +138,46 @@ def run(folder,track):
         os.replace(tmp,dest)
         print("Applied",dest,flush=True)
 
-jobs=[]
-for item in read("lib/catalog.json"):
-    if item["slug"]=="jaap-sahib": continue
-    folder=Path("public/banis")/item["slug"]
-    for track in read(folder/"manifest.json")["tracks"]:
-        jobs.append((folder,track))
-for folder,track in sorted(jobs,key=lambda pair:pair[1]["duration"]):
-    if "--track" in sys.argv and track["id"]!=int(sys.argv[sys.argv.index("--track")+1]): continue
-    if "--openings" in sys.argv and track["id"] not in omissions: continue
-    if "--openings" in sys.argv and not (work/folder.name/track["data"]).exists():
-        print("Waiting for initial alignment",track["data"],flush=True)
-        continue
-    if "--test" in sys.argv and folder.name not in ["khalsa-mahima","zafarnama","chandi-di-vaar"]: continue
-    try: run(folder,track)
-    except Exception:
-        print(folder,track["data"],flush=True)
-        traceback.print_exc()
-print("Finished",flush=True)
+def align_rows(rows,scores,duration,track_id=None):
+    chars=""
+    groups=[]
+    for row in rows:
+        tokens=row["text"].split()
+        offsets=[]
+        for j in row["tokenIndexes"]:
+            offsets.append(len(chars))
+            chars+=spell(tokens[j]) or "a"
+        groups.append(offsets)
+    if not chars or len(chars)>=len(scores): raise ValueError("Check the recording and transcript lengths")
+    times,confidence=match(scores,chars)
+    for row,offsets in zip(rows,groups):
+        if not offsets: raise ValueError("empty line")
+        row["words"]=[int(times[j])*2 for j in offsets]
+        row["start"]=row["words"][0]/100
+    # The gap before this recitation confuses the first consonant.
+    if track_id==0 and rows[0]["words"][1]>642:
+        rows[0]["start"]=6.42
+        rows[0]["words"][0]=642
+    for i,row in enumerate(rows):
+        row["end"]=rows[i+1]["start"] if i+1<len(rows) else duration
+    return float(np.mean(confidence>-3))
+
+if __name__ == "__main__":
+    jobs=[]
+    for item in read("lib/catalog.json"):
+        if item["slug"]=="jaap-sahib": continue
+        folder=Path("public/banis")/item["slug"]
+        for track in read(folder/"manifest.json")["tracks"]:
+            jobs.append((folder,track))
+    for folder,track in sorted(jobs,key=lambda pair:pair[1]["duration"]):
+        if "--track" in sys.argv and track["id"]!=int(sys.argv[sys.argv.index("--track")+1]): continue
+        if "--openings" in sys.argv and track["id"] not in omissions: continue
+        if "--openings" in sys.argv and not (work/folder.name/track["data"]).exists():
+            print("Waiting for initial alignment",track["data"],flush=True)
+            continue
+        if "--test" in sys.argv and folder.name not in ["khalsa-mahima","zafarnama","chandi-di-vaar"]: continue
+        try: run(folder,track)
+        except Exception:
+            print(folder,track["data"],flush=True)
+            traceback.print_exc()
+    print("Finished",flush=True)

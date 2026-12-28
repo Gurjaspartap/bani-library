@@ -149,7 +149,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
       media.removeEventListener("seeked", sync);
       media.removeEventListener("timeupdate", sync);
     };
-  }, [timed, lines, words]);
+  }, [audio, timed, lines, words]);
 
   useEffect(() => {
     const list = paper.current!;

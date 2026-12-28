@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "agent": "node scripts/bani-agent.mjs",
     "library:prepare": "node scripts/package-banis.mjs",
     "library:check": "node scripts/check-library.mjs",
     "align": "node --env-file-if-exists=.env.local scripts/bani.mjs --timing-only",
