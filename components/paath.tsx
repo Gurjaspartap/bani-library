@@ -1,6 +1,6 @@
 "use client";
 
-import {LineNote,useReaderMode} from "./reader-modes";
+import {LineNote,WordTokens,useReaderMode} from "./reader-modes";
 import ReadingTheme from "@/components/ReadingTheme";
 import Link from "next/link";
 import {retime, type Marks} from "@/lib/retime";
@@ -52,7 +52,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
   const [browsing, setBrowsing] = useState(false);
   const [index, select] = useState(0);
   const [follow, setFollow] = useState(true);
-  const {mode,controls,attrs}=useReaderMode(next=>{
+  const {mode,controls,attrs}=useReaderMode(glossary,next=>{
     if(next==="plain")audio.current?.pause();
     if(next!=="inline")setSyncing(false);
   });
@@ -205,9 +205,9 @@ export default function Paath({title, name, voice, sources, lines:original, word
         {line.start !== null && <button className="stamp" aria-label={`Play from line ${i+1}`}>▶ {clock(line.start)}</button>}
         <button type="button" className="flag-line" data-flag-line={"Line "+(i+1)+(line.start===null?"":" · "+clock(line.start))} aria-label={"Flag issue on line "+(i+1)}>⚑ Flag</button>
       </small>
-      {mode==="plain" ? <div lang="pa">{line.text}</div> : <button lang="pa" data-line={i}>
+      {mode==="plain" ? <div lang="pa"><WordTokens line={line.text}/></div> : <button lang="pa" data-line={i}>
         {line.text.split(/\s+/).map((token, j) =>
-          <span key={j} data-word={(line.tokenIndexes?.includes(j) ?? Object.hasOwn(glossary,token)) ? token : undefined}>{token} </span>)}
+          <span key={j} data-token data-word={(line.tokenIndexes?.includes(j) ?? Object.hasOwn(glossary,token)) ? token : undefined}>{token} </span>)}
       </button>}
       {translation && <p lang="en">{translation}</p>}
     </section>;
