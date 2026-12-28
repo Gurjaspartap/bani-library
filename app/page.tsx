@@ -1,3 +1,4 @@
+import Nitnem from "@/components/nitnem";
 import ReadingTheme from "@/components/ReadingTheme";
 import Link from "next/link";
 import { BookOpen } from "lucide-react";
@@ -14,6 +15,7 @@ export default function Home(){
         {process.env.NODE_ENV==="development" && <Link href="/manage">Manage files</Link>}
         <Link href="/import">+ Add bani</Link><ReadingTheme/></nav>
       <header><div lang="pa">ਸ੍ਰੀ ਦਸਮ ਗ੍ਰੰਥ ਸਾਹਿਬ</div><h1>Sri Dasam Granth Sahib</h1></header>
+      <Nitnem/>
       <p className="intro">Estimated highlights follow the recording’s pace and pauses. They can drift from the spoken words. Glossary counts show available meanings out of distinct word forms.</p>
       <Catalog items={library}/>
       <footer>Text from the <a href="https://github.com/harpreetkhalsagtbit/dasamgranth-unicode-scrapped-data">Unicode transcription</a>. Some lines may appear out of order.

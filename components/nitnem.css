@@ -1,0 +1,46 @@
+.nitnem {margin:0 auto 24px;padding:20px 24px;border-radius:24px;border:1px solid var(--line);background:radial-gradient(ellipse at top left,color-mix(in srgb,var(--accent) 10%,transparent),transparent 65%),var(--surface);box-shadow:0 8px 28px #0000000c}
+.nit-summary,.nit-ring,.nit-ring span,.nit-row,.nit-row label,.nit-row a,.nit-groups legend,.nit-message,.nit-stats {display:flex;align-items:center;gap:10px}
+.nit-summary {width:100%;text-align:left;gap:15px;color:var(--accent)}
+.nit-summary[aria-expanded=true] > svg:last-child {transform:rotate(180deg)}
+.nit-ring,.nit-ring span {border-radius:50%;justify-content:center}
+.nit-ring {width:60px;height:60px;flex:none}
+.nit-ring span {width:calc(100% - 7px);height:calc(100% - 7px);background:var(--surface);font-weight:600}
+.nit-name {display:grid;color:var(--sub)}
+.nit-name strong {font:26px Georgia,serif;color:var(--title)}
+.nit-streak {margin-left:auto;font-size:14px}
+.nit-streak b {font:26px Georgia,serif}
+.nit-message {color:var(--sub);font-size:14px;margin-top:12px}
+.nit-message[data-done=true] {color:var(--accent);animation:bloom .5s ease-out}
+.nit-message svg {flex:none}
+@keyframes bloom {from {opacity:.35;transform:translateY(4px)}}
+@media(prefers-reduced-motion:reduce){.nit-message[data-done=true]{animation:none}}
+.nit-week {display:grid;grid-template-columns:repeat(7,1fr);gap:7px;margin:18px 0 10px}
+.nit-week button {font-size:12px;text-align:center;display:grid;justify-items:center;gap:3px;color:var(--sub);background:var(--page);padding:8px 0;border-radius:13px}
+.nit-week button[aria-pressed=true],.nit-week button:hover {box-shadow:inset 0 0 0 1px var(--accent);color:var(--accent);background:var(--selected)}
+.nit-week b {font-size:16px;height:26px;display:grid;place-items:center}
+.nit-week button span {height:3px;background:var(--accent);border-radius:5px}
+.nit-stats {justify-content:space-between;color:var(--sub);font-size:13px}
+.nit-stats b {margin-left:4px;color:var(--title)}
+.nit-groups {display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:24px;margin:20px 0 12px}
+.nit-groups legend {color:var(--accent);font-weight:600;font-size:14px;margin-bottom:3px}
+.nit-row {border-top:1px solid var(--line)}
+.nit-row label {flex:1;min-height:46px;cursor:pointer}
+.nit-row input {accent-color:var(--accent);width:20px;height:20px;flex:none}
+.nit-row label:has(:checked) {color:var(--sub)}
+.nit-row a {justify-content:center;width:40px;height:44px;color:var(--accent)}
+.nit-info {font-size:13px;color:var(--sub);border-top:1px solid var(--line);padding-top:12px}
+.nit-info a {color:var(--accent)}
+@media(max-width:760px){
+ .nitnem {padding:15px;margin-inline:-7px}
+ .nit-summary {gap:8px}
+ .nit-name strong {font-size:21px}
+ .nit-name small {font-size:11px}
+ .nit-ring {width:46px;height:46px;font-size:13px}
+ .nit-streak {display:grid;text-align:center;font-size:11px;white-space:nowrap}
+ .nit-groups {grid-template-columns:1fr;gap:12px}
+ .nit-week {gap:3px}
+ .nit-week button {font-size:11px}
+ .nit-stats {font-size:12px}
+}
+
+.library .nit-name small {color:var(--sub)}
