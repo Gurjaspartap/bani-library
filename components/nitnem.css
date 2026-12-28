@@ -44,3 +44,21 @@
 }
 
 .library .nit-name small {color:var(--sub)}
+.ardas-open,.ardas button,.ardas a,.ardas-actions,.ardas-top {display:flex;align-items:center;justify-content:center;gap:8px;color:var(--accent);min-height:44px}
+.ardas-open,.ardas-top button {width:40px}
+dialog.ardas {margin:auto;background:var(--surface);color:var(--text);border:1px solid var(--outline);border-radius:22px;width:min(94vw,460px);max-height:92dvh;overflow:auto;padding:20px;overscroll-behavior:contain}
+.ardas::backdrop {background:#06111bc9;backdrop-filter:blur(6px)}
+body:has(.ardas[open]) {overflow:hidden}
+.ardas .ardas-top {justify-content:space-between}
+.library .ardas h2 {margin:0}
+.ardas a {justify-content:start;font-size:14px}
+.ardas label {display:block;margin-top:12px;font-weight:600}
+.ardas label.recording {padding-bottom:12px;border-bottom:1px solid var(--line);font-size:14px}
+.ardas p {font-size:13px;line-height:1.5;color:var(--sub);margin:6px 0}
+.ardas :is(input,select,textarea,audio) {display:block;width:100%;margin-top:8px}
+.ardas audio[hidden] {display:none}
+.ardas :is(select,textarea) {font-size:16px;background:var(--page);padding:10px;border-radius:10px;border:1px solid var(--outline);resize:vertical}
+.ardas-actions {margin-top:14px}
+.ardas-actions button {padding:8px 16px;background:var(--selected);border-radius:14px}
+.ardas-actions button:first-child {background:var(--accent);color:var(--page);flex:1}
+.ardas-actions button:disabled {opacity:.55}

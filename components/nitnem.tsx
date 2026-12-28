@@ -1,8 +1,9 @@
 "use client";
 
 import {useEffect, useState} from "react";
+import Ardas from "./ardas";
 import Link from "next/link";
-import {Check, ChevronDown, Moon, Sunrise, Sunset, Sparkles, BookOpen} from "lucide-react";
+import {Check, ChevronDown, Moon, Sunrise, Sunset, Sparkles, BookOpen, Headphones} from "lucide-react";
 import "./nitnem.css";
 
 const groups = [
@@ -55,6 +56,7 @@ export default function Nitnem(){
   const [today,setToday]=useState("");
   const [selected,select]=useState("");
   const [offline,warn]=useState(false);
+  const [prayer,setPrayer]=useState(false);
   const [open,expand]=useState(false);
   useEffect(()=>{
     function refresh(){
@@ -111,6 +113,7 @@ export default function Nitnem(){
         <fieldset key={title}><legend><Icon size={17}/>{title}</legend>
           {items.map(([id,name,url])=><div className="nit-row" key={id}>
             <label><input type="checkbox" checked={list.includes(id)} onChange={()=>toggle(id)}/>{name}</label>
+            {(id==="am"||id==="pm")&&<button className="ardas-open" aria-label={"Listen to "+name} onClick={()=>setPrayer(true)}><Headphones size={18}/></button>}
             {url&&<Link href={url} prefetch={false} aria-label={"Open "+name}><BookOpen size={17}/></Link>}
           </div>)}
         </fieldset>)}</div>
@@ -119,6 +122,7 @@ export default function Nitnem(){
         <p>Five recitations and two Ardas. Check all seven for a complete day. Streaks follow your local calendar and are saved in this browser.</p>
       </div>
     </div>
+    {prayer&&<Ardas close={()=>setPrayer(false)}/>}
     {offline&&<p role="alert">Storage unavailable. Changes may be lost when you leave.</p>}
   </section>;
 }
