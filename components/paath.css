@@ -1,8 +1,8 @@
 .paath {
-  color-scheme: dark;
-  --gold: #efc584;
-  background: #0b1625;
-  color: #f5f2e9;
+  color-scheme:var(--scheme);
+  --gold: var(--accent);
+  background: var(--page);
+  color: var(--text);
   height: 100dvh;
   display: grid;
   grid-template-rows: auto auto minmax(0,1fr) auto;
@@ -11,14 +11,14 @@
 .paath :is(header, nav, footer, .reading-area) {width: min(100%, 1180px); margin-inline:auto; }
 .reading-area {display:grid; grid-template-columns:minmax(0,1fr) clamp(270px,28vw,340px); grid-template-rows:minmax(0,1fr); min-height:0;}
 .paath .words-toggle {display:none;}
-#meanings {position:relative; overflow:auto; border-left:1px solid #2b4259; background:#0e1d30; padding:0 18px 20px; scrollbar-color:#35516b transparent;}
-.glossary-heading {position:sticky; top:0; padding:18px 4px 12px; background:#0e1d30; border-bottom:1px solid #2b4259;}
+#meanings {position:relative; overflow:auto; border-left:1px solid var(--line); background:var(--panel); padding:0 18px 20px; scrollbar-color:var(--outline) transparent;}
+.glossary-heading {position:sticky; top:0; padding:18px 4px 12px; background:var(--panel); border-bottom:1px solid var(--line);}
 .glossary-heading h2 {font:23px Georgia,serif; color:var(--gold);}
-.glossary-heading small,#meanings p {color:#a7bdd2; font-size:13px; line-height:1.6;}
+.glossary-heading small,#meanings p {color:var(--label); font-size:13px; line-height:1.6;}
 #meanings p {padding:12px 4px;}
-#meanings button {width:100%; display:grid; gap:4px; text-align:left; padding:12px; border-bottom:1px solid #22394f; color:#bfd0e0;}
-#meanings b {font:23px/1.5 "Nirmala UI",Raavi,sans-serif; color:#fffaf0;}
-#meanings button:hover,#meanings [aria-current] {background:#1b324a; border-radius:9px;}
+#meanings button {width:100%; display:grid; gap:4px; text-align:left; padding:12px; border-bottom:1px solid var(--line); color:var(--sub);}
+#meanings b {font:23px/1.5 "Nirmala UI",Raavi,sans-serif; color:var(--title);}
+#meanings button:hover,#meanings [aria-current] {background:var(--selected); border-radius:9px;}
 #meanings [aria-current] {box-shadow:inset 3px 0 var(--gold);}
 #meanings [aria-current] b {color:var(--gold);}
 @media(max-width:800px){
@@ -26,7 +26,7 @@
   .reading-area {grid-template-columns:minmax(0,1fr);}
   .reading-area:not(.expanded) #meanings {display:none;}
   .reading-area.expanded {grid-template-rows:minmax(0,1fr) minmax(0,38%);}
-  #meanings {border-left:0; border-top:1px solid #35516b; padding-inline:10px;}
+  #meanings {border-left:0; border-top:1px solid var(--outline); padding-inline:10px;}
   .glossary-heading {display:flex; align-items:center; justify-content:space-between; padding:6px;}
   .glossary-heading h2 {font-size:17px;}
   #meanings button {grid-template-columns: minmax(0,1fr) minmax(0,2fr); align-items:center; padding:6px;}
@@ -38,13 +38,13 @@
 .paath header a:first-child {margin:0;}
 .paath header a {white-space:nowrap;}
 .paath header strong {text-align:center; font-size:clamp(17px,4vw,26px);}
-.paath nav {padding:10px 18px; border-block:1px solid #2b4259;}
-.paath :is(nav button,select) {background:#162c44; padding:8px 12px; border-radius:9px; color:#bdd0df;}
+.paath nav {padding:10px 18px; border-block:1px solid var(--line);}
+.paath :is(nav button,select) {background:var(--selected); padding:8px 12px; border-radius:9px; color:var(--sub);}
 .paath select {margin-right:auto;}
-.paath [aria-pressed=true] {color:var(--gold); box-shadow:inset 0 0 0 1px #997b51;}
-.paath .verses {position:relative; overflow:auto; height:100%; scrollbar-color:#35516b transparent; padding:12px 12px 35vh;}
-.verses section {padding:20px; text-align:center; border-radius:14px; color:#b4c5d6;}
-.verses small {color:#91abc2; letter-spacing:.1em; text-transform:uppercase;}
+.paath [aria-pressed=true] {color:var(--gold); box-shadow:inset 0 0 0 1px var(--accent);}
+.paath .verses {position:relative; overflow:auto; height:100%; scrollbar-color:var(--outline) transparent; padding:12px 12px 35vh;}
+.verses section {padding:20px; text-align:center; border-radius:14px; color:var(--sub);}
+.verses small {color:var(--label); letter-spacing:.1em; text-transform:uppercase;}
 .verses button[lang] {display:block; width:100%; font:clamp(24px,3.1vw,34px)/1.8 "Nirmala UI",Raavi,sans-serif; margin:6px 0;}
 .verses .stamp {margin-left:12px; color:var(--gold); padding:4px;}
 .paath nav {flex-wrap:wrap;}
@@ -54,18 +54,18 @@
   .paath .transport {gap:4px; font-size:13px;}
   .paath .transport :is(button,select) {padding:8px;}
 }
-.verses p {line-height:1.55; color:#b4c5d6;}
+.verses p {line-height:1.55; color:var(--sub);}
 .original p {display:none;}
-.verses [aria-current] {background:#162c44; color:#fffaf0;}
+.verses [aria-current] {background:var(--selected); color:var(--title);}
 .verses [aria-current] small, .verses [data-word]:hover {color:var(--gold);}
-.verses [aria-current] .spoken {color:#0b1625; background:var(--gold); border-radius:5px;}
-.paath footer {background:#112338; padding:14px 24px max(16px,env(safe-area-inset-bottom)); border-top:1px solid #2b4259; text-align:center;}
+.verses [aria-current] .spoken {color:var(--page); background:var(--gold); border-radius:5px;}
+.paath footer {background:var(--surface); padding:14px 24px max(16px,env(safe-area-inset-bottom)); border-top:1px solid var(--line); text-align:center;}
 .details {color:var(--gold);}
-.timeline {font-size:13px; font-variant-numeric:tabular-nums; margin:10px 0; color:#b4c5d6;}
+.timeline {font-size:13px; font-variant-numeric:tabular-nums; margin:10px 0; color:var(--sub);}
 .timeline input {width:100%; accent-color:var(--gold); cursor:pointer;}
 .transport {justify-content:center;}
 .transport button {padding:12px;}
-.transport .play {background:var(--gold); color:#112338; border-radius:100%;}
+.transport .play {background:var(--gold); color:var(--surface); border-radius:100%;}
 @media(max-width:520px){
   .paath header span {display:none;}
   .paath nav {gap:6px; font-size:13px; padding:8px;}

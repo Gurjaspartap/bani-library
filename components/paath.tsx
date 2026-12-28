@@ -1,5 +1,6 @@
 "use client";
 
+import ReadingTheme from "@/components/ReadingTheme";
 import Link from "next/link";
 import {retime, type Marks} from "@/lib/retime";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -213,6 +214,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
       <strong lang="pa">{title}</strong>
       <span>{name}</span>
       {textLink ? <Link href={textLink}>Full text</Link> : <Link href="/import"><Plus size={16}/> Add bani</Link>}
+    <ReadingTheme/>
     </header>
     <nav>
       {parts}

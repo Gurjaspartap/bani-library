@@ -1,5 +1,6 @@
 "use client";
 
+import ReadingTheme from "@/components/ReadingTheme";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import type { Bani } from "@/lib/library";
@@ -23,7 +24,7 @@ export default function Pages({item}:{item:Bani}){
   return <main className="library"><div className="inner">
     <nav><Link href="/">← Library</Link>{item.name}
       {item.audio && <Link href={"/listen/"+item.slug}>Listen</Link>}
-    </nav>
+    <ReadingTheme/></nav>
     <header lang="pa">{item.title}</header>
     <nav className="pager">
       <button disabled={page===item.start} onClick={()=>go(page-1)}>← Previous</button>

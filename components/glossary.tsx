@@ -1,6 +1,7 @@
 "use client";
 
 import {useState,useEffect} from "react";
+import ReadingTheme from "@/components/ReadingTheme";
 import Link from "next/link";
 import type {Bani} from "@/lib/library";
 import {useEnglish} from "./use-english";
@@ -28,7 +29,7 @@ export default function Glossary({item}:{item:Bani}){
     entries?.filter(([word,definition])=>(word+" "+definition).normalize().toLowerCase().includes(q));
   const [limit,setLimit]=useState(100);
   return <main className="library"><div className="inner">
-    <nav><Link href="/">← Library</Link>{item.name}<Link href={item.slug==="jaap-sahib"?"/jaap-sahib":"/read/"+item.slug}>Read</Link></nav>
+    <nav><Link href="/">← Library</Link>{item.name}<Link href={item.slug==="jaap-sahib"?"/jaap-sahib":"/read/"+item.slug}>Read</Link><ReadingTheme/></nav>
     <h2>Word meanings</h2>
     {!!study?.sources.length && <details><summary>Study sources</summary>
       {study.sources.map((url,i)=><p key={url}><a href={url} target="_blank" rel="noreferrer">{i+1}. {new URL(url).hostname}</a></p>)}

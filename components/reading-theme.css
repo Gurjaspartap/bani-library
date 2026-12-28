@@ -1,0 +1,54 @@
+:root, [data-reading="Midnight"] {
+  --page:#0b1625; --surface:#112338; --panel:#0e1d30; --selected:#162c44;
+  --title:#fffaf0; --text:#f5f2e9; --sub:#bdd0df; --label:#a3bbd1;
+  --accent:#efc584; --line:#304961; --outline:#63809a; --scheme:dark;
+}
+[data-reading="Parchment"] {
+  --page:#f6eedc; --surface:#fff9eb; --panel:#efe3ca; --selected:#eadab8;
+  --title:#342016; --text:#402d21; --sub:#584334; --label:#684c35;
+  --accent:#894010; --line:#d9c5a3; --outline:#97774e; --scheme:light;
+}
+[data-reading="Forest"] {
+  --page:#0e2420; --surface:#17352f; --panel:#122e29; --selected:#21473f;
+  --title:#f6faed; --text:#e8f4eb; --sub:#c9e4da; --label:#b1d5c9;
+  --accent:#a9edbf; --line:#365e53; --outline:#659685; --scheme:dark;
+}
+[data-reading="Daylight"] {
+  --page:#f4f7fb; --surface:#fff; --panel:#e9f0f8; --selected:#dceafb;
+  --title:#101e32; --text:#1a2e46; --sub:#354b62; --label:#465b73;
+  --accent:#124e91; --line:#cbd7e5; --outline:#748ba4; --scheme:light;
+}
+[data-reading="Plum"] {
+  --page:#221a2c; --surface:#31263e; --panel:#291f34; --selected:#483452;
+  --title:#fff8fd; --text:#faeef8; --sub:#e5d3eb; --label:#d4bddc;
+  --accent:#ffcbdf; --line:#584362; --outline:#967ca2; --scheme:dark;
+}
+[data-reading="Black"] {
+  --page:#000; --surface:#101010; --panel:#080808; --selected:#232323;
+  --title:#fff; --text:#fff; --sub:#eee; --label:#ddd;
+  --accent:#ffdf70; --line:#555; --outline:#aaa; --scheme:dark;
+}
+body:has(.library,.paath){background:var(--page)}
+:is(.library,.paath) :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.library nav:first-child,.paath header{flex-wrap:wrap}
+.library .theme-trigger,.paath .theme-trigger{display:inline-flex;align-items:center;justify-content:center;gap:7px;color:var(--accent);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px;font:500 14px system-ui}
+dialog.reading-themes{margin:auto;width:min(440px,94vw);max-height:92dvh;overflow:auto;padding:24px;background:var(--surface);border:1px solid var(--line);color:var(--text);border-radius:20px;font:15px/1.5 system-ui;letter-spacing:normal;text-align:left}
+.reading-themes::backdrop{background:#030916af}
+dialog.reading-themes h2{margin:0 0 20px;font:26px Georgia;color:var(--title)}
+.reading-themes .theme-close{position:absolute;right:14px;top:14px;padding:10px}
+.theme-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.theme-grid button[data-reading]{background:var(--page);color:var(--text);border:1px solid var(--outline);border-radius:13px;padding:14px 12px;box-shadow:none}
+.theme-grid button[data-reading][aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--accent);border-color:var(--accent)}
+.theme-grid button[data-reading]:focus-visible{outline-color:var(--accent);outline-offset:-6px}
+.theme-grid button span[lang]{display:block;color:var(--accent);font:clamp(17px,4vw,23px)/1.8 "Nirmala UI",Raavi,sans-serif}
+.theme-grid button span:last-child{display:flex;justify-content:center;align-items:center;gap:5px;font-size:14px;margin-top:6px}
+.reading-themes p{font-size:13px;color:var(--sub);margin:16px 0}
+.reading-themes .theme-done{color:var(--page);background:var(--accent);width:100%;padding:10px;border-radius:10px;font-weight:600}
+@media(max-width:620px){
+  .library .theme-trigger span,.paath .theme-trigger span{display:none}
+  .library .theme-trigger,.paath .theme-trigger{padding:9px}
+  .paath header{padding:10px;gap:8px}
+  dialog.reading-themes{padding:18px}
+  .theme-grid{gap:8px}
+  .theme-grid button[data-reading]{padding:12px 4px}
+}
