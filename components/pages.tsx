@@ -44,7 +44,7 @@ export default function Pages({item}:{item:Bani}){
         </details>}
         <article lang="pa">{result.lines.map((line,i)=>{
           const translation=english && drafts && meaning(drafts,line);
-          return <p key={i}>{line}{translation && <span lang="en">{translation}</span>}</p>;
+          return <p key={i}>{line}<button type="button" className="flag-line" data-flag-line={"Page "+page+" · Line "+(i+1)} aria-label={"Flag issue on line "+(i+1)}>⚑ Flag</button>{translation && <span lang="en">{translation}</span>}</p>;
         })}</article>
       </>}
   </div></main>;

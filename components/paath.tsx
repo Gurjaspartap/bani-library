@@ -197,6 +197,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
     return <section key={i} data-line={i}>
       <small>{line.start === null ? "Text only" : verses ? "Verse " + line.verse + " · " + (i+1) : "Line " + (i+1)}
         {line.start !== null && <button className="stamp" aria-label={`Play from line ${i+1}`}>▶ {clock(line.start)}</button>}
+        <button type="button" className="flag-line" data-flag-line={"Line "+(i+1)+(line.start===null?"":" · "+clock(line.start))} aria-label={"Flag issue on line "+(i+1)}>⚑ Flag</button>
       </small>
       <button lang="pa" data-line={i}>
         {line.text.split(/\s+/).map((token, j) =>
@@ -241,6 +242,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
       onKeyDown={e => {if (["PageDown","PageUp","Home","End","ArrowUp","ArrowDown"].includes(e.key)) explore();}}
       onClick={e => {
         const target = e.target as HTMLElement;
+        if(target.closest("[data-flag-line]"))return;
         const row = target.closest("section");
         if (!row) return;
         const i = Number(row.dataset.line);

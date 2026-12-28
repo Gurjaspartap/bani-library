@@ -1,0 +1,108 @@
+.report-site,
+.flag-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 16px;
+  padding: 6px 10px;
+  font:
+    500 13px Arial,
+    sans-serif;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.report-site {
+  position: fixed;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  z-index: 20;
+  background: #16344a;
+  color: #fff;
+  border: 1px solid #8da3b4;
+  box-shadow: 0 3px 12px #0002;
+}
+body:has(.paath) .report-site {
+  position: static;
+  align-self: center;
+  display: none;
+}
+.flag-line {
+  color: inherit;
+  opacity: 0.82;
+  margin-left: 8px;
+  border: 1px solid currentColor;
+  vertical-align: middle;
+}
+.flag-line:hover {
+  opacity: 1;
+}
+.issue-box {
+  margin: auto;
+  width: min(94vw, 480px);
+  max-height: 90dvh;
+  padding: 24px;
+  color: #183734;
+  background: #fffdf8;
+  border: 1px solid #ddd3c2;
+  border-radius: 16px;
+  font:
+    15px/1.45 Arial,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.issue-box::backdrop {
+  background: #07172ab0;
+}
+.issue-box h2 {
+  font: 28px Georgia;
+  margin: 0 0 16px;
+}
+.issue-box .dismiss {
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  padding: 8px;
+}
+.issue-box label,
+.issue-box blockquote,
+.issue-box p {
+  display: block;
+  margin: 12px 0;
+}
+.issue-box blockquote {
+  font-size: 19px;
+}
+.issue-box label {
+  font-weight: 600;
+}
+.issue-box select,
+.issue-box textarea {
+  font: 400 16px Arial;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #a4b3ab;
+  border-radius: 8px;
+  margin-top: 5px;
+  background: white;
+}
+.issue-box textarea {
+  min-height: 96px;
+}
+.issue-box p,
+.issue-box output {
+  font-size: 13px;
+  color: #47615c;
+}
+.issue-box div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.issue-box a {
+  background: #185249;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 9px;
+}
+body:not([data-reports="ready"]) :is(.flag-line,.report-site){visibility:hidden}
