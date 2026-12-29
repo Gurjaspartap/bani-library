@@ -5,7 +5,7 @@ import ReadingTheme from "@/components/ReadingTheme";
 import Link from "next/link";
 import {retime, type Marks} from "@/lib/retime";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { BookOpen, Pause, Play, SkipBack, SkipForward, Plus } from "lucide-react";
+import { BookOpen, Pause, Play, SkipBack, SkipForward, Plus, Keyboard } from "lucide-react";
 import "./paath.css";
 import {useExclusiveAudio} from "./use-exclusive-audio";
 import {meaning, type English} from "./use-english";
@@ -58,6 +58,9 @@ export default function Paath({title, name, voice, sources, lines:original, word
   });
   const english=mode==="inline";
   const [playing, setPlaying] = useState(false);
+  const [shortcutHelp, setShortcutHelp] = useState(false);
+  const [speed, setSpeed] = useState(1);
+  const [muted, setMuted] = useState(false);
   const [error, report] = useState("");
   function saveMarks(next: Marks) {
     setMarks(next);
@@ -183,6 +186,52 @@ export default function Paath({title, name, voice, sources, lines:original, word
     }
   }
 
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (e.defaultPrevented || e.isComposing || e.ctrlKey || e.metaKey || e.altKey || document.querySelector("dialog[open]")) return;
+      const target = e.target instanceof HTMLElement ? e.target : null;
+      if (target?.closest("input, select, textarea, [contenteditable], audio, video")) return;
+      if (target?.closest("button, a, [role=button]") && (e.key === " " || e.key === "Enter")) return;
+      const key=e.key.toLowerCase();
+      if (e.repeat && !["arrowleft","arrowright","arrowup","arrowdown","+","-","="].includes(key)) return;
+      const media=audio.current;
+      if (!media) return;
+      let handled=true;
+      switch(key) {
+        case " ": case "k": if(media.paused) play(); else media.pause(); break;
+        case "arrowleft": case "arrowright": {
+          const amount=key==="arrowleft"?-5:5;
+          if(Number.isFinite(media.duration) && media.duration>0) {
+            readingOpening.current=false;
+            media.currentTime=Math.max(0,Math.min(media.duration,media.currentTime+amount));
+            setTime(media.currentTime);
+          } else jump(Math.max(0,Math.min(lines.length-1,index+Math.sign(amount))));
+          break;
+        }
+        case "arrowup": jump(Math.max(0,index-1)); break;
+        case "arrowdown": jump(Math.min(lines.length-1,index+1)); break;
+        case "m": media.muted=!media.muted;setMuted(media.muted);break;
+        case "[": case "]": {
+          const options=[.6,.8,1,1.2,1.5];
+          const current=options.reduce((best,value,i)=>Math.abs(value-media.playbackRate)<Math.abs(options[best]-media.playbackRate)?i:best,0);
+          const next=options[Math.max(0,Math.min(options.length-1,current+(key==="["?-1:1)))];
+          media.playbackRate=next;setSpeed(next);break;
+        }
+        case "r": {
+          if(lines[index].start!==null){loopLine.current=repeat?null:index;setRepeat(!repeat);}
+          break;
+        }
+        case "w": toggleWords(v=>!v);break;
+        case "s": setBrowsing(false);setFollow(true);break;
+        case "?": setShortcutHelp(true);break;
+        default: handled=false;
+      }
+      if(handled) e.preventDefault();
+    }
+    document.addEventListener("keydown",onKey);
+    return () => document.removeEventListener("keydown",onKey);
+  });
+
   function explore() {
     if (playing && follow) setBrowsing(true);
   }
@@ -223,6 +272,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
     </header>
     <div className="reader-head">
     {controls}
+    <button type="button" className="shortcuts-trigger" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts" onClick={()=>setShortcutHelp(true)}><Keyboard size={17}/> Shortcuts</button>
     <nav>
       {parts}
       <select aria-label={verses ? "Jump to verse" : "Jump to line"} value={lines[index].verse}
@@ -325,7 +375,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
         {clock(duration)}
       </div>
       <div className="transport">
-        <select aria-label="Playback speed" defaultValue="1" onChange={e => {audio.current!.playbackRate = +e.target.value;}}>
+        <select aria-label="Playback speed" value={speed} onChange={e => {const value=+e.target.value;audio.current!.playbackRate=value;setSpeed(value);}}>
           {[.6,.8,1,1.2,1.5].map(rate => <option key={rate} value={rate}>{rate}×</option>)}
         </select>
         <button aria-label="Previous line" disabled={!index} onClick={() => jump(index-1)}><SkipBack/></button>
@@ -339,5 +389,12 @@ export default function Paath({title, name, voice, sources, lines:original, word
         }}>Repeat</button>
       </div>
     </footer>
+    {shortcutHelp && <div className="shortcut-overlay" role="presentation" onMouseDown={e=>{if(e.target===e.currentTarget)setShortcutHelp(false)}}>
+      <section className="shortcut-panel" role="dialog" aria-modal="true" aria-label="Keyboard shortcuts">
+        <h2>Keyboard shortcuts</h2>
+        <p>Space / K — Play or pause<br/>← / → — Seek 5 seconds<br/>↑ / ↓ — Previous / next line<br/>M — Mute or unmute ({muted?"muted":"unmuted"})<br/>[ / ] — Playback speed<br/>R — Repeat current line<br/>W — Word meanings<br/>S — Return to synced line<br/>? — Show this guide</p>
+        <button type="button" autoFocus onClick={()=>setShortcutHelp(false)}>Close</button>
+      </section>
+    </div>}
   </main>;
 }
