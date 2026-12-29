@@ -70,13 +70,14 @@ export default function Paath({title, name, voice, sources, lines:original, word
   const [speed, setSpeed] = useState(1);
   const [muted, setMuted] = useState(false);
   const [error, report] = useState("");
+  useEffect(()=>{audio.current?.load();},[customAudio,audio]);
   function loadLocalRecording(file:File){
     if(!file.type.startsWith("audio/") && !/\.(mp3|m4a|aac|wav|ogg|opus)$/i.test(file.name)){
       report("Choose an audio recording such as MP3 or M4A.");return;
     }
     audio.current?.pause();
-    if(customUrl.current)URL.revokeObjectURL(customUrl.current);
     const url=URL.createObjectURL(file);
+    if(customUrl.current)URL.revokeObjectURL(customUrl.current);
     customUrl.current=url;
     setCustomName([file.name,file.size,file.lastModified].join(":"));
     setCustomDuration(null);
@@ -324,7 +325,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
       }}>{syncing ? "Cancel sync" : "Sync lyrics"}</button>}
       {syncing && <span>Choose the line that starts at the paused time.</span>}
       {adjust && Object.keys(marks).length>0 && <button onClick={()=>saveMarks({})}>Reset sync</button>}
-      {customAudio && <span className="sync-warning" role="status">Your recording · {Object.keys(marks).length} aligned lines · estimated sync</span>}
+      {customAudio && <span className="sync-warning" role="status">Your recording · {Object.keys(marks).length} aligned lines · estimated sync; use Sync lyrics to correct it.</span>}
       <button className="words-toggle" aria-expanded={showWords} aria-controls="meanings"
         onClick={() => toggleWords(!showWords)}>Glossary</button>
     </nav></div>
@@ -342,7 +343,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
           const from=original[i].start;
           const to=audio.current!.currentTime;
           const next=from===null ? {} : {...marks,[from]:to};
-          if (!from || !retime(next,end)) {
+          if (from===null || !((customAudio && customDuration) ? retimeToDuration(next,end,customDuration) : retime(next,end))) {
             report("Choose a time and line between the existing sync points.");
             setBrowsing(false);
             return;
