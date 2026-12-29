@@ -5,20 +5,20 @@ Open / to search the collection. Each selection has a directory in public/banis.
 - Numbered JSON files hold the original digital pages. The Read action keeps these separate from recording order.
 - glossary.json contains suggested English senses for the selection. missing.json lists gaps. A matching word form does not establish the correct meaning for every occurrence.
 - track-N.json holds the corresponding text, start and end in seconds, word positions in centiseconds, and the indexes of those words in the whitespace-separated line. Time starts over at zero for each recording. The two closing lines repeated by the Tav Prasad Savaiye reciter appear twice in playback.
-- Jaap Sahib keeps its original lines.json and word-times-cs.json. Its three silent opening lines are excluded from the timed count.
+- Jaap Sahib uses lines.json and word-times-cs.json, aligned to Kabaal Singh’s track 004. Run `node scripts/check-jaap.mjs` to verify timing coverage and word order without local audio.
 - lib/coverage.json is the small index used on the library page.
 
 ## Sources and accuracy
 
 The Gurmukhi source is the [Unicode archive](https://github.com/harpreetkhalsagtbit/dasamgranth-unicode-scrapped-data) used by the original reader. Pages may contain interleaved columns. The audio editions can omit or add lines. [Kabaal Singh](https://gurmatveechar.com/audio.php?f=%2FGurbani_Ucharan%2FKabaal_Singh_%28Hazoor_Sahib_wale%29%2FSri_Dasam_Granth_Sahib_%28Hazoor_Sahib_Bir%29&q=f) and [Baba Bhag Singh](https://gurmatveechar.com/audio.php?f=%2FGurbani_Ucharan%2FBaba_Bhag_Singh_%28Nanaksar_Wale%29&q=f) recitations are catalogued in scripts/recordings.json. The Benti Chaupai copy is clipped from track 79. Shastar Naam Mala audio ends after Paas. The remaining Tupak text is available in Read.
 
-Except for the original Jaap data, timings are estimates from text length, audio energy, chapter cuts and selected listening anchors. Long tracks can drift materially. No speech recognizer confirmed the individual words. Use scripts/sections.mjs for chapter cuts and scripts/package-banis.mjs for anchor adjustments.
+Tracks without forced alignment use estimates from text length, audio energy, chapter cuts and selected listening anchors. Long tracks can drift materially. Even speech-aligned words may need listening corrections. Use scripts/sections.mjs for chapter cuts and scripts/package-banis.mjs for anchor adjustments.
 
 English suggestions include the original Jaap glossary, AI study drafts, and individual senses extracted and filtered from the [Kaikki Punjabi dictionary](https://kaikki.org/dictionary/Punjabi/index.html) by Wiktextract, from English Wiktionary contributors. Adapted Wiktionary entries are provided under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Check individual word history at https://en.wiktionary.org/wiki/ followed by the word. These are study aids pending review.
 
 ## Prepare locally
 
-The prepared JSON files are already available. For a full regeneration on Windows, use Node 24, curl.exe and FFmpeg on PATH or set FFMPEG to its executable. Keep the original Jaap and three initial recording files described in reader.md.
+The prepared JSON files are already available. For a full regeneration on Windows, use Node 24, curl.exe and FFmpeg on PATH or set FFMPEG to its executable. Keep the three initial recording files described in reader.md. Track 004 is included by `scripts/fetch-paath.mjs`.
 
 1. Run `node scripts/fetch-paath.mjs` to populate public/recordings. This skips previously downloaded tracks.
 2. Run `node scripts/analyze.mjs` to cache audio levels. When replacing any file, regenerate its corresponding generated/levels/N.bin and derived clips.

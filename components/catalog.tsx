@@ -25,7 +25,7 @@ export default function Catalog({items}:{items:Bani[]}){
           <dl>
             <div><dt>Text</dt><dd>{item.lines.toLocaleString("en")} lines</dd></div>
             <div><dt>Audio</dt><dd>{item.tracks} {item.tracks===1?"track":"tracks"}</dd></div>
-            <div><dt>Word timing</dt><dd>{!item.audio?"Pending":jaap?"Original":"Estimated"}<br/>{item.timed} / {item.lines} lines</dd></div>
+            <div><dt>Word timing</dt><dd>{!item.audio?"Pending":jaap?"Speech aligned":"Estimated"}<br/>{item.timed} / {item.lines} lines</dd></div>
             <div><dt>Glossary</dt><dd>{item.defined} / {item.total}<br/>word forms</dd></div>
           </dl>
           <div className="actions">
