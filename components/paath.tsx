@@ -70,25 +70,42 @@ export default function Paath({title, name, voice, sources, lines:original, word
   const [speed, setSpeed] = useState(1);
   const [muted, setMuted] = useState(false);
   const [error, report] = useState("");
-  useEffect(()=>{audio.current?.load();},[customAudio,audio]);
+  // A single src lets the browser switch tracks without a second load on mount.
+  const singleSource = customAudio ?? (sources.length === 1 ? sources[0] : undefined);
+  function resetRecording() {
+    audio.current?.pause();
+    if (customUrl.current) URL.revokeObjectURL(customUrl.current);
+    customUrl.current = null;
+    loopLine.current = null;
+    readingOpening.current = true;
+    setRepeat(false);
+    setPlaying(false);
+    setCustomDuration(null);
+    setDuration(end);
+    setMarks({});
+    setSyncing(false);
+    setBrowsing(false);
+    setTime(0);
+    select(0);
+    define("");
+    setSpoken("");
+    paper.current?.querySelector(".spoken")?.classList.remove("spoken");
+  }
   function loadLocalRecording(file:File){
     if(!file.type.startsWith("audio/") && !/\.(mp3|m4a|aac|wav|ogg|opus)$/i.test(file.name)){
       report("Choose an audio recording such as MP3 or M4A.");return;
     }
-    audio.current?.pause();
+    resetRecording();
     const url=URL.createObjectURL(file);
-    if(customUrl.current)URL.revokeObjectURL(customUrl.current);
     customUrl.current=url;
     setCustomName([file.name,file.size,file.lastModified].join(":"));
-    setCustomDuration(null);
-    setMarks({});setSyncing(false);setTime(0);setBrowsing(false);
-    readingOpening.current=true;
     setCustomAudio(url);
     report("New recording loaded. Timing is an estimate until you align individual lines.");
   }
   function restoreOriginalRecording(){
-    audio.current?.pause();setCustomAudio(null);setCustomName("");setCustomDuration(null);
-    setMarks({});setSyncing(false);setTime(0);readingOpening.current=true;
+    resetRecording();
+    setCustomAudio(null);
+    setCustomName("");
     report("");
   }
   function saveMarks(next: Marks) {
@@ -269,7 +286,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
 
   function play() {
     const media = audio.current!;
-    if (readingOpening.current) media.currentTime = 0;
+    if (readingOpening.current && media.currentTime > 0) media.currentTime = 0;
     readingOpening.current = false;
     define("");
     void media.play().catch(error => {
@@ -306,19 +323,19 @@ export default function Paath({title, name, voice, sources, lines:original, word
     <button type="button" className="shortcuts-trigger" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts" onClick={()=>setShortcutHelp(true)}><Keyboard size={17}/> Shortcuts</button>
     <nav>
       {parts}
-      {allowLocalRecording && <label className="local-recording">Use clearer recording
+      {allowLocalRecording && <label className="local-recording">Use my recording
         <input type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg,.opus" aria-label="Choose your own Jaap Sahib recording" onChange={e=>{
           const file=e.target.files?.[0];if(file)loadLocalRecording(file);e.target.value="";
         }}/>
       </label>}
-      {customAudio && <button onClick={restoreOriginalRecording}>Original audio</button>}
+      {customAudio && <button onClick={restoreOriginalRecording}>Default audio</button>}
       <select aria-label={verses ? "Jump to verse" : "Jump to line"} value={lines[index].verse}
         onChange={e => jump(lines.findIndex(l => l.verse === Number(e.target.value)))}>
         {options}
       </select>
       {english && words && <button aria-pressed={lyrics} onClick={() => {setLyrics(!lyrics); define("");}}>Lyrics</button>}
       <button aria-pressed={follow} onClick={() => {setBrowsing(false); setFollow(!follow);}}>Auto-scroll</button>
-      {english && (!verses || customAudio) && <button aria-pressed={syncing} onClick={()=>{
+      {english && (!verses || allowLocalRecording) && <button aria-pressed={syncing} onClick={()=>{
         audio.current?.pause();
         setSyncing(!syncing);
         report("");
@@ -383,11 +400,12 @@ export default function Paath({title, name, voice, sources, lines:original, word
     </aside>
     </div>
     <footer>
-      <audio ref={audio} src={customAudio || undefined} preload="metadata" onPlay={() => {setSyncing(false); setPlaying(true); report("");}}
+      <audio ref={audio} src={singleSource} preload="metadata" onPlay={() => {setSyncing(false); setPlaying(true); report("");}}
         onPause={() => setPlaying(false)} onError={() => report("Recording unavailable.")}
         onEnded={() => {if (audio.current && loopLine.current !== null) jump(loopLine.current, true);}}
         onLoadedMetadata={e => {
-          setDuration(e.currentTarget.duration);
+          e.currentTarget.playbackRate = speed;
+          if (Number.isFinite(e.currentTarget.duration)) setDuration(e.currentTarget.duration);
           if(customAudio){
             setCustomDuration(e.currentTarget.duration);
             try {
@@ -396,17 +414,17 @@ export default function Paath({title, name, voice, sources, lines:original, word
             }catch{ /* Storage may be unavailable. */ }
             return;
           }
-          if (verses) return;
+          if (verses && !allowLocalRecording) return;
           try {
             const saved=JSON.parse(localStorage.getItem(storageKey) || "{}");
             if (retime(saved,end)) setMarks(saved);
           } catch { /* Storage may be unavailable. */ }
         }}
         onTimeUpdate={e => setTime(e.currentTarget.currentTime)}>
-        {!customAudio && sources.map(src => <source key={src} src={src}/>)}
+        {!singleSource && sources.map(src => <source key={src} src={src}/>)}
       </audio>
       {browsing ? <button className="details" onClick={() => setBrowsing(false)}>Back to paath</button> :
-        <div className="details">{error || (picked && contextual[picked] && picked+" · "+contextual[picked]) || (index < first ? "Recording begins during line " + (first+1) : [voice,lines[index].metre].filter(Boolean).join(" · "))}</div>}
+        <div className="details">{error || (picked && contextual[picked] && picked+" · "+contextual[picked]) || (index < first ? "Recording begins during line " + (first+1) : [customAudio ? "Your recording" : voice,lines[index].metre].filter(Boolean).join(" · "))}</div>}
       <div className="timeline">{clock(time)}
         <input type="range" aria-label="Seek" min={0} max={duration} step=".01" value={time}
           onChange={e => {

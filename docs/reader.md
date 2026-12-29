@@ -1,8 +1,12 @@
 # Jaap Sahib
 
-Open / for the library and /jaap-sahib for Jaap Sahib. Its source is [the original reader](https://jaap-sahib.codersingh5911.workers.dev/). The Gurmukhi comes from Purab and the spoken paath is Bhagat Ji’s recording from Gobind Sadan. English and glossary entries are study aids. The original estimates start partway through line 4 and include a repeated phrase near verse 12 and a clipped ending.
+Open /jaap-sahib to read along with Kabaal Singh Hazoor Sahib Wale, [Gurmat Veechar track 004](https://gurmatveechar.com/audios/Gurbani_Ucharan/Kabaal_Singh_%28Hazoor_Sahib_wale%29/Sri_Dasam_Granth_Sahib_%28Hazoor_Sahib_Bir%29/004--Kabaal.Singh.Hazoor.Sahib--Sri.Dasam.Granth.Sahib.Paath.Jaap.Sahib.mp3). The Gurmukhi comes from Purab via [the original reader](https://jaap-sahib.codersingh5911.workers.dev/). English and glossary entries are study aids.
 
-The three public/jaap-*.json files belong together. Word times count hundredths of a second from the beginning of this recording and correspond to whitespace tokens found in the glossary. Audio files are local and excluded from Git because redistribution permission is unverified. For a fresh personal checkout, copy audio/paath-v1.m4a and audio/jaap-sahib.mp3 from the original reader into public/ with the same filenames.
+The recording opens with a salutation before ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ. Lines 2 and 3 stay in the printed order as text only. The timed recitation continues at line 4. The final verse is 199. The source MP3 is 18,064,841 bytes with SHA-256 `8e27cb276d64c7d2ce95dae74d73239866148daa5997a75f41f9c6f0a00da46b`.
+
+Word times are absolute centiseconds for whitespace tokens in the glossary. Line starts and ends use seconds. The cues were generated with MMS forced alignment, with a separate pass for the opening. Word boundaries are approximate. Use **Sync lyrics** and select a line at the paused time to adjust playback locally. **Reset sync** clears that recording's corrections.
+
+The editable source data lives in public/jaap-lines.json and public/jaap-word-times-cs.json. Run `npm run library:prepare` with the collection inputs to package these for the reader. Run `node scripts/check-jaap.mjs` to validate the packaged cues offline. See [hosting](hosting.md) for the optional mirror setting.
 
 ## Dasam Granth
 

@@ -31,9 +31,11 @@ for(const {slug,start,end} of read("lib/catalog.json")){
   save(dir+"/glossary.json",glossary);
   const tracks=[];
   if(jaap){
-    save(dir+"/lines.json",read("public/jaap-lines.json"));
+    const aligned=read("public/jaap-lines.json");
+    save(dir+"/lines.json",aligned);
     save(dir+"/word-times-cs.json",read("public/jaap-word-times-cs.json"));
-    tracks.push({audio:"paath-v1.m4a",fallback:"jaap-sahib.mp3",lines:805,method:"original"});
+    tracks.push({id:4,source:urls[4],audio:"recordings/4.mp3",voice:"Kabaal Singh Hazoor Sahib Wale",
+      duration:aligned.at(-1).end,lines:aligned.filter(l=>l.start!==null).length,method:"MMS forced alignment"});
   }else{
     const [first,...cuts]=sections[slug];
     for(const [i,from] of cuts.entries()){

@@ -5,8 +5,8 @@
     "metre": "Opening",
     "text": "ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
     "english": "The One Creator is known through the true Guru’s grace",
-    "start": null,
-    "end": null
+    "start": 6.5,
+    "end": 10.08
   },
   {
     "id": 2,
@@ -32,8 +32,8 @@
     "metre": "Opening",
     "text": "ਸ੍ਰੀ ਮੁਖਵਾਕ ਪਾਤਿਸਾਹੀ ੧੦ ॥",
     "english": "The utterance of the Tenth Guru",
-    "start": 0,
-    "end": 0.52
+    "start": 10.08,
+    "end": 12.88
   },
   {
     "id": 5,
@@ -41,8 +41,8 @@
     "metre": "ਛਪੈ",
     "text": "ਛਪੈ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥",
     "english": "Chhapai metre, by Your grace",
-    "start": 0.52,
-    "end": 2.74
+    "start": 12.88,
+    "end": 15.54
   },
   {
     "id": 6,
@@ -50,8 +50,8 @@
     "metre": "ਛਪੈ",
     "text": "ਚੱਕ੍ਰ ਚਿਹਨ ਅਰੁ ਬਰਨ ਜਾਤਿ ਅਰੁ ਪਾਤਿ ਨਹਿਨ ਜਿਹ ॥",
     "english": "No symbol, mark, colour, caste or lineage defines You",
-    "start": 2.74,
-    "end": 5.81
+    "start": 15.54,
+    "end": 19.18
   },
   {
     "id": 7,
@@ -59,8 +59,8 @@
     "metre": "ਛਪੈ",
     "text": "ਰੂਪ ਰੰਗ ਅਰੁ ਰੇਖ ਭੇਖ ਕੋਊ ਕਹਿ ਨ ਸਕਤਿ ਕਿਹ ॥",
     "english": "Who could describe Your form, colour, outline or attire?",
-    "start": 5.81,
-    "end": 8.84
+    "start": 19.18,
+    "end": 22.72
   },
   {
     "id": 8,
@@ -68,8 +68,8 @@
     "metre": "ਛਪੈ",
     "text": "ਅਚਲ ਮੂਰਤਿ ਅਨਭਉ ਪ੍ਰਕਾਸ ਅਮਿਤੋਜਿ ਕਹਿੱਜੈ ॥",
     "english": "Unchanging presence, the light of direct awareness, radiance beyond measure",
-    "start": 8.84,
-    "end": 12.26
+    "start": 22.72,
+    "end": 27.1
   },
   {
     "id": 9,
@@ -77,8 +77,8 @@
     "metre": "ਛਪੈ",
     "text": "ਕੋਟਿ ਇੰਦ੍ਰ ਇੰਦ੍ਰਾਣ ਸਾਹੁ ਸਾਹਾਣਿ ਗਣਿਜੈ ॥",
     "english": "Countless Indras and their consorts recognise You as sovereign over sovereigns",
-    "start": 12.26,
-    "end": 15.32
+    "start": 27.1,
+    "end": 30.8
   },
   {
     "id": 10,
@@ -86,8 +86,8 @@
     "metre": "ਛਪੈ",
     "text": "ਤ੍ਰਿਭਵਣ ਮਹੀਪ ਸੁਰ ਨਰ ਅਸੁਰ ਨੇਤ ਨੇਤ ਬਨ ਤ੍ਰਿਣ ਕਹਤ ॥",
     "english": "Rulers of the three worlds, gods, humans, demons, forests and grasses all say that You are beyond every description",
-    "start": 15.32,
-    "end": 19.18
+    "start": 30.8,
+    "end": 35.64
   },
   {
     "id": 11,
@@ -95,8 +95,8 @@
     "metre": "ਛਪੈ",
     "text": "ਤਵ ਸਰਬ ਨਾਮ ਕਥੈ ਕਵਨ ਕਰਮ ਨਾਮ ਬਰਨਤ ਸੁਮਤਿ ॥੧॥",
     "english": "Who can tell all Your names? With the wisdom granted me, I describe the names revealed through Your deeds",
-    "start": 19.18,
-    "end": 22.31
+    "start": 35.64,
+    "end": 40.06
   },
   {
     "id": 12,
@@ -104,8 +104,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥",
     "english": "Bhujang Prayat · a metre with a flowing, serpent-like motion",
-    "start": 22.31,
-    "end": 24.625
+    "start": 40.06,
+    "end": 42
   },
   {
     "id": 13,
@@ -113,8 +113,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤ੍ਵੰ ਅਕਾਲੇ ॥",
     "english": "I bow to You, timeless",
-    "start": 24.625,
-    "end": 25.847
+    "start": 42,
+    "end": 43.18
   },
   {
     "id": 14,
@@ -122,8 +122,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤ੍ਵੰ ਕ੍ਰਿਪਾਲੇ ॥",
     "english": "I bow to You, merciful",
-    "start": 25.847,
-    "end": 27.335
+    "start": 43.18,
+    "end": 44.62
   },
   {
     "id": 15,
@@ -131,8 +131,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਰੂਪੇ ॥",
     "english": "I bow to You, formless",
-    "start": 27.335,
-    "end": 28.367
+    "start": 44.62,
+    "end": 45.76
   },
   {
     "id": 16,
@@ -140,8 +140,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਨੂਪੇ ॥੨॥",
     "english": "I bow to You, incomparable",
-    "start": 28.367,
-    "end": 29.685
+    "start": 45.76,
+    "end": 47.2
   },
   {
     "id": 17,
@@ -149,8 +149,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਭੇਖੇ ॥",
     "english": "I bow to You, beyond outward garb",
-    "start": 29.685,
-    "end": 30.527
+    "start": 47.2,
+    "end": 48.34
   },
   {
     "id": 18,
@@ -158,8 +158,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਲੇਖੇ ॥",
     "english": "I bow to You, beyond description",
-    "start": 30.527,
-    "end": 32.005
+    "start": 48.34,
+    "end": 49.78
   },
   {
     "id": 19,
@@ -167,8 +167,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਕਾਏ ॥",
     "english": "I bow to You, bodiless",
-    "start": 32.005,
-    "end": 33.077
+    "start": 49.78,
+    "end": 50.88
   },
   {
     "id": 20,
@@ -176,8 +176,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਜਾਏ ॥੩॥",
     "english": "I bow to You, unborn",
-    "start": 33.077,
-    "end": 34.355
+    "start": 50.88,
+    "end": 52.22
   },
   {
     "id": 21,
@@ -185,8 +185,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਗੰਜੇ ॥",
     "english": "I bow to You, invincible",
-    "start": 34.355,
-    "end": 35.407
+    "start": 52.22,
+    "end": 53.32
   },
   {
     "id": 22,
@@ -194,8 +194,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਭੰਜੇ ॥",
     "english": "I bow to You, unbreakable",
-    "start": 35.407,
-    "end": 36.685
+    "start": 53.32,
+    "end": 54.64
   },
   {
     "id": 23,
@@ -203,8 +203,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਨਾਮੇ ॥",
     "english": "I bow to You, beyond names",
-    "start": 36.685,
-    "end": 37.787
+    "start": 54.64,
+    "end": 55.72
   },
   {
     "id": 24,
@@ -212,8 +212,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਠਾਮੇ ॥੪॥",
     "english": "I bow to You, bound to no place",
-    "start": 37.787,
-    "end": 40.425
+    "start": 55.72,
+    "end": 57.14
   },
   {
     "id": 25,
@@ -221,8 +221,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਕਰਮੰ ॥",
     "english": "I bow to You, beyond karma",
-    "start": 40.425,
-    "end": 41.467
+    "start": 57.14,
+    "end": 58.22
   },
   {
     "id": 26,
@@ -230,8 +230,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਧਰਮੰ ॥",
     "english": "I bow to You, not bound by religious law",
-    "start": 41.467,
-    "end": 42.755
+    "start": 58.22,
+    "end": 59.58
   },
   {
     "id": 27,
@@ -239,8 +239,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਨਾਮੰ ॥",
     "english": "I bow to You, nameless",
-    "start": 42.755,
-    "end": 43.867
+    "start": 59.58,
+    "end": 60.68
   },
   {
     "id": 28,
@@ -248,8 +248,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਧਾਮੰ ॥੫॥",
     "english": "I bow to You, without fixed abode",
-    "start": 43.867,
-    "end": 45.145
+    "start": 60.68,
+    "end": 62.08
   },
   {
     "id": 29,
@@ -257,8 +257,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਜੀਤੇ ॥",
     "english": "I bow to You, unconquered",
-    "start": 45.145,
-    "end": 46.007
+    "start": 62.08,
+    "end": 63.16
   },
   {
     "id": 30,
@@ -266,8 +266,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਭੀਤੇ ॥",
     "english": "I bow to You, fearless",
-    "start": 46.007,
-    "end": 47.495
+    "start": 63.16,
+    "end": 64.58
   },
   {
     "id": 31,
@@ -275,8 +275,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਬਾਹੇ ॥",
     "english": "I bow to You, independent of support",
-    "start": 47.495,
-    "end": 48.587
+    "start": 64.58,
+    "end": 65.64
   },
   {
     "id": 32,
@@ -284,8 +284,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਢਾਹੇ ॥੬॥",
     "english": "I bow to You, indestructible",
-    "start": 48.587,
-    "end": 49.845
+    "start": 65.64,
+    "end": 67.02
   },
   {
     "id": 33,
@@ -293,8 +293,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਨੀਲੇ ॥",
     "english": "I bow to You, without colour",
-    "start": 49.845,
-    "end": 50.887
+    "start": 67.02,
+    "end": 68.04
   },
   {
     "id": 34,
@@ -302,8 +302,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਨਾਦੇ ॥",
     "english": "I bow to You, beginningless",
-    "start": 50.887,
-    "end": 52.175
+    "start": 68.04,
+    "end": 69.36
   },
   {
     "id": 35,
@@ -311,8 +311,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਛੇਦੇ ॥",
     "english": "I bow to You, indivisible",
-    "start": 52.175,
-    "end": 53.237
+    "start": 69.36,
+    "end": 70.38
   },
   {
     "id": 36,
@@ -320,8 +320,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਗਾਧੇ ॥੭॥",
     "english": "I bow to You, unfathomable",
-    "start": 53.237,
-    "end": 54.565
+    "start": 70.38,
+    "end": 71.76
   },
   {
     "id": 37,
@@ -329,8 +329,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਗੰਜੇ ॥",
     "english": "I bow to You, invincible",
-    "start": 54.565,
-    "end": 55.647
+    "start": 71.76,
+    "end": 72.78
   },
   {
     "id": 38,
@@ -338,8 +338,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਭੰਜੇ ॥",
     "english": "I bow to You, unbreakable",
-    "start": 55.647,
-    "end": 56.895
+    "start": 72.78,
+    "end": 74.14
   },
   {
     "id": 39,
@@ -347,8 +347,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਉਦਾਰੇ ॥",
     "english": "I bow to You, generous",
-    "start": 56.895,
-    "end": 57.977
+    "start": 74.14,
+    "end": 75.16
   },
   {
     "id": 40,
@@ -356,8 +356,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਪਾਰੇ ॥੮॥",
     "english": "I bow to You, limitless",
-    "start": 57.977,
-    "end": 59.285
+    "start": 75.16,
+    "end": 76.48
   },
   {
     "id": 41,
@@ -365,8 +365,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਸੁ ਏਕੈ ॥",
     "english": "I bow to You, the One alone",
-    "start": 59.285,
-    "end": 60.147
+    "start": 76.48,
+    "end": 77.56
   },
   {
     "id": 42,
@@ -374,8 +374,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਨੇਕੈ ॥",
     "english": "I bow to You, many",
-    "start": 60.147,
-    "end": 61.615
+    "start": 77.56,
+    "end": 78.88
   },
   {
     "id": 43,
@@ -383,8 +383,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਭੂਤੇ ॥",
     "english": "I bow to You, beyond material existence",
-    "start": 61.615,
-    "end": 62.657
+    "start": 78.88,
+    "end": 79.92
   },
   {
     "id": 44,
@@ -392,8 +392,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਜੂਪੇ ॥੯॥",
     "english": "I bow to You, unbound",
-    "start": 62.657,
-    "end": 63.925
+    "start": 79.92,
+    "end": 81.22
   },
   {
     "id": 45,
@@ -401,8 +401,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਕਰਮੇ ॥",
     "english": "I bow to You, beyond karma",
-    "start": 63.925,
-    "end": 65.047
+    "start": 81.22,
+    "end": 82.26
   },
   {
     "id": 46,
@@ -410,8 +410,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਭਰਮੇ ॥",
     "english": "I bow to You, free of doubt",
-    "start": 65.047,
-    "end": 67.485
+    "start": 82.26,
+    "end": 83.64
   },
   {
     "id": 47,
@@ -419,8 +419,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਦੇਸੇ ॥",
     "english": "I bow to You, beyond borders",
-    "start": 67.485,
-    "end": 68.337
+    "start": 83.64,
+    "end": 84.7
   },
   {
     "id": 48,
@@ -428,8 +428,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਭੇਸੇ ॥੧੦॥",
     "english": "I bow to You, beyond attire",
-    "start": 68.337,
-    "end": 69.795
+    "start": 84.7,
+    "end": 86.12
   },
   {
     "id": 49,
@@ -437,8 +437,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਨਾਮੇ ॥",
     "english": "I bow to You, beyond names",
-    "start": 69.795,
-    "end": 70.887
+    "start": 86.12,
+    "end": 87.18
   },
   {
     "id": 50,
@@ -446,8 +446,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਕਾਮੇ ॥",
     "english": "I bow to You, desireless",
-    "start": 70.887,
-    "end": 72.155
+    "start": 87.18,
+    "end": 88.52
   },
   {
     "id": 51,
@@ -455,8 +455,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਧਾਤੇ ॥",
     "english": "I bow to You, beyond material elements",
-    "start": 72.155,
-    "end": 72.987
+    "start": 88.52,
+    "end": 89.58
   },
   {
     "id": 52,
@@ -464,8 +464,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਘਾਤੇ ॥੧੧॥",
     "english": "I bow to You, beyond harm",
-    "start": 72.987,
-    "end": 74.365
+    "start": 89.58,
+    "end": 91
   },
   {
     "id": 53,
@@ -473,8 +473,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਧੂਤੇ ॥",
     "english": "I bow to You, unstained",
-    "start": 74.365,
-    "end": 75.217
+    "start": 91,
+    "end": 92.06
   },
   {
     "id": 54,
@@ -482,8 +482,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਭੂਤੇ ॥",
     "english": "I bow to You, beyond material existence",
-    "start": 75.217,
-    "end": 78.955
+    "start": 92.06,
+    "end": 93.42
   },
   {
     "id": 55,
@@ -491,8 +491,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਲੋਕੇ ॥",
     "english": "I bow to You, beyond worldly sight",
-    "start": 78.955,
-    "end": 79.847
+    "start": 93.42,
+    "end": 94.44
   },
   {
     "id": 56,
@@ -500,8 +500,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਸੋਕੇ ॥੧੨॥",
     "english": "I bow to You, free of sorrow",
-    "start": 79.847,
-    "end": 81.335
+    "start": 94.44,
+    "end": 95.82
   },
   {
     "id": 57,
@@ -509,8 +509,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਤਾਪੇ ॥",
     "english": "I bow to You, free of suffering",
-    "start": 81.335,
-    "end": 82.217
+    "start": 95.82,
+    "end": 96.86
   },
   {
     "id": 58,
@@ -518,8 +518,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਥਾਪੇ ॥",
     "english": "I bow to You, established by none",
-    "start": 82.217,
-    "end": 83.725
+    "start": 96.86,
+    "end": 98.24
   },
   {
     "id": 59,
@@ -527,8 +527,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਤ੍ਰਿਮਾਨੇ ॥",
     "english": "I bow to You, honoured in three worlds",
-    "start": 83.725,
-    "end": 84.827
+    "start": 98.24,
+    "end": 99.28
   },
   {
     "id": 60,
@@ -536,8 +536,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨਿਧਾਨੇ ॥੧੩॥",
     "english": "I bow to You, treasure",
-    "start": 84.827,
-    "end": 87.355
+    "start": 99.28,
+    "end": 100.6
   },
   {
     "id": 61,
@@ -545,8 +545,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਗਾਹੇ ॥",
     "english": "I bow to You, unfathomable",
-    "start": 87.355,
-    "end": 88.437
+    "start": 100.6,
+    "end": 101.66
   },
   {
     "id": 62,
@@ -554,8 +554,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਬਾਹੇ ॥",
     "english": "I bow to You, independent of support",
-    "start": 88.437,
-    "end": 89.675
+    "start": 101.66,
+    "end": 103
   },
   {
     "id": 63,
@@ -563,8 +563,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਤ੍ਰਿਬਰਗੇ ॥",
     "english": "I bow to You, source of the three aims of life",
-    "start": 89.675,
-    "end": 90.767
+    "start": 103,
+    "end": 104.04
   },
   {
     "id": 64,
@@ -572,8 +572,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਸਰਗੇ ॥੧੪॥",
     "english": "I bow to You, uncreated",
-    "start": 90.767,
-    "end": 91.995
+    "start": 104.04,
+    "end": 105.4
   },
   {
     "id": 65,
@@ -581,8 +581,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਪ੍ਰਭੋਗੇ ॥",
     "english": "I bow to You, enjoyer of all",
-    "start": 91.995,
-    "end": 93.097
+    "start": 105.4,
+    "end": 106.52
   },
   {
     "id": 66,
@@ -590,8 +590,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਸੁਜੋਗੇ ॥",
     "english": "I bow to You, perfectly united",
-    "start": 93.097,
-    "end": 94.395
+    "start": 106.52,
+    "end": 107.84
   },
   {
     "id": 67,
@@ -599,8 +599,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਰੰਗੇ ॥",
     "english": "I bow to You, colourless",
-    "start": 94.395,
-    "end": 95.467
+    "start": 107.84,
+    "end": 108.86
   },
   {
     "id": 68,
@@ -608,8 +608,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਭੰਗੇ ॥੧੫॥",
     "english": "I bow to You, indestructible",
-    "start": 95.467,
-    "end": 96.715
+    "start": 108.86,
+    "end": 110.14
   },
   {
     "id": 69,
@@ -617,8 +617,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਗੰਮੇ ॥",
     "english": "I bow to You, beyond reach",
-    "start": 96.715,
-    "end": 97.797
+    "start": 110.14,
+    "end": 111.14
   },
   {
     "id": 70,
@@ -626,8 +626,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤਸਤੁ ਰੰਮੇ ॥",
     "english": "I bow to You, pervading all",
-    "start": 97.797,
-    "end": 99.055
+    "start": 111.14,
+    "end": 112.5
   },
   {
     "id": 71,
@@ -635,8 +635,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਜਲਾਸਰੇ ॥",
     "english": "I bow to You, support of waters",
-    "start": 99.055,
-    "end": 99.967
+    "start": 112.5,
+    "end": 113.58
   },
   {
     "id": 72,
@@ -644,8 +644,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨਿਰਾਸਰੇ ॥੧੬॥",
     "english": "I bow to You, needing no support",
-    "start": 99.967,
-    "end": 101.505
+    "start": 113.58,
+    "end": 114.94
   },
   {
     "id": 73,
@@ -653,8 +653,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਜਾਤੇ ॥",
     "english": "I bow to You, without caste",
-    "start": 101.505,
-    "end": 102.587
+    "start": 114.94,
+    "end": 115.96
   },
   {
     "id": 74,
@@ -662,8 +662,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਪਾਤੇ ॥",
     "english": "I bow to You, without lineage",
-    "start": 102.587,
-    "end": 103.975
+    "start": 115.96,
+    "end": 117.3
   },
   {
     "id": 75,
@@ -671,8 +671,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਮਜਬੇ ॥",
     "english": "I bow to You, beyond creeds",
-    "start": 103.975,
-    "end": 105.107
+    "start": 117.3,
+    "end": 118.3
   },
   {
     "id": 76,
@@ -680,8 +680,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤਸਤੁ ਅਜਬੇ ॥੧੭॥",
     "english": "I bow to You, wondrous",
-    "start": 105.107,
-    "end": 106.465
+    "start": 118.3,
+    "end": 119.68
   },
   {
     "id": 77,
@@ -689,8 +689,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਦੇਸੰ ਅਦੇਸੇ ॥",
     "english": "I bow to You, the One beyond all lands",
-    "start": 106.465,
-    "end": 107.417
+    "start": 119.68,
+    "end": 120.68
   },
   {
     "id": 78,
@@ -698,8 +698,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਭੇਸੇ ॥",
     "english": "I bow to You, beyond garb",
-    "start": 107.417,
-    "end": 108.925
+    "start": 120.68,
+    "end": 122.08
   },
   {
     "id": 79,
@@ -707,8 +707,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਧਾਮੇ ॥",
     "english": "I bow to You, without fixed abode",
-    "start": 108.925,
-    "end": 110.007
+    "start": 122.08,
+    "end": 123.12
   },
   {
     "id": 80,
@@ -716,8 +716,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਬਾਮੇ ॥੧੮॥",
     "english": "I bow to You, without consort",
-    "start": 110.007,
-    "end": 111.305
+    "start": 123.12,
+    "end": 124.42
   },
   {
     "id": 81,
@@ -725,8 +725,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਕਾਲੇ ॥",
     "english": "I bow to You, death for all",
-    "start": 111.305,
-    "end": 112.407
+    "start": 124.42,
+    "end": 125.44
   },
   {
     "id": 82,
@@ -734,8 +734,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਦਿਆਲੇ ॥",
     "english": "I bow to You, merciful to all",
-    "start": 112.407,
-    "end": 113.665
+    "start": 125.44,
+    "end": 126.72
   },
   {
     "id": 83,
@@ -743,8 +743,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਰੂਪੇ ॥",
     "english": "I bow to You, present in every form",
-    "start": 113.665,
-    "end": 114.557
+    "start": 126.72,
+    "end": 127.68
   },
   {
     "id": 84,
@@ -752,8 +752,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਭੂਪੇ ॥੧੯॥",
     "english": "I bow to You, ruler of all",
-    "start": 114.557,
-    "end": 116.015
+    "start": 127.68,
+    "end": 128.98
   },
   {
     "id": 85,
@@ -761,8 +761,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਖਾਪੇ ॥",
     "english": "I bow to You, the One who dissolves all",
-    "start": 116.015,
-    "end": 116.907
+    "start": 128.98,
+    "end": 129.96
   },
   {
     "id": 86,
@@ -770,8 +770,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਥਾਪੇ ॥",
     "english": "I bow to You, the One who establishes all",
-    "start": 116.907,
-    "end": 118.405
+    "start": 129.96,
+    "end": 131.3
   },
   {
     "id": 87,
@@ -779,8 +779,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਕਾਲੇ ॥",
     "english": "I bow to You, death for all",
-    "start": 118.405,
-    "end": 119.487
+    "start": 131.3,
+    "end": 132.28
   },
   {
     "id": 88,
@@ -788,8 +788,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਪਾਲੇ ॥੨੦॥",
     "english": "I bow to You, sustainer of all",
-    "start": 119.487,
-    "end": 122.375
+    "start": 132.28,
+    "end": 133.58
   },
   {
     "id": 89,
@@ -797,8 +797,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤਸਤੁ ਦੇਵੈ ॥",
     "english": "I bow to You, divine One",
-    "start": 122.375,
-    "end": 123.567
+    "start": 133.58,
+    "end": 134.66
   },
   {
     "id": 90,
@@ -806,8 +806,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਭੇਵੈ ॥",
     "english": "I bow to You, whose mystery is hidden",
-    "start": 123.567,
-    "end": 124.865
+    "start": 134.66,
+    "end": 136.02
   },
   {
     "id": 91,
@@ -815,8 +815,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਜਨਮੇ ॥",
     "english": "I bow to You, unborn",
-    "start": 124.865,
-    "end": 125.947
+    "start": 136.02,
+    "end": 137.06
   },
   {
     "id": 92,
@@ -824,8 +824,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਸੁਬਨਮੇ ॥੨੧॥",
     "english": "I bow to You, beautifully manifest",
-    "start": 125.947,
-    "end": 127.255
+    "start": 137.06,
+    "end": 138.44
   },
   {
     "id": 93,
@@ -833,8 +833,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਗਉਨੇ ॥",
     "english": "I bow to You, moving everywhere",
-    "start": 127.255,
-    "end": 128.337
+    "start": 138.44,
+    "end": 139.44
   },
   {
     "id": 94,
@@ -842,8 +842,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਭਉਨੇ ॥",
     "english": "I bow to You, present in all worlds",
-    "start": 128.337,
-    "end": 129.615
+    "start": 139.44,
+    "end": 140.78
   },
   {
     "id": 95,
@@ -851,8 +851,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਰੰਗੇ ॥",
     "english": "I bow to You, manifest in every colour",
-    "start": 129.615,
-    "end": 130.647
+    "start": 140.78,
+    "end": 141.76
   },
   {
     "id": 96,
@@ -860,8 +860,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਭੰਗੇ ॥੨੨॥",
     "english": "I bow to You, the One who dissolves everything",
-    "start": 130.647,
-    "end": 131.935
+    "start": 141.76,
+    "end": 143.06
   },
   {
     "id": 97,
@@ -869,8 +869,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਕਾਲ ਕਾਲੇ ॥",
     "english": "I bow to You, death even to death",
-    "start": 131.935,
-    "end": 133.057
+    "start": 143.06,
+    "end": 144.08
   },
   {
     "id": 98,
@@ -878,8 +878,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤਸਤੁ ਦਿਆਲੇ ॥",
     "english": "I bow to You, compassionate",
-    "start": 133.057,
-    "end": 134.435
+    "start": 144.08,
+    "end": 145.4
   },
   {
     "id": 99,
@@ -887,8 +887,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਬਰਨੇ ॥",
     "english": "I bow to You, without colour or caste",
-    "start": 134.435,
-    "end": 135.527
+    "start": 145.4,
+    "end": 146.42
   },
   {
     "id": 100,
@@ -896,8 +896,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਮਰਨੇ ॥੨੩॥",
     "english": "I bow to You, deathless",
-    "start": 135.527,
-    "end": 136.895
+    "start": 146.42,
+    "end": 147.78
   },
   {
     "id": 101,
@@ -905,8 +905,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਜਰਾਰੰ ॥",
     "english": "I bow to You, destroyer",
-    "start": 136.895,
-    "end": 137.947
+    "start": 147.78,
+    "end": 148.8
   },
   {
     "id": 102,
@@ -914,8 +914,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਕ੍ਰਿਤਾਰੰ ॥",
     "english": "I bow to You, creator",
-    "start": 137.947,
-    "end": 139.355
+    "start": 148.8,
+    "end": 150.06
   },
   {
     "id": 103,
@@ -923,8 +923,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਧੰਧੇ ॥",
     "english": "I bow to You, present in every undertaking",
-    "start": 139.355,
-    "end": 140.437
+    "start": 150.06,
+    "end": 151.08
   },
   {
     "id": 104,
@@ -932,8 +932,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋਸਤ ਅਬੰਧੇ ॥੨੪॥",
     "english": "I bow to You, unbound",
-    "start": 140.437,
-    "end": 141.765
+    "start": 151.08,
+    "end": 152.38
   },
   {
     "id": 105,
@@ -941,8 +941,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਸਾਕੇ ॥",
     "english": "I bow to You, without kinship ties",
-    "start": 141.765,
-    "end": 142.687
+    "start": 152.38,
+    "end": 153.44
   },
   {
     "id": 106,
@@ -950,8 +950,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਨ੍ਰਿਬਾਕੇ ॥",
     "english": "I bow to You, beyond speech",
-    "start": 142.687,
-    "end": 144.225
+    "start": 153.44,
+    "end": 154.8
   },
   {
     "id": 107,
@@ -959,8 +959,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਰਹੀਮੇ ॥",
     "english": "I bow to You, merciful",
-    "start": 144.225,
-    "end": 145.297
+    "start": 154.8,
+    "end": 155.76
   },
   {
     "id": 108,
@@ -968,8 +968,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਕਰੀਮੇ ॥੨੫॥",
     "english": "I bow to You, generous",
-    "start": 145.297,
-    "end": 146.575
+    "start": 155.76,
+    "end": 157.1
   },
   {
     "id": 109,
@@ -977,8 +977,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਅਨੰਤੇ ॥",
     "english": "I bow to You, infinite",
-    "start": 146.575,
-    "end": 147.497
+    "start": 157.1,
+    "end": 158.14
   },
   {
     "id": 110,
@@ -986,8 +986,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਮਹੰਤੇ ॥",
     "english": "I bow to You, supreme",
-    "start": 147.497,
-    "end": 149.005
+    "start": 158.14,
+    "end": 159.5
   },
   {
     "id": 111,
@@ -995,8 +995,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤਸਤੁ ਰਾਗੇ ॥",
     "english": "I bow to You, melody or love",
-    "start": 149.005,
-    "end": 150.137
+    "start": 159.5,
+    "end": 160.52
   },
   {
     "id": 112,
@@ -1004,8 +1004,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਸੁਹਾਗੇ ॥੨੬॥",
     "english": "I bow to You, blessed union",
-    "start": 150.137,
-    "end": 151.425
+    "start": 160.52,
+    "end": 161.88
   },
   {
     "id": 113,
@@ -1013,8 +1013,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਸੋਖੰ ॥",
     "english": "I bow to You, absorber of all",
-    "start": 151.425,
-    "end": 152.377
+    "start": 161.88,
+    "end": 162.92
   },
   {
     "id": 114,
@@ -1022,8 +1022,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਪੋਖੰ ॥",
     "english": "I bow to You, nourisher of all",
-    "start": 152.377,
-    "end": 153.935
+    "start": 162.92,
+    "end": 164.3
   },
   {
     "id": 115,
@@ -1031,8 +1031,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਕਰਤਾ ॥",
     "english": "I bow to You, creator of all",
-    "start": 153.935,
-    "end": 154.817
+    "start": 164.3,
+    "end": 165.34
   },
   {
     "id": 116,
@@ -1040,8 +1040,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਹਰਤਾ ॥੨੭॥",
     "english": "I bow to You, remover of all",
-    "start": 154.817,
-    "end": 156.305
+    "start": 165.34,
+    "end": 166.68
   },
   {
     "id": 117,
@@ -1049,8 +1049,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਜੋਗ ਜੋਗੇ ॥",
     "english": "I bow to You, the essence of spiritual union",
-    "start": 156.305,
-    "end": 157.387
+    "start": 166.68,
+    "end": 167.7
   },
   {
     "id": 118,
@@ -1058,8 +1058,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਭੋਗ ਭੋਗੇ ॥",
     "english": "I bow to You, the essence of enjoyment",
-    "start": 157.387,
-    "end": 158.625
+    "start": 167.7,
+    "end": 169.06
   },
   {
     "id": 119,
@@ -1067,8 +1067,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਦਿਆਲੇ ॥",
     "english": "I bow to You, compassionate to all",
-    "start": 158.625,
-    "end": 159.727
+    "start": 169.06,
+    "end": 170.08
   },
   {
     "id": 120,
@@ -1076,8 +1076,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਪਾਲੇ ॥੨੮॥",
     "english": "I bow to You, guardian of all",
-    "start": 159.727,
-    "end": 160.77
+    "start": 170.08,
+    "end": 171.46
   },
   {
     "id": 121,
@@ -1085,8 +1085,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਚਾਚਰੀ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥",
     "english": "Chachari metre · By Your grace",
-    "start": 160.77,
-    "end": 163.905
+    "start": 171.46,
+    "end": 174.56
   },
   {
     "id": 122,
@@ -1094,8 +1094,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਰੂਪ ਹੈਂ ॥",
     "english": "You are formless",
-    "start": 163.905,
-    "end": 164.447
+    "start": 174.56,
+    "end": 175.24
   },
   {
     "id": 123,
@@ -1103,8 +1103,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨੂਪ ਹੈਂ ॥",
     "english": "You are incomparable",
-    "start": 164.447,
-    "end": 164.937
+    "start": 175.24,
+    "end": 175.92
   },
   {
     "id": 124,
@@ -1112,8 +1112,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜੂ ਹੈਂ ॥",
     "english": "You are unborn",
-    "start": 164.937,
-    "end": 165.457
+    "start": 175.92,
+    "end": 176.54
   },
   {
     "id": 125,
@@ -1121,8 +1121,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੂ ਹੈਂ ॥੨੯॥",
     "english": "You are self-existent",
-    "start": 165.457,
-    "end": 166.165
+    "start": 176.54,
+    "end": 177.48
   },
   {
     "id": 126,
@@ -1130,8 +1130,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਲੇਖ ਹੈਂ ॥",
     "english": "You are indescribable",
-    "start": 166.165,
-    "end": 166.837
+    "start": 177.48,
+    "end": 178.12
   },
   {
     "id": 127,
@@ -1139,8 +1139,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੇਖ ਹੈਂ ॥",
     "english": "You are beyond attire",
-    "start": 166.837,
-    "end": 167.307
+    "start": 178.12,
+    "end": 178.76
   },
   {
     "id": 128,
@@ -1148,8 +1148,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨਾਮ ਹੈਂ ॥",
     "english": "You are beyond names",
-    "start": 167.307,
-    "end": 167.907
+    "start": 178.76,
+    "end": 179.38
   },
   {
     "id": 129,
@@ -1157,8 +1157,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਕਾਮ ਹੈਂ ॥੩੦॥",
     "english": "You are desireless",
-    "start": 167.907,
-    "end": 168.705
+    "start": 179.38,
+    "end": 180.42
   },
   {
     "id": 130,
@@ -1166,8 +1166,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਧੇ ਹੈਂ ॥",
     "english": "You are without foundation",
-    "start": 168.705,
-    "end": 169.267
+    "start": 180.42,
+    "end": 181.06
   },
   {
     "id": 131,
@@ -1175,8 +1175,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੇ ਹੈਂ ॥",
     "english": "You are without fear",
-    "start": 169.267,
-    "end": 169.897
+    "start": 181.06,
+    "end": 181.7
   },
   {
     "id": 132,
@@ -1184,8 +1184,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜੀਤ ਹੈਂ ॥",
     "english": "You are unconquered",
-    "start": 169.897,
-    "end": 170.517
+    "start": 181.7,
+    "end": 182.32
   },
   {
     "id": 133,
@@ -1193,8 +1193,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੀਤ ਹੈਂ ॥੩੧॥",
     "english": "You are fearless",
-    "start": 170.517,
-    "end": 171.355
+    "start": 182.32,
+    "end": 183.32
   },
   {
     "id": 134,
@@ -1202,8 +1202,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਤ੍ਰਿਮਾਨ ਹੈਂ ॥",
     "english": "You are honoured in three worlds",
-    "start": 171.355,
-    "end": 171.977
+    "start": 183.32,
+    "end": 184
   },
   {
     "id": 135,
@@ -1211,8 +1211,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨਿਧਾਨ ਹੈਂ ॥",
     "english": "You are the treasure",
-    "start": 171.977,
-    "end": 172.667
+    "start": 184,
+    "end": 184.96
   },
   {
     "id": 136,
@@ -1220,8 +1220,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਤ੍ਰਿਬਰਗ ਹੈਂ ॥",
     "english": "You are the source of the three aims",
-    "start": 172.667,
-    "end": 173.267
+    "start": 184.96,
+    "end": 185.66
   },
   {
     "id": 137,
@@ -1229,8 +1229,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਸਰਗ ਹੈਂ ॥੩੨॥",
     "english": "You are uncreated",
-    "start": 173.267,
-    "end": 174.065
+    "start": 185.66,
+    "end": 186.68
   },
   {
     "id": 138,
@@ -1238,8 +1238,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨੀਲ ਹੈਂ ॥",
     "english": "You are colourless",
-    "start": 174.065,
-    "end": 174.697
+    "start": 186.68,
+    "end": 187.32
   },
   {
     "id": 139,
@@ -1247,8 +1247,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨਾਦਿ ਹੈਂ ॥",
     "english": "You are beginningless",
-    "start": 174.697,
-    "end": 175.317
+    "start": 187.32,
+    "end": 187.96
   },
   {
     "id": 140,
@@ -1256,8 +1256,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜੇ ਹੈਂ ॥",
     "english": "You are unconquered",
-    "start": 175.317,
-    "end": 175.917
+    "start": 187.96,
+    "end": 188.58
   },
   {
     "id": 141,
@@ -1265,8 +1265,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜਾਦਿ ਹੈਂ ॥੩੩॥",
     "english": "You are free",
-    "start": 175.917,
-    "end": 176.725
+    "start": 188.58,
+    "end": 189.68
   },
   {
     "id": 142,
@@ -1274,8 +1274,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜਨਮ ਹੈਂ ॥",
     "english": "You are unborn",
-    "start": 176.725,
-    "end": 177.337
+    "start": 189.68,
+    "end": 190.34
   },
   {
     "id": 143,
@@ -1283,8 +1283,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਬਰਨ ਹੈਂ ॥",
     "english": "You are beyond caste or colour",
-    "start": 177.337,
-    "end": 177.967
+    "start": 190.34,
+    "end": 190.98
   },
   {
     "id": 144,
@@ -1292,8 +1292,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੂਤ ਹੈਂ ॥",
     "english": "You are immaterial",
-    "start": 177.967,
-    "end": 178.607
+    "start": 190.98,
+    "end": 191.58
   },
   {
     "id": 145,
@@ -1301,8 +1301,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭਰਨ ਹੈਂ ॥੩੪॥",
     "english": "You are beyond adornment",
-    "start": 178.607,
-    "end": 179.395
+    "start": 191.58,
+    "end": 192.66
   },
   {
     "id": 146,
@@ -1310,8 +1310,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਗੰਜ ਹੈਂ ॥",
     "english": "You are invincible",
-    "start": 179.395,
-    "end": 180.017
+    "start": 192.66,
+    "end": 193.28
   },
   {
     "id": 147,
@@ -1319,8 +1319,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੰਜ ਹੈਂ ॥",
     "english": "You are unbreakable",
-    "start": 180.017,
-    "end": 180.677
+    "start": 193.28,
+    "end": 193.94
   },
   {
     "id": 148,
@@ -1328,8 +1328,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਝੂਝ ਹੈਂ ॥",
     "english": "You are beyond conflict",
-    "start": 180.677,
-    "end": 181.307
+    "start": 193.94,
+    "end": 194.58
   },
   {
     "id": 149,
@@ -1337,8 +1337,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਝੰਝ ਹੈਂ ॥੩੫॥",
     "english": "You are free of entanglements",
-    "start": 181.307,
-    "end": 182.105
+    "start": 194.58,
+    "end": 195.66
   },
   {
     "id": 150,
@@ -1346,8 +1346,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਮੀਕ ਹੈਂ ॥",
     "english": "You are profound",
-    "start": 182.105,
-    "end": 182.737
+    "start": 195.66,
+    "end": 196.28
   },
   {
     "id": 151,
@@ -1355,8 +1355,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਰਫ਼ੀਕ ਹੈਂ ॥",
     "english": "You are our companion",
-    "start": 182.737,
-    "end": 183.327
+    "start": 196.28,
+    "end": 196.94
   },
   {
     "id": 152,
@@ -1364,8 +1364,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਧੰਧ ਹੈਂ ॥",
     "english": "You are free of worldly business",
-    "start": 183.327,
-    "end": 183.977
+    "start": 196.94,
+    "end": 197.58
   },
   {
     "id": 153,
@@ -1373,8 +1373,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਬੰਧ ਹੈਂ ॥੩੬॥",
     "english": "You are unbound",
-    "start": 183.977,
-    "end": 184.775
+    "start": 197.58,
+    "end": 198.58
   },
   {
     "id": 154,
@@ -1382,8 +1382,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ੍ਰਿਬੂਝ ਹੈਂ ॥",
     "english": "You are beyond understanding",
-    "start": 184.775,
-    "end": 185.477
+    "start": 198.58,
+    "end": 199.3
   },
   {
     "id": 155,
@@ -1391,8 +1391,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਸੂਝ ਹੈਂ ॥",
     "english": "You are beyond perception",
-    "start": 185.477,
-    "end": 186.157
+    "start": 199.3,
+    "end": 200.32
   },
   {
     "id": 156,
@@ -1400,8 +1400,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਕਾਲ ਹੈਂ ॥",
     "english": "You are timeless",
-    "start": 186.157,
-    "end": 186.817
+    "start": 200.32,
+    "end": 201.04
   },
   {
     "id": 157,
@@ -1409,8 +1409,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜਾਲ ਹੈਂ ॥੩੭॥",
     "english": "You are unentangled",
-    "start": 186.817,
-    "end": 187.655
+    "start": 201.04,
+    "end": 201.74
   },
   {
     "id": 158,
@@ -1418,8 +1418,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਲਾਹ ਹੈਂ ॥",
     "english": "You are God",
-    "start": 187.655,
-    "end": 188.277
+    "start": 201.74,
+    "end": 202.86
   },
   {
     "id": 159,
@@ -1427,8 +1427,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜਾਹ ਹੈਂ ॥",
     "english": "You are without place",
-    "start": 188.277,
-    "end": 188.947
+    "start": 202.86,
+    "end": 203.5
   },
   {
     "id": 160,
@@ -1436,8 +1436,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨੰਤ ਹੈਂ ॥",
     "english": "You are endless",
-    "start": 188.947,
-    "end": 189.367
+    "start": 203.5,
+    "end": 204.16
   },
   {
     "id": 161,
@@ -1445,8 +1445,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਮਹੰਤ ਹੈਂ ॥੩੮॥",
     "english": "You are supreme",
-    "start": 189.367,
-    "end": 190.365
+    "start": 204.16,
+    "end": 205.24
   },
   {
     "id": 162,
@@ -1454,8 +1454,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਲੀਕ ਹੈਂ ॥",
     "english": "You are without a trace",
-    "start": 190.365,
-    "end": 191.147
+    "start": 205.24,
+    "end": 205.86
   },
   {
     "id": 163,
@@ -1463,8 +1463,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ੍ਰਿਸ੍ਰੀਕ ਹੈਂ ॥",
     "english": "You are without rival",
-    "start": 191.147,
-    "end": 191.677
+    "start": 205.86,
+    "end": 206.54
   },
   {
     "id": 164,
@@ -1472,8 +1472,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ੍ਰਿਲੰਭ ਹੈਂ ॥",
     "english": "You are independent",
-    "start": 191.677,
-    "end": 192.347
+    "start": 206.54,
+    "end": 207.18
   },
   {
     "id": 165,
@@ -1481,8 +1481,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਸੰਭ ਹੈਂ ॥੩੯॥",
     "english": "You are self-existent",
-    "start": 192.347,
-    "end": 193.185
+    "start": 207.18,
+    "end": 208.28
   },
   {
     "id": 166,
@@ -1490,8 +1490,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਗੰਮ ਹੈਂ ॥",
     "english": "You are inaccessible",
-    "start": 193.185,
-    "end": 193.837
+    "start": 208.28,
+    "end": 208.92
   },
   {
     "id": 167,
@@ -1499,8 +1499,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜੰਮ ਹੈਂ ॥",
     "english": "You are unborn",
-    "start": 193.837,
-    "end": 194.487
+    "start": 208.92,
+    "end": 209.58
   },
   {
     "id": 168,
@@ -1508,8 +1508,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੂਤ ਹੈਂ ॥",
     "english": "You are immaterial",
-    "start": 194.487,
-    "end": 195.137
+    "start": 209.58,
+    "end": 210.28
   },
   {
     "id": 169,
@@ -1517,8 +1517,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਛੂਤ ਹੈਂ ॥੪੦॥",
     "english": "You are untouched",
-    "start": 195.137,
-    "end": 195.935
+    "start": 210.28,
+    "end": 211.34
   },
   {
     "id": 170,
@@ -1526,8 +1526,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਲੋਕ ਹੈਂ ॥",
     "english": "You are beyond sight",
-    "start": 195.935,
-    "end": 196.547
+    "start": 211.34,
+    "end": 211.96
   },
   {
     "id": 171,
@@ -1535,8 +1535,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਸੋਕ ਹੈਂ ॥",
     "english": "You are free of grief",
-    "start": 196.547,
-    "end": 197.197
+    "start": 211.96,
+    "end": 212.64
   },
   {
     "id": 172,
@@ -1544,8 +1544,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਕਰਮ ਹੈਂ ॥",
     "english": "You are beyond karma",
-    "start": 197.197,
-    "end": 197.827
+    "start": 212.64,
+    "end": 213.3
   },
   {
     "id": 173,
@@ -1553,8 +1553,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭਰਮ ਹੈਂ ॥੪੧॥",
     "english": "You are free of doubt",
-    "start": 197.827,
-    "end": 198.715
+    "start": 213.3,
+    "end": 213.96
   },
   {
     "id": 174,
@@ -1562,8 +1562,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜੀਤ ਹੈਂ ॥",
     "english": "You are unconquered",
-    "start": 198.715,
-    "end": 199.347
+    "start": 213.96,
+    "end": 215
   },
   {
     "id": 175,
@@ -1571,8 +1571,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੀਤ ਹੈਂ ॥",
     "english": "You are fearless",
-    "start": 199.347,
-    "end": 200.007
+    "start": 215,
+    "end": 215.6
   },
   {
     "id": 176,
@@ -1580,8 +1580,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਬਾਹ ਹੈਂ ॥",
     "english": "You are self-sufficient",
-    "start": 200.007,
-    "end": 200.677
+    "start": 215.6,
+    "end": 216.38
   },
   {
     "id": 177,
@@ -1589,8 +1589,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਗਾਹ ਹੈਂ ॥੪੨॥",
     "english": "You are unfathomable",
-    "start": 200.677,
-    "end": 201.495
+    "start": 216.38,
+    "end": 217.02
   },
   {
     "id": 178,
@@ -1598,8 +1598,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਮਾਨ ਹੈਂ ॥",
     "english": "You are beyond measure",
-    "start": 201.495,
-    "end": 202.237
+    "start": 217.02,
+    "end": 218.06
   },
   {
     "id": 179,
@@ -1607,8 +1607,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨਿਧਾਨ ਹੈਂ ॥",
     "english": "You are the treasure",
-    "start": 202.237,
-    "end": 202.737
+    "start": 218.06,
+    "end": 218.74
   },
   {
     "id": 180,
@@ -1616,8 +1616,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨੇਕ ਹੈਂ ॥",
     "english": "You are many",
-    "start": 202.737,
-    "end": 203.347
+    "start": 218.74,
+    "end": 219.96
   },
   {
     "id": 181,
@@ -1625,8 +1625,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਫਿਰਿ ਏਕ ਹੈਂ ॥੪੩॥",
     "english": "Yet You are One again",
-    "start": 203.347,
-    "end": 203.99
+    "start": 219.96,
+    "end": 221.16
   },
   {
     "id": 182,
@@ -1634,8 +1634,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥",
     "english": "Bhujang Prayat · a metre with a flowing, serpent-like motion",
-    "start": 203.99,
-    "end": 207.175
+    "start": 221.16,
+    "end": 223.22
   },
   {
     "id": 183,
@@ -1643,8 +1643,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਮਾਨੇ ॥",
     "english": "I bow to You, honoured by all",
-    "start": 207.175,
-    "end": 208.317
+    "start": 223.22,
+    "end": 224.26
   },
   {
     "id": 184,
@@ -1652,8 +1652,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਮਸਤੀ ਨਿਧਾਨੇ ॥",
     "english": "Treasure of the whole creation",
-    "start": 208.317,
-    "end": 209.585
+    "start": 224.26,
+    "end": 225.62
   },
   {
     "id": 185,
@@ -1661,8 +1661,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਦੇਵ ਦੇਵੇ ॥",
     "english": "I bow to You, God of gods",
-    "start": 209.585,
-    "end": 210.847
+    "start": 225.62,
+    "end": 226.68
   },
   {
     "id": 186,
@@ -1670,8 +1670,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਭੇਖੀ ਅਭੇਵੇ ॥੪੪॥",
     "english": "Beyond garb and discovery",
-    "start": 210.847,
-    "end": 211.955
+    "start": 226.68,
+    "end": 228.08
   },
   {
     "id": 187,
@@ -1679,8 +1679,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਕਾਲ ਕਾਲੇ ॥",
     "english": "I bow to You, death of death",
-    "start": 211.955,
-    "end": 213.097
+    "start": 228.08,
+    "end": 229.18
   },
   {
     "id": 188,
@@ -1688,8 +1688,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਪਾਲੇ ॥",
     "english": "I bow to You, sustainer of all",
-    "start": 213.097,
-    "end": 214.365
+    "start": 229.18,
+    "end": 230.52
   },
   {
     "id": 189,
@@ -1697,8 +1697,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਗਉਣੇ ॥",
     "english": "I bow to You, moving everywhere",
-    "start": 214.365,
-    "end": 215.457
+    "start": 230.52,
+    "end": 231.54
   },
   {
     "id": 190,
@@ -1706,8 +1706,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਭਉਣੇ ॥੪੫॥",
     "english": "I bow to You, present in all worlds",
-    "start": 215.457,
-    "end": 216.705
+    "start": 231.54,
+    "end": 232.88
   },
   {
     "id": 191,
@@ -1715,8 +1715,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਨੰਗੀ ਅਨਾਥੇ ॥",
     "english": "Bodiless, with no master above You",
-    "start": 216.705,
-    "end": 217.977
+    "start": 232.88,
+    "end": 233.94
   },
   {
     "id": 192,
@@ -1724,8 +1724,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨ੍ਰਿਸੰਗੀ ਪ੍ਰਮਾਥੇ ॥",
     "english": "Unattached, the destroyer",
-    "start": 217.977,
-    "end": 219.105
+    "start": 233.94,
+    "end": 235.46
   },
   {
     "id": 193,
@@ -1733,8 +1733,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਭਾਨ ਭਾਨੇ ॥",
     "english": "I bow to You, the light within the sun",
-    "start": 219.105,
-    "end": 220.207
+    "start": 235.46,
+    "end": 236.58
   },
   {
     "id": 194,
@@ -1742,8 +1742,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਮਾਨ ਮਾਨੇ ॥੪੬॥",
     "english": "I bow to You, the source of honour",
-    "start": 220.207,
-    "end": 221.435
+    "start": 236.58,
+    "end": 237.9
   },
   {
     "id": 195,
@@ -1751,8 +1751,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਚੰਦ੍ਰ ਚੰਦ੍ਰੇ ॥",
     "english": "I bow to You, the light within the moon",
-    "start": 221.435,
-    "end": 222.607
+    "start": 237.9,
+    "end": 238.94
   },
   {
     "id": 196,
@@ -1760,8 +1760,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਭਾਨ ਭਾਨੇ ॥",
     "english": "I bow to You, the brilliance of the sun",
-    "start": 222.607,
-    "end": 223.905
+    "start": 238.94,
+    "end": 240.32
   },
   {
     "id": 197,
@@ -1769,8 +1769,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਗੀਤ ਗੀਤੇ ॥",
     "english": "I bow to You, the song within every song",
-    "start": 223.905,
-    "end": 224.777
+    "start": 240.32,
+    "end": 241.38
   },
   {
     "id": 198,
@@ -1778,8 +1778,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਤਾਨ ਤਾਨੇ ॥੪੭॥",
     "english": "I bow to You, the melody in every tune",
-    "start": 224.777,
-    "end": 226.275
+    "start": 241.38,
+    "end": 242.82
   },
   {
     "id": 199,
@@ -1787,8 +1787,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਨ੍ਰਿੱਤ ਨ੍ਰਿੱਤੇ ॥",
     "english": "I bow to You, the movement in every dance",
-    "start": 226.275,
-    "end": 227.187
+    "start": 242.82,
+    "end": 243.96
   },
   {
     "id": 200,
@@ -1796,8 +1796,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਨਾਦ ਨਾਦੇ ॥",
     "english": "I bow to You, the resonance in every sound",
-    "start": 227.187,
-    "end": 228.695
+    "start": 243.96,
+    "end": 245
   },
   {
     "id": 201,
@@ -1805,8 +1805,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਪਾਨ ਪਾਨੇ ॥",
     "english": "I bow to You, the essence of every drink",
-    "start": 228.695,
-    "end": 229.827
+    "start": 245,
+    "end": 246.1
   },
   {
     "id": 202,
@@ -1814,8 +1814,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਬਾਦ ਬਾਦੇ ॥੪੮॥",
     "english": "I bow to You, the music in every instrument",
-    "start": 229.827,
-    "end": 231.155
+    "start": 246.1,
+    "end": 247.48
   },
   {
     "id": 203,
@@ -1823,8 +1823,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਨੰਗੀ ਅਨਾਮੇ ॥",
     "english": "Without body or name",
-    "start": 231.155,
-    "end": 232.297
+    "start": 247.48,
+    "end": 248.58
   },
   {
     "id": 204,
@@ -1832,8 +1832,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਮਸਤੀ ਸਰੂਪੇ ॥",
     "english": "The form of all creation",
-    "start": 232.297,
-    "end": 233.565
+    "start": 248.58,
+    "end": 250.06
   },
   {
     "id": 205,
@@ -1841,8 +1841,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਪ੍ਰਭੰਗੀ ਪ੍ਰਮਾਥੇ ॥",
     "english": "The One who breaks and overcomes",
-    "start": 233.565,
-    "end": 234.747
+    "start": 250.06,
+    "end": 251.18
   },
   {
     "id": 206,
@@ -1850,8 +1850,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਮਸਤੀ ਬਿਭੂਤੇ ॥੪੯॥",
     "english": "The splendour of all",
-    "start": 234.747,
-    "end": 236.095
+    "start": 251.18,
+    "end": 252.6
   },
   {
     "id": 207,
@@ -1859,8 +1859,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਕਲੰਕੰ ਬਿਨਾ ਨੇਕਲੰਕੀ ਸਰੂਪੇ ॥",
     "english": "Utterly stainless, untouched by any blemish",
-    "start": 236.095,
-    "end": 238.505
+    "start": 252.6,
+    "end": 255.2
   },
   {
     "id": 208,
@@ -1868,8 +1868,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਰਾਜ ਰਾਜੇਸ੍ਵਰੰ ਪਰਮ ਰੂਪੇ ॥੫੦॥",
     "english": "I bow to You, supreme in form, ruler of rulers",
-    "start": 238.505,
-    "end": 240.855
+    "start": 255.2,
+    "end": 257.78
   },
   {
     "id": 209,
@@ -1877,8 +1877,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਜੋਗ ਜੋਗੇਸ੍ਵਰੰ ਪਰਮ ਸਿੱਧੇ ॥",
     "english": "I bow to You, master of yogis, supremely accomplished",
-    "start": 240.855,
-    "end": 243.295
+    "start": 257.78,
+    "end": 260.34
   },
   {
     "id": 210,
@@ -1886,8 +1886,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਰਾਜ ਰਾਜੇਸ੍ਵਰੰ ਪਰਮ ਬ੍ਰਿਧੇ ॥੫੧॥",
     "english": "I bow to You, sovereign of sovereigns, most ancient",
-    "start": 243.295,
-    "end": 247.165
+    "start": 260.34,
+    "end": 262.9
   },
   {
     "id": 211,
@@ -1895,8 +1895,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਸਤ੍ਰ ਪਾਣੇ ॥",
     "english": "I bow to You, bearing weapons in hand",
-    "start": 247.165,
-    "end": 248.337
+    "start": 262.9,
+    "end": 264
   },
   {
     "id": 212,
@@ -1904,8 +1904,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਅਸਤ੍ਰ ਮਾਣੇ ॥",
     "english": "I bow to You, master of weapons",
-    "start": 248.337,
-    "end": 249.675
+    "start": 264,
+    "end": 265.36
   },
   {
     "id": 213,
@@ -1913,8 +1913,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਪਰਮ ਗਿਆਤਾ ॥",
     "english": "I bow to You, supreme knower",
-    "start": 249.675,
-    "end": 250.587
+    "start": 265.36,
+    "end": 266.48
   },
   {
     "id": 214,
@@ -1922,8 +1922,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਲੋਕ ਮਾਤਾ ॥੫੨॥",
     "english": "I bow to You, mother of the world",
-    "start": 250.587,
-    "end": 252.045
+    "start": 266.48,
+    "end": 267.86
   },
   {
     "id": 215,
@@ -1931,8 +1931,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਭੇਖੀ ਅਭਰਮੀ ਅਭੋਗੀ ਅਭੁਗਤੇ ॥",
     "english": "Beyond dress, doubt and the bonds of pleasure",
-    "start": 252.045,
-    "end": 254.475
+    "start": 267.86,
+    "end": 270.44
   },
   {
     "id": 216,
@@ -1940,8 +1940,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਜੋਗ ਜੋਗੇਸ੍ਵਰੰ ਪਰਮ ਜੁਗਤੇ ॥੫੩॥",
     "english": "I bow to You, master of yogis in perfect union",
-    "start": 254.475,
-    "end": 256.925
+    "start": 270.44,
+    "end": 273.04
   },
   {
     "id": 217,
@@ -1949,8 +1949,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਨਿੱਤ ਨਾਰਾਇਣੇ ਕ੍ਰੂਰ ਕਰਮੇ ॥",
     "english": "I bow to You, eternally present, formidable in action",
-    "start": 256.925,
-    "end": 259.275
+    "start": 273.04,
+    "end": 275.54
   },
   {
     "id": 218,
@@ -1958,8 +1958,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਪ੍ਰੇਤ ਅਪ੍ਰੇਤ ਦੇਵੇ ਸੁਧਰਮੇ ॥੫੪॥",
     "english": "I bow to You, beyond spirits and non-spirits, the divine source of righteousness",
-    "start": 259.275,
-    "end": 261.665
+    "start": 275.54,
+    "end": 278.02
   },
   {
     "id": 219,
@@ -1967,8 +1967,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਰੋਗ ਹਰਤਾ ॥",
     "english": "I bow to You, remover of suffering",
-    "start": 261.665,
-    "end": 262.487
+    "start": 278.02,
+    "end": 279.04
   },
   {
     "id": 220,
@@ -1976,8 +1976,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਰਾਗ ਰੂਪੇ ॥",
     "english": "I bow to You, the embodiment of melody",
-    "start": 262.487,
-    "end": 263.895
+    "start": 279.04,
+    "end": 280.14
   },
   {
     "id": 221,
@@ -1985,8 +1985,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਾਹ ਸਾਹੰ ॥",
     "english": "I bow to You, king of kings",
-    "start": 263.895,
-    "end": 264.987
+    "start": 280.14,
+    "end": 281.32
   },
   {
     "id": 222,
@@ -1994,8 +1994,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਭੂਪ ਭੂਪੇ ॥੫੫॥",
     "english": "I bow to You, ruler of rulers",
-    "start": 264.987,
-    "end": 266.325
+    "start": 281.32,
+    "end": 282.8
   },
   {
     "id": 223,
@@ -2003,8 +2003,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਦਾਨ ਦਾਨੇ ॥",
     "english": "I bow to You, giver of gifts",
-    "start": 266.325,
-    "end": 267.427
+    "start": 282.8,
+    "end": 283.9
   },
   {
     "id": 224,
@@ -2012,8 +2012,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਮਾਨ ਮਾਨੇ ॥",
     "english": "I bow to You, honour behind all honour",
-    "start": 267.427,
-    "end": 268.675
+    "start": 283.9,
+    "end": 285.32
   },
   {
     "id": 225,
@@ -2021,8 +2021,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਰੋਗ ਰੋਗੇ ॥",
     "english": "I bow to You, the affliction of affliction itself",
-    "start": 268.675,
-    "end": 269.757
+    "start": 285.32,
+    "end": 286.4
   },
   {
     "id": 226,
@@ -2030,8 +2030,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੰ ਸਨਾਨੇ ॥੫੬॥",
     "english": "I bow to You, source of purification",
-    "start": 269.757,
-    "end": 271.065
+    "start": 286.4,
+    "end": 287.86
   },
   {
     "id": 227,
@@ -2039,8 +2039,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਮੰਤ੍ਰ ਮੰਤ੍ਰੰ ॥",
     "english": "I bow to You, the mantra within every mantra",
-    "start": 271.065,
-    "end": 272.167
+    "start": 287.86,
+    "end": 288.94
   },
   {
     "id": 228,
@@ -2048,8 +2048,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਜੰਤ੍ਰ ਜੰਤ੍ਰੰ ॥",
     "english": "I bow to You, the power in every sacred instrument",
-    "start": 272.167,
-    "end": 273.645
+    "start": 288.94,
+    "end": 290.38
   },
   {
     "id": 229,
@@ -2057,8 +2057,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਇਸਟ ਇਸਟੇ ॥",
     "english": "I bow to You, the beloved of those we revere",
-    "start": 273.645,
-    "end": 274.777
+    "start": 290.38,
+    "end": 291.48
   },
   {
     "id": 230,
@@ -2066,8 +2066,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਤੰਤ੍ਰ ਤੰਤ੍ਰੰ ॥੫੭॥",
     "english": "I bow to You, the essence of every spiritual practice",
-    "start": 274.777,
-    "end": 276.255
+    "start": 291.48,
+    "end": 292.94
   },
   {
     "id": 231,
@@ -2075,8 +2075,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਦਾ ਸੱਚਦਾਨੰਦ ਸਰਬੰ ਪ੍ਰਣਾਸੀ ॥",
     "english": "Eternal truth, awareness and bliss, You also bring everything to its end",
-    "start": 276.255,
-    "end": 278.715
+    "start": 292.94,
+    "end": 295.86
   },
   {
     "id": 232,
@@ -2084,8 +2084,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਨੂਪੇ ਅਰੂਪੇ ਸਮਸਤੁਲ ਨਿਵਾਸੀ ॥੫੮॥",
     "english": "Incomparable and formless, You dwell in all",
-    "start": 278.715,
-    "end": 282.615
+    "start": 295.86,
+    "end": 298.52
   },
   {
     "id": 233,
@@ -2093,8 +2093,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਦਾ ਸਿਧਦਾ ਬੁਧਦਾ ਬ੍ਰਿਧ ਕਰਤਾ ॥",
     "english": "You always grant accomplishment, understanding and growth",
-    "start": 282.615,
-    "end": 284.995
+    "start": 298.52,
+    "end": 300.98
   },
   {
     "id": 234,
@@ -2102,8 +2102,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਧੋ ਉਰਧ ਅਰਧੰ ਅਘੰ ਓਘ ਹਰਤਾ ॥੫੯॥",
     "english": "Above, below and in between, You remove multitudes of wrongs",
-    "start": 284.995,
-    "end": 287.435
+    "start": 300.98,
+    "end": 303.92
   },
   {
     "id": 235,
@@ -2111,8 +2111,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਪਰੰ ਪਰਮ ਪਰਮੇਸ੍ਵਰੰ ਪ੍ਰੋਛ ਪਾਲੰ ॥",
     "english": "Supreme beyond all, You protect unseen",
-    "start": 287.435,
-    "end": 289.965
+    "start": 303.92,
+    "end": 306.52
   },
   {
     "id": 236,
@@ -2120,8 +2120,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਦਾ ਸਰਬਦਾ ਸਿੱਧ ਦਾਤਾ ਦਿਆਲੰ ॥੬੦॥",
     "english": "Ever compassionate, You bestow spiritual fulfilment",
-    "start": 289.965,
-    "end": 292.275
+    "start": 306.52,
+    "end": 309
   },
   {
     "id": 237,
@@ -2129,8 +2129,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਛੇਦੀ ਅਭੇਦੀ ਅਨਾਮੰ ਅਕਾਮੰ ॥",
     "english": "Nothing divides or pierces You, no name or desire confines You",
-    "start": 292.275,
-    "end": 294.745
+    "start": 309,
+    "end": 311.9
   },
   {
     "id": 238,
@@ -2138,8 +2138,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਮਸਤੋ ਪਰਾਜੀ ਸਮਸਤਸਤੁ ਧਾਮੰ ॥੬੧॥",
     "english": "You prevail over all and are the home of all",
-    "start": 294.745,
-    "end": 296.95
+    "start": 311.9,
+    "end": 314.54
   },
   {
     "id": 239,
@@ -2147,8 +2147,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਤੇਰਾ ਜੋਰੁ ॥",
     "english": "All power is Yours",
-    "start": 296.95,
-    "end": 297.67
+    "start": 314.54,
+    "end": 315.6
   },
   {
     "id": 240,
@@ -2156,8 +2156,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਚਾਚਰੀ ਛੰਦ ॥",
     "english": "Chachari metre",
-    "start": 297.67,
-    "end": 299.605
+    "start": 315.6,
+    "end": 317.04
   },
   {
     "id": 241,
@@ -2165,8 +2165,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਜਲੇ ਹੈਂ ॥",
     "english": "You are in the waters",
-    "start": 299.605,
-    "end": 300.327
+    "start": 317.04,
+    "end": 317.64
   },
   {
     "id": 242,
@@ -2174,8 +2174,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਥਲੇ ਹੈਂ ॥",
     "english": "You are on the land",
-    "start": 300.327,
-    "end": 301.107
+    "start": 317.64,
+    "end": 318.2
   },
   {
     "id": 243,
@@ -2183,8 +2183,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੀਤ ਹੈਂ ॥",
     "english": "You are fearless",
-    "start": 301.107,
-    "end": 301.677
+    "start": 318.2,
+    "end": 318.84
   },
   {
     "id": 244,
@@ -2192,8 +2192,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੇ ਹੈਂ ॥੬੨॥",
     "english": "You are without fear",
-    "start": 301.677,
-    "end": 302.635
+    "start": 318.84,
+    "end": 319.78
   },
   {
     "id": 245,
@@ -2201,8 +2201,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਪ੍ਰਭੂ ਹੈਂ ॥",
     "english": "You are the Lord",
-    "start": 302.635,
-    "end": 303.337
+    "start": 319.78,
+    "end": 320.4
   },
   {
     "id": 246,
@@ -2210,8 +2210,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜੂ ਹੈਂ ॥",
     "english": "You are unborn",
-    "start": 303.337,
-    "end": 304.097
+    "start": 320.4,
+    "end": 320.98
   },
   {
     "id": 247,
@@ -2219,8 +2219,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਦੇਸ ਹੈਂ ॥",
     "english": "You are beyond place",
-    "start": 304.097,
-    "end": 304.827
+    "start": 320.98,
+    "end": 321.7
   },
   {
     "id": 248,
@@ -2228,8 +2228,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੇਸ ਹੈਂ ॥੬੩॥",
     "english": "You are beyond outward garb",
-    "start": 304.827,
-    "end": 305.59
+    "start": 321.7,
+    "end": 322.8
   },
   {
     "id": 249,
@@ -2237,8 +2237,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥",
     "english": "Bhujang Prayat · a metre with a flowing, serpent-like motion",
-    "start": 305.59,
-    "end": 307.465
+    "start": 322.8,
+    "end": 324.04
   },
   {
     "id": 250,
@@ -2246,8 +2246,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਗਾਧੇ ਅਬਾਧੇ ॥",
     "english": "Unfathomable and unhindered",
-    "start": 307.465,
-    "end": 308.647
+    "start": 324.04,
+    "end": 325.64
   },
   {
     "id": 251,
@@ -2255,8 +2255,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਨੰਦੀ ਸਰੂਪੇ ॥",
     "english": "The embodiment of bliss",
-    "start": 308.647,
-    "end": 309.925
+    "start": 325.64,
+    "end": 327.08
   },
   {
     "id": 252,
@@ -2264,8 +2264,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਮਾਨੇ ॥",
     "english": "I bow to You, honoured by all",
-    "start": 309.925,
-    "end": 311.027
+    "start": 327.08,
+    "end": 328.12
   },
   {
     "id": 253,
@@ -2273,8 +2273,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਮਸਤੀ ਨਿਧਾਨੇ ॥੬੪॥",
     "english": "Treasure of all creation",
-    "start": 311.027,
-    "end": 312.295
+    "start": 328.12,
+    "end": 329.5
   },
   {
     "id": 254,
@@ -2282,8 +2282,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤ੍ਵੰ ਨ੍ਰਿਨਾਥੇ ॥",
     "english": "I bow to You, without master",
-    "start": 312.295,
-    "end": 313.287
+    "start": 329.5,
+    "end": 330.66
   },
   {
     "id": 255,
@@ -2291,8 +2291,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤ੍ਵੰ ਪ੍ਰਮਾਥੇ ॥",
     "english": "I bow to You, destroyer",
-    "start": 313.287,
-    "end": 314.855
+    "start": 330.66,
+    "end": 332.14
   },
   {
     "id": 256,
@@ -2300,8 +2300,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤ੍ਵੰ ਅਗੰਜੇ ॥",
     "english": "I bow to You, invincible",
-    "start": 314.855,
-    "end": 316.017
+    "start": 332.14,
+    "end": 333.26
   },
   {
     "id": 257,
@@ -2309,8 +2309,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤ੍ਵੰ ਅਭੰਜੇ ॥੬੫॥",
     "english": "I bow to You, unbreakable",
-    "start": 316.017,
-    "end": 317.315
+    "start": 333.26,
+    "end": 334.72
   },
   {
     "id": 258,
@@ -2318,8 +2318,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤ੍ਵੰ ਅਕਾਲੇ ॥",
     "english": "I bow to You, timeless",
-    "start": 317.315,
-    "end": 318.527
+    "start": 334.72,
+    "end": 335.9
   },
   {
     "id": 259,
@@ -2327,8 +2327,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤ੍ਵੰ ਅਪਾਲੇ ॥",
     "english": "I bow to You, sustained by none",
-    "start": 318.527,
-    "end": 319.905
+    "start": 335.9,
+    "end": 337.42
   },
   {
     "id": 260,
@@ -2336,8 +2336,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਦੇਸੇ ॥",
     "english": "I bow to You, present in every country",
-    "start": 319.905,
-    "end": 320.847
+    "start": 337.42,
+    "end": 338.5
   },
   {
     "id": 261,
@@ -2345,8 +2345,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਭੇਸੇ ॥੬੬॥",
     "english": "I bow to You, present in every guise",
-    "start": 320.847,
-    "end": 322.385
+    "start": 338.5,
+    "end": 339.86
   },
   {
     "id": 262,
@@ -2354,8 +2354,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਰਾਜ ਰਾਜੇ ॥",
     "english": "I bow to You, king of kings",
-    "start": 322.385,
-    "end": 323.537
+    "start": 339.86,
+    "end": 340.92
   },
   {
     "id": 263,
@@ -2363,8 +2363,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਾਜ ਸਾਜੇ ॥",
     "english": "I bow to You, fashioner of creation",
-    "start": 323.537,
-    "end": 326.265
+    "start": 340.92,
+    "end": 342.32
   },
   {
     "id": 264,
@@ -2372,8 +2372,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸ਼ਾਹ ਸ਼ਾਹੇ ॥",
     "english": "I bow to You, sovereign of sovereigns",
-    "start": 326.265,
-    "end": 327.407
+    "start": 342.32,
+    "end": 343.44
   },
   {
     "id": 265,
@@ -2381,8 +2381,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਮਾਹ ਮਾਹੇ ॥੬੭॥",
     "english": "I bow to You, moon of moons",
-    "start": 327.407,
-    "end": 328.635
+    "start": 343.44,
+    "end": 344.82
   },
   {
     "id": 266,
@@ -2390,8 +2390,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਗੀਤ ਗੀਤੇ ॥",
     "english": "I bow to You, song of songs",
-    "start": 328.635,
-    "end": 329.557
+    "start": 344.82,
+    "end": 345.9
   },
   {
     "id": 267,
@@ -2399,8 +2399,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਪ੍ਰੀਤ ਪ੍ਰੀਤੇ ॥",
     "english": "I bow to You, love within love",
-    "start": 329.557,
-    "end": 331.065
+    "start": 345.9,
+    "end": 347.3
   },
   {
     "id": 268,
@@ -2408,8 +2408,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਰੋਖ ਰੋਖੇ ॥",
     "english": "I bow to You, force within wrath",
-    "start": 331.065,
-    "end": 331.947
+    "start": 347.3,
+    "end": 348.4
   },
   {
     "id": 269,
@@ -2417,8 +2417,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸੋਖ ਸੋਖੇ ॥੬੮॥",
     "english": "I bow to You, absorber of all",
-    "start": 331.947,
-    "end": 333.425
+    "start": 348.4,
+    "end": 349.94
   },
   {
     "id": 270,
@@ -2426,8 +2426,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਰੋਗੇ ॥",
     "english": "I bow to You, power over every affliction",
-    "start": 333.425,
-    "end": 334.497
+    "start": 349.94,
+    "end": 351.06
   },
   {
     "id": 271,
@@ -2435,8 +2435,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਭੋਗੇ ॥",
     "english": "I bow to You, enjoyer of all",
-    "start": 334.497,
-    "end": 335.805
+    "start": 351.06,
+    "end": 352.46
   },
   {
     "id": 272,
@@ -2444,8 +2444,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਜੀਤੰ ॥",
     "english": "I bow to You, victorious over all",
-    "start": 335.805,
-    "end": 336.927
+    "start": 352.46,
+    "end": 353.56
   },
   {
     "id": 273,
@@ -2453,8 +2453,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਭੀਤੰ ॥੬੯॥",
     "english": "I bow to You, held in awe by all",
-    "start": 336.927,
-    "end": 338.265
+    "start": 353.56,
+    "end": 354.96
   },
   {
     "id": 274,
@@ -2462,8 +2462,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਗਿਆਨੰ ॥",
     "english": "I bow to You, knower of all",
-    "start": 338.265,
-    "end": 339.427
+    "start": 354.96,
+    "end": 356.04
   },
   {
     "id": 275,
@@ -2471,8 +2471,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਪਰਮ ਤਾਨੰ ॥",
     "english": "I bow to You, supreme strength",
-    "start": 339.427,
-    "end": 340.725
+    "start": 356.04,
+    "end": 357.38
   },
   {
     "id": 276,
@@ -2480,8 +2480,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਮੰਤ੍ਰੰ ॥",
     "english": "I bow to You, essence of every mantra",
-    "start": 340.725,
-    "end": 341.857
+    "start": 357.38,
+    "end": 358.46
   },
   {
     "id": 277,
@@ -2489,8 +2489,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਜੰਤ੍ਰੰ ॥੭੦॥",
     "english": "I bow to You, power in every sacred instrument",
-    "start": 341.857,
-    "end": 343.215
+    "start": 358.46,
+    "end": 359.84
   },
   {
     "id": 278,
@@ -2498,8 +2498,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਦ੍ਰਿੱਸੰ ॥",
     "english": "I bow to You, visible in everything",
-    "start": 343.215,
-    "end": 344.097
+    "start": 359.84,
+    "end": 360.96
   },
   {
     "id": 279,
@@ -2507,8 +2507,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਕ੍ਰਿੱਸੰ ॥",
     "english": "I bow to You, the One who draws all",
-    "start": 344.097,
-    "end": 345.605
+    "start": 360.96,
+    "end": 362.36
   },
   {
     "id": 280,
@@ -2516,8 +2516,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸਰਬ ਰੰਗੇ ॥",
     "english": "I bow to You, present in every colour",
-    "start": 345.605,
-    "end": 346.617
+    "start": 362.36,
+    "end": 363.42
   },
   {
     "id": 281,
@@ -2525,8 +2525,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਤ੍ਰਿਭੰਗੀ ਅਨੰਗੇ ॥੭੧॥",
     "english": "Bodiless destroyer of the three",
-    "start": 346.617,
-    "end": 347.935
+    "start": 363.42,
+    "end": 364.84
   },
   {
     "id": 282,
@@ -2534,8 +2534,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਜੀਵ ਜੀਵੰ ॥",
     "english": "I bow to You, life within life",
-    "start": 347.935,
-    "end": 348.997
+    "start": 364.84,
+    "end": 365.94
   },
   {
     "id": 283,
@@ -2543,8 +2543,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਬੀਜ ਬੀਜੇ ॥",
     "english": "I bow to You, seed within every seed",
-    "start": 348.997,
-    "end": 350.315
+    "start": 365.94,
+    "end": 367.3
   },
   {
     "id": 284,
@@ -2552,8 +2552,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਖਿੱਜੇ ਅਭਿੱਜੇ ॥",
     "english": "Untroubled and unaffected",
-    "start": 350.315,
-    "end": 351.467
+    "start": 367.3,
+    "end": 368.46
   },
   {
     "id": 285,
@@ -2561,8 +2561,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਮਸਤੰ ਪ੍ਰਸਿੱਜੇ ॥੭੨॥",
     "english": "Gracious to all",
-    "start": 351.467,
-    "end": 352.795
+    "start": 368.46,
+    "end": 369.9
   },
   {
     "id": 286,
@@ -2570,8 +2570,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਕ੍ਰਿਪਾਲੰ ਸਰੂਪੇ ॥",
     "english": "Compassion itself",
-    "start": 352.795,
-    "end": 353.917
+    "start": 369.9,
+    "end": 371.08
   },
   {
     "id": 287,
@@ -2579,8 +2579,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਕੁਕਰਮੰ ਪ੍ਰਣਾਸੀ ॥",
     "english": "Destroyer of wrongdoing",
-    "start": 353.917,
-    "end": 355.295
+    "start": 371.08,
+    "end": 372.6
   },
   {
     "id": 288,
@@ -2588,8 +2588,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਦਾ ਸਰਬਦਾ ਰਿਧਿ ਸਿਧੰ ਨਿਵਾਸੀ ॥੭੩॥",
     "english": "Eternal home of prosperity and spiritual powers",
-    "start": 355.295,
-    "end": 357.45
+    "start": 372.6,
+    "end": 375.12
   },
   {
     "id": 289,
@@ -2597,8 +2597,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਚਰਪਟ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥",
     "english": "Charpat metre · By Your grace",
-    "start": 357.45,
-    "end": 360.525
+    "start": 375.12,
+    "end": 377.72
   },
   {
     "id": 290,
@@ -2606,8 +2606,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਅੰਮ੍ਰਿੱਤ ਕਰਮੇ ॥",
     "english": "Your deeds bring immortality",
-    "start": 360.525,
-    "end": 361.477
+    "start": 377.72,
+    "end": 378.64
   },
   {
     "id": 291,
@@ -2615,8 +2615,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਅੰਬ੍ਰਿਤ ਧਰਮੇ ॥",
     "english": "Your way is immortal",
-    "start": 361.477,
-    "end": 362.485
+    "start": 378.64,
+    "end": 379.94
   },
   {
     "id": 292,
@@ -2624,8 +2624,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਅਖੱਲ ਜੋਗੇ ॥",
     "english": "Your union is uninterrupted",
-    "start": 362.485,
-    "end": 363.517
+    "start": 379.94,
+    "end": 380.84
   },
   {
     "id": 293,
@@ -2633,8 +2633,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਅਚੱਲ ਭੋਗੇ ॥੭੪॥",
     "english": "Your enjoyment is steadfast",
-    "start": 363.517,
-    "end": 364.475
+    "start": 380.84,
+    "end": 382.12
   },
   {
     "id": 294,
@@ -2642,8 +2642,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਅਚੱਲ ਰਾਜੇ ॥",
     "english": "Your rule is steady",
-    "start": 364.475,
-    "end": 365.457
+    "start": 382.12,
+    "end": 383.02
   },
   {
     "id": 295,
@@ -2651,8 +2651,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਅਟੱਲ ਸਾਜੇ ॥",
     "english": "Your order is firm",
-    "start": 365.457,
-    "end": 366.425
+    "start": 383.02,
+    "end": 384.26
   },
   {
     "id": 296,
@@ -2660,8 +2660,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਅਖੱਲ ਧਰਮੰ ॥",
     "english": "Your righteousness is unbroken",
-    "start": 366.425,
-    "end": 367.277
+    "start": 384.26,
+    "end": 385.04
   },
   {
     "id": 297,
@@ -2669,8 +2669,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਅਲੱਖ ਕਰਮੰ ॥੭੫॥",
     "english": "Your works cannot be fully seen",
-    "start": 367.277,
-    "end": 368.355
+    "start": 385.04,
+    "end": 386.3
   },
   {
     "id": 298,
@@ -2678,8 +2678,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਦਾਤਾ ॥",
     "english": "You give to all",
-    "start": 368.355,
-    "end": 369.207
+    "start": 386.3,
+    "end": 387.2
   },
   {
     "id": 299,
@@ -2687,8 +2687,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਗਿਆਤਾ ॥",
     "english": "You know all",
-    "start": 369.207,
-    "end": 370.265
+    "start": 387.2,
+    "end": 388.42
   },
   {
     "id": 300,
@@ -2696,8 +2696,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਭਾਨੇ ॥",
     "english": "You illuminate all",
-    "start": 370.265,
-    "end": 371.117
+    "start": 388.42,
+    "end": 389.28
   },
   {
     "id": 301,
@@ -2705,8 +2705,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਮਾਨੇ ॥੭੬॥",
     "english": "You are honoured by all",
-    "start": 371.117,
-    "end": 372.215
+    "start": 389.28,
+    "end": 390.44
   },
   {
     "id": 302,
@@ -2714,8 +2714,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਪ੍ਰਾਣੰ ॥",
     "english": "You are the life of all",
-    "start": 372.215,
-    "end": 373.107
+    "start": 390.44,
+    "end": 391.34
   },
   {
     "id": 303,
@@ -2723,8 +2723,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਤ੍ਰਾਣੰ ॥",
     "english": "You protect everyone",
-    "start": 373.107,
-    "end": 374.175
+    "start": 391.34,
+    "end": 392.52
   },
   {
     "id": 304,
@@ -2732,8 +2732,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਭੁਗਤਾ ॥",
     "english": "You experience all",
-    "start": 374.175,
-    "end": 375.007
+    "start": 392.52,
+    "end": 393.4
   },
   {
     "id": 305,
@@ -2741,8 +2741,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਜੁਗਤਾ ॥੭੭॥",
     "english": "You connect with all",
-    "start": 375.007,
-    "end": 376.075
+    "start": 393.4,
+    "end": 394.56
   },
   {
     "id": 306,
@@ -2750,8 +2750,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਦੇਵੰ ॥",
     "english": "You are the Divine in all",
-    "start": 376.075,
-    "end": 376.917
+    "start": 394.56,
+    "end": 395.46
   },
   {
     "id": 307,
@@ -2759,8 +2759,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਭੇਵੰ ॥",
     "english": "You know every mystery",
-    "start": 376.917,
-    "end": 377.975
+    "start": 395.46,
+    "end": 396.34
   },
   {
     "id": 308,
@@ -2768,8 +2768,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਕਾਲੇ ॥",
     "english": "You bring all to their end",
-    "start": 377.975,
-    "end": 378.857
+    "start": 396.34,
+    "end": 397.26
   },
   {
     "id": 309,
@@ -2777,8 +2777,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਪਾਲੇ ॥੭੮॥",
     "english": "You nurture all",
-    "start": 378.857,
-    "end": 379.6
+    "start": 397.26,
+    "end": 398.58
   },
   {
     "id": 310,
@@ -2786,8 +2786,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਰੂਆਲ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥",
     "english": "Rual metre · By Your grace",
-    "start": 379.6,
-    "end": 383.295
+    "start": 398.58,
+    "end": 401.36
   },
   {
     "id": 311,
@@ -2795,8 +2795,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਆਦਿ ਰੂਪ ਅਨਾਦਿ ਮੂਰਤਿ ਅਜੋਨਿ ਪੁਰਖ ਅਪਾਰ ॥",
     "english": "Primal in form, You have no beginning, no birth and no limit",
-    "start": 383.295,
-    "end": 386.475
+    "start": 401.36,
+    "end": 404.78
   },
   {
     "id": 312,
@@ -2804,8 +2804,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਸਰਬ ਮਾਨ ਤ੍ਰਿਮਾਨ ਦੇਵ ਅਭੇਵ ਆਦਿ ਉਦਾਰ ॥",
     "english": "Honoured in all three worlds, You are mysterious and generous from the first",
-    "start": 386.475,
-    "end": 389.365
+    "start": 404.78,
+    "end": 408.68
   },
   {
     "id": 313,
@@ -2813,8 +2813,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਸਰਬ ਪਾਲਕ ਸਰਬ ਘਾਲਕ ਸਰਬ ਕੋ ਪੁਨਿ ਕਾਲ ॥",
     "english": "You nurture and dissolve all, and time itself belongs to You",
-    "start": 389.365,
-    "end": 392.255
+    "start": 408.68,
+    "end": 412.7
   },
   {
     "id": 314,
@@ -2822,8 +2822,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਜੱਤ੍ਰ ਤੱਤ੍ਰ ਬਿਰਾਜਹੀ ਅਵਧੂਤ ਰੂਪ ਰਿਸਾਲ ॥੭੯॥",
     "english": "Present everywhere, You are detached yet full of sweetness",
-    "start": 392.255,
-    "end": 395.305
+    "start": 412.7,
+    "end": 416.28
   },
   {
     "id": 315,
@@ -2831,8 +2831,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਨਾਮ ਠਾਮ ਨ ਜਾਤਿ ਜਾਕਰ ਰੂਪ ਰੰਗ ਨ ਰੇਖ ॥",
     "english": "No name, place, caste, shape, colour or outline confines You",
-    "start": 395.305,
-    "end": 398.275
+    "start": 416.28,
+    "end": 420.18
   },
   {
     "id": 316,
@@ -2840,8 +2840,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਆਦਿ ਪੁਰਖ ਉਦਾਰ ਮੂਰਤਿ ਅਜੋਨਿ ਆਦਿ ਅਸੇਖ ॥",
     "english": "Primal and generous, You are unborn and inexhaustible",
-    "start": 398.275,
-    "end": 401.155
+    "start": 420.18,
+    "end": 423.92
   },
   {
     "id": 317,
@@ -2849,8 +2849,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਦੇਸ ਔਰ ਨ ਭੇਸ ਜਾਕਰ ਰੂਪ ਰੇਖ ਨ ਰਾਗ ॥",
     "english": "No country, clothing, outline or attachment defines You",
-    "start": 401.155,
-    "end": 404.085
+    "start": 423.92,
+    "end": 427.9
   },
   {
     "id": 318,
@@ -2858,8 +2858,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਜੱਤ੍ਰ ਤੱਤ੍ਰ ਦਿਸਾ ਵਿਸਾ ਹੁਇ ਫੈਲਿਓ ਅਨੁਰਾਗ ॥੮੦॥",
     "english": "Your love spreads through every direction and region",
-    "start": 404.085,
-    "end": 406.955
+    "start": 427.9,
+    "end": 431.56
   },
   {
     "id": 319,
@@ -2867,8 +2867,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਨਾਮ ਕਾਮ ਬਿਹੀਨ ਪੇਖਤ ਧਾਮ ਹੂੰ ਨਹਿ ਜਾਹਿ ॥",
     "english": "No name or desire binds You, and no fixed dwelling can be seen",
-    "start": 406.955,
-    "end": 409.885
+    "start": 431.56,
+    "end": 435.14
   },
   {
     "id": 320,
@@ -2876,8 +2876,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਸਰਬ ਮਾਨ ਸਰਬੱਤ੍ਰ ਮਾਨ ਸਦੈਵ ਮਾਨਤ ਤਾਹਿ ॥",
     "english": "All honour You, everywhere and always",
-    "start": 409.885,
-    "end": 412.705
+    "start": 435.14,
+    "end": 439.36
   },
   {
     "id": 321,
@@ -2885,8 +2885,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਏਕ ਮੂਰਤਿ ਅਨੇਕ ਦਰਸਨ ਕੀਨ ਰੂਪ ਅਨੇਕ ॥",
     "english": "The One appears in countless visions and forms",
-    "start": 412.705,
-    "end": 415.635
+    "start": 439.36,
+    "end": 443.04
   },
   {
     "id": 322,
@@ -2894,8 +2894,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਖੇਲ ਖੇਲਿ ਅਖੇਲ ਖੇਲਨ ਅੰਤ ਕੋ ਫਿਰਿ ਏਕ ॥੮੧॥",
     "english": "Beyond the play You perform, You remain One when it ends",
-    "start": 415.635,
-    "end": 418.265
+    "start": 443.04,
+    "end": 446.84
   },
   {
     "id": 323,
@@ -2903,8 +2903,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਦੇਵ ਭੇਵ ਨ ਜਾਨਹੀ ਜਿਹ ਬੇਦ ਅਉਰ ਕਤੇਬ ॥",
     "english": "Even the gods, Vedas and other scriptures cannot fathom Your mystery",
-    "start": 418.265,
-    "end": 421.105
+    "start": 446.84,
+    "end": 450.74
   },
   {
     "id": 324,
@@ -2912,8 +2912,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਰੂਪ ਰੰਗ ਨ ਜਾਤਿ ਪਾਤਿ ਸੁ ਜਾਨਈ ਕਿਂਹ ਜੇਬ ॥",
     "english": "How could one adorn the One without colour, form, caste or lineage?",
-    "start": 421.105,
-    "end": 423.995
+    "start": 450.74,
+    "end": 454.62
   },
   {
     "id": 325,
@@ -2921,8 +2921,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਤਾਤ ਮਾਤ ਨ ਜਾਤ ਜਾਕਰ ਜਨਮ ਮਰਨ ਬਿਹੀਨ ॥",
     "english": "You have no parents or caste and are outside birth and death",
-    "start": 423.995,
-    "end": 426.825
+    "start": 454.62,
+    "end": 458.42
   },
   {
     "id": 326,
@@ -2930,8 +2930,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਚੱਕ੍ਰ ਬੱਕ੍ਰ ਫਿਰੈ ਚਤੁਰ ਚੱਕ ਮਾਨਹੀ ਪੁਰ ਤੀਨ ॥੮੨॥",
     "english": "Your power moves through the four directions, acknowledged in all three realms",
-    "start": 426.825,
-    "end": 429.605
+    "start": 458.42,
+    "end": 462.2
   },
   {
     "id": 327,
@@ -2939,8 +2939,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਲੋਕ ਚਉਦਹ ਕੇ ਬਿਖੈ ਜਗ ਜਾਪਹੀ ਜਿਂਹ ਜਾਪ ॥",
     "english": "Throughout the fourteen worlds, beings recite Your praise",
-    "start": 429.605,
-    "end": 432.525
+    "start": 462.2,
+    "end": 466.04
   },
   {
     "id": 328,
@@ -2948,8 +2948,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਆਦਿ ਦੇਵ ਅਨਾਦਿ ਮੂਰਤਿ ਥਾਪਿਓ ਸਬੈ ਜਿਂਹ ਥਾਪਿ ॥",
     "english": "The primal, beginningless One established everything",
-    "start": 432.525,
-    "end": 435.46
+    "start": 466.04,
+    "end": 470.12
   },
   {
     "id": 329,
@@ -2957,8 +2957,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਪਰਮ ਰੂਪ ਪੁਨੀਤ ਮੂਰਤਿ ਪੂਰਨ ਪੁਰਖ ਅਪਾਰ ॥",
     "english": "Utterly pure, perfect and without limit",
-    "start": 435.46,
-    "end": 438.235
+    "start": 470.12,
+    "end": 473.88
   },
   {
     "id": 330,
@@ -2966,8 +2966,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਸਰਬ ਬਿਸ੍ਵ ਰਚਿਓ ਸੁਯੰਭਵ ਗੜਨ ਭੰਜਨਹਾਰ ॥੮੩॥",
     "english": "Self-existent, You made the universe and can dissolve it",
-    "start": 438.235,
-    "end": 440.715
+    "start": 473.88,
+    "end": 477.78
   },
   {
     "id": 331,
@@ -2975,8 +2975,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਕਾਲ ਹੀਨ ਕਲਾ ਸੰਜੁਗਤਿ ਅਕਾਲ ਪੁਰਖ ਅਦੇਸ ॥",
     "english": "I salute the timeless One, beyond death and filled with power",
-    "start": 440.715,
-    "end": 443.595
+    "start": 477.78,
+    "end": 482.28
   },
   {
     "id": 332,
@@ -2984,8 +2984,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਧਰਮ ਧਾਮ ਸੁ ਭਰਮ ਰਹਿਤ ਅਭੂਤ ਅਲਖ ਅਭੇਸ ॥",
     "english": "Home of righteousness, beyond doubt, matter, sight and dress",
-    "start": 443.595,
-    "end": 447.745
+    "start": 482.28,
+    "end": 487.14
   },
   {
     "id": 333,
@@ -2993,8 +2993,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਅੰਗ ਰਾਗ ਨ ਰੰਗ ਜਾਕਹਿ ਜਾਤਿ ਪਾਤਿ ਨ ਨਾਮ ॥",
     "english": "Body, attachment, colour, caste, lineage and name cannot contain You",
-    "start": 447.745,
-    "end": 450.685
+    "start": 487.14,
+    "end": 491.14
   },
   {
     "id": 334,
@@ -3002,8 +3002,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਗਰਬ ਗੰਜਨ ਦੁਸਟ ਭੰਜਨ ਮੁਕਤਿ ਦਾਇਕ ਕਾਮ ॥੮੪॥",
     "english": "You humble pride, defeat cruelty and grant liberation",
-    "start": 450.685,
-    "end": 453.405
+    "start": 491.14,
+    "end": 494.9
   },
   {
     "id": 335,
@@ -3011,8 +3011,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਆਪ ਰੂਪ ਅਮੀਕ ਅਨਉਸਤਤਿ ਏਕ ਪੁਰਖ ਅਵਧੂਤ ॥",
     "english": "Your depth surpasses praise, O detached and singular One",
-    "start": 453.405,
-    "end": 456.455
+    "start": 494.9,
+    "end": 498.94
   },
   {
     "id": 336,
@@ -3020,8 +3020,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਗਰਬ ਗੰਜਨ ਸਰਬ ਭੰਜਨ ਆਦਿ ਰੂਪ ਅਸੂਤ ॥",
     "english": "You break pride and dissolve all, primal and unborn",
-    "start": 456.455,
-    "end": 459.215
+    "start": 498.94,
+    "end": 502.72
   },
   {
     "id": 337,
@@ -3029,8 +3029,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਅੰਗ ਹੀਨ ਅਭੰਗ ਅਨਾਤਮ ਏਕ ਪੁਰਖ ਅਪਾਰ ॥",
     "english": "Without limbs yet undivided, beyond the individual self and all limits",
-    "start": 459.215,
-    "end": 462.205
+    "start": 502.72,
+    "end": 506.48
   },
   {
     "id": 338,
@@ -3038,8 +3038,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਸਰਬ ਲਾਇਕ ਸਰਬ ਘਾਇਕ ਸਰਬ ਕੋ ਪ੍ਰਤਿਪਾਰ ॥੮੫॥",
     "english": "You are able to strike all and care for all",
-    "start": 462.205,
-    "end": 464.995
+    "start": 506.48,
+    "end": 510.1
   },
   {
     "id": 339,
@@ -3047,8 +3047,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਸਰਬ ਗੰਤਾ ਸਰਬ ਹੰਤਾ ਸਰਬ ਤੇ ਅਨਭੇਖ ॥",
     "english": "You reach and dissolve everything, yet no outward guise defines You",
-    "start": 464.995,
-    "end": 467.775
+    "start": 510.1,
+    "end": 513.74
   },
   {
     "id": 340,
@@ -3056,8 +3056,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਸਰਬ ਸਾਸਤ੍ਰ ਨ ਜਾਨਹੀ ਜਿਂਹ ਰੂਪ ਰੰਗੁ ਅਰੁ ਰੇਖ ॥",
     "english": "No collection of scriptures can determine Your form, colour or outline",
-    "start": 467.775,
-    "end": 470.765
+    "start": 513.74,
+    "end": 517.82
   },
   {
     "id": 341,
@@ -3065,8 +3065,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਪਰਮ ਬੇਦ ਪੁਰਾਣ ਜਾਕਹਿ ਨੇਤਿ ਭਾਖਤ ਨਿੱਤ ॥",
     "english": "The Vedas and Puranas keep saying You are beyond this and that",
-    "start": 470.765,
-    "end": 473.615
+    "start": 517.82,
+    "end": 521.58
   },
   {
     "id": 342,
@@ -3074,8 +3074,8 @@
     "metre": "ਰੂਆਲ",
     "text": "ਕੋਟਿ ਸਿੰਮ੍ਰਿਤ ਪੁਰਾਨ ਸਾਸਤ੍ਰ ਨ ਆਵਈ ਵਹੁ ਚਿੱਤ ॥੮੬॥",
     "english": "Even countless sacred texts cannot encompass You in thought",
-    "start": 473.615,
-    "end": 476.12
+    "start": 521.58,
+    "end": 526.36
   },
   {
     "id": 343,
@@ -3083,8 +3083,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਮਧੁਭਾਰ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥",
     "english": "Madhubhar metre · By Your grace",
-    "start": 476.12,
-    "end": 479.185
+    "start": 526.36,
+    "end": 529.3
   },
   {
     "id": 344,
@@ -3092,8 +3092,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਗੁਨ ਗਨ ਉਦਾਰ ॥",
     "english": "Your many virtues overflow with generosity",
-    "start": 479.185,
-    "end": 480.387
+    "start": 529.3,
+    "end": 530.26
   },
   {
     "id": 345,
@@ -3101,8 +3101,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਮਹਿਮਾ ਅਪਾਰ ॥",
     "english": "Your greatness has no boundary",
-    "start": 480.387,
-    "end": 481.655
+    "start": 530.26,
+    "end": 531.66
   },
   {
     "id": 346,
@@ -3110,8 +3110,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਆਸਨ ਅਭੰਗ ॥",
     "english": "Your throne is unshakable",
-    "start": 481.655,
-    "end": 482.837
+    "start": 531.66,
+    "end": 532.6
   },
   {
     "id": 347,
@@ -3119,8 +3119,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਉਪਮਾ ਅਨੰਗ ॥੮੭॥",
     "english": "No bodily image can compare with You",
-    "start": 482.837,
-    "end": 484.045
+    "start": 532.6,
+    "end": 533.56
   },
   {
     "id": 348,
@@ -3128,8 +3128,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਭਉ ਪ੍ਰਕਾਸ ॥",
     "english": "Your light is known in direct experience",
-    "start": 484.045,
-    "end": 485.317
+    "start": 533.56,
+    "end": 534.9
   },
   {
     "id": 349,
@@ -3137,8 +3137,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਨਿਸ ਦਿਨ ਅਨਾਸ ॥",
     "english": "Day and night You endure",
-    "start": 485.317,
-    "end": 486.845
+    "start": 534.9,
+    "end": 536.42
   },
   {
     "id": 350,
@@ -3146,8 +3146,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਆਜਾਨ ਬਾਹੁ ॥",
     "english": "Your arms reach to the knees, an image of majesty",
-    "start": 486.845,
-    "end": 488.087
+    "start": 536.42,
+    "end": 537.32
   },
   {
     "id": 351,
@@ -3155,8 +3155,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਸਾਹਾਨ ਸਾਹੁ ॥੮੮॥",
     "english": "Sovereign above sovereigns",
-    "start": 488.087,
-    "end": 489.375
+    "start": 537.32,
+    "end": 538.92
   },
   {
     "id": 352,
@@ -3164,8 +3164,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਰਾਜਾਨ ਰਾਜ ॥",
     "english": "King above kings",
-    "start": 489.375,
-    "end": 490.587
+    "start": 538.92,
+    "end": 539.84
   },
   {
     "id": 353,
@@ -3173,8 +3173,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਭਾਨਾਨ ਭਾਨ ॥",
     "english": "The light of every sun",
-    "start": 490.587,
-    "end": 491.895
+    "start": 539.84,
+    "end": 541.34
   },
   {
     "id": 354,
@@ -3182,8 +3182,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਦੇਵਾਨ ਦੇਵ ॥",
     "english": "God of gods",
-    "start": 491.895,
-    "end": 493.087
+    "start": 541.34,
+    "end": 542.26
   },
   {
     "id": 355,
@@ -3191,8 +3191,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਉਪਮਾ ਮਹਾਨ ॥੮੯॥",
     "english": "Your praise is great",
-    "start": 493.087,
-    "end": 494.385
+    "start": 542.26,
+    "end": 543.68
   },
   {
     "id": 356,
@@ -3200,8 +3200,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਇੰਦ੍ਰਾਨ ਇੰਦ੍ਰ ॥",
     "english": "Indra above all Indras",
-    "start": 494.385,
-    "end": 495.517
+    "start": 543.68,
+    "end": 544.58
   },
   {
     "id": 357,
@@ -3209,8 +3209,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਬਾਲਾਨ ਬਾਲ ॥",
     "english": "A child among children",
-    "start": 495.517,
-    "end": 496.805
+    "start": 544.58,
+    "end": 545.92
   },
   {
     "id": 358,
@@ -3218,8 +3218,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਰੰਕਾਨ ਰੰਕ ॥",
     "english": "Poor among the poor",
-    "start": 496.805,
-    "end": 498.067
+    "start": 545.92,
+    "end": 546.8
   },
   {
     "id": 359,
@@ -3227,8 +3227,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਕਾਲਾਨ ਕਾਲ ॥੯੦॥",
     "english": "Death even to death",
-    "start": 498.067,
-    "end": 499.325
+    "start": 546.8,
+    "end": 548.26
   },
   {
     "id": 360,
@@ -3236,8 +3236,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਭੂਤ ਅੰਗ ॥",
     "english": "Your being transcends matter",
-    "start": 499.325,
-    "end": 500.497
+    "start": 548.26,
+    "end": 549.1
   },
   {
     "id": 361,
@@ -3245,8 +3245,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਆਭਾ ਅਭੰਗ ॥",
     "english": "Your radiance never breaks",
-    "start": 500.497,
-    "end": 501.785
+    "start": 549.1,
+    "end": 550.62
   },
   {
     "id": 362,
@@ -3254,8 +3254,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਗਤਿ ਮਿਤਿ ਅਪਾਰ ॥",
     "english": "Your ways are beyond measure",
-    "start": 501.785,
-    "end": 502.997
+    "start": 550.62,
+    "end": 551.52
   },
   {
     "id": 363,
@@ -3263,8 +3263,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਗੁਨ ਗਨ ਉਦਾਰ ॥੯੧॥",
     "english": "Your virtues are many and generous",
-    "start": 502.997,
-    "end": 504.245
+    "start": 551.52,
+    "end": 552.9
   },
   {
     "id": 364,
@@ -3272,8 +3272,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਮੁਨਿ ਗਨ ਪ੍ਰਨਾਮ ॥",
     "english": "Hosts of sages bow before You",
-    "start": 504.245,
-    "end": 505.417
+    "start": 552.9,
+    "end": 553.8
   },
   {
     "id": 365,
@@ -3281,8 +3281,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਨਿਰਭੈ ਨ੍ਰਿਕਾਮ ॥",
     "english": "You are free of fear and desire",
-    "start": 505.417,
-    "end": 506.765
+    "start": 553.8,
+    "end": 555.26
   },
   {
     "id": 366,
@@ -3290,8 +3290,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਤਿ ਦੁਤਿ ਪ੍ਰਚੰਡ ॥",
     "english": "Your brilliance blazes intensely",
-    "start": 506.765,
-    "end": 507.957
+    "start": 555.26,
+    "end": 556.2
   },
   {
     "id": 367,
@@ -3299,8 +3299,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਮਿਤਿ ਗਤਿ ਅਖੰਡ ॥੯੨॥",
     "english": "Your being is whole and undivided",
-    "start": 507.957,
-    "end": 509.315
+    "start": 556.2,
+    "end": 557.16
   },
   {
     "id": 368,
@@ -3308,8 +3308,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਆਲਿਸ੍ਯ ਕਰਮ ॥",
     "english": "Your actions are effortless",
-    "start": 509.315,
-    "end": 510.527
+    "start": 557.16,
+    "end": 558.4
   },
   {
     "id": 369,
@@ -3317,8 +3317,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਆਦ੍ਰਿਸ੍ਯ ਧਰਮ ॥",
     "english": "Your way remains unseen",
-    "start": 510.527,
-    "end": 511.845
+    "start": 558.4,
+    "end": 559.9
   },
   {
     "id": 370,
@@ -3326,8 +3326,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਸਰਬਾ ਭਰਣਾਢ੍ਯ ॥",
     "english": "You abundantly sustain everyone",
-    "start": 511.845,
-    "end": 513.057
+    "start": 559.9,
+    "end": 561.2
   },
   {
     "id": 371,
@@ -3335,8 +3335,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਡੰਡ ਬਾਢ੍ਯ ॥੯੩॥",
     "english": "No power can punish or restrain You",
-    "start": 513.057,
-    "end": 514.1
+    "start": 561.2,
+    "end": 562.42
   },
   {
     "id": 372,
@@ -3344,8 +3344,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਚਾਚਰੀ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥",
     "english": "Chachari metre · By Your grace",
-    "start": 514.1,
-    "end": 516.195
+    "start": 562.42,
+    "end": 565.24
   },
   {
     "id": 373,
@@ -3353,8 +3353,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਗੁਬਿੰਦੇ ॥",
     "english": "Sustainer of creation",
-    "start": 516.195,
-    "end": 516.887
+    "start": 565.24,
+    "end": 565.84
   },
   {
     "id": 374,
@@ -3362,8 +3362,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਮੁਕੰਦੇ ॥",
     "english": "Liberator",
-    "start": 516.887,
-    "end": 517.377
+    "start": 565.84,
+    "end": 566.44
   },
   {
     "id": 375,
@@ -3371,8 +3371,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਉਦਾਰੇ ॥",
     "english": "Generous",
-    "start": 517.377,
-    "end": 517.937
+    "start": 566.44,
+    "end": 566.94
   },
   {
     "id": 376,
@@ -3380,8 +3380,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਪਾਰੇ ॥੯੪॥",
     "english": "Limitless",
-    "start": 517.937,
-    "end": 518.795
+    "start": 566.94,
+    "end": 567.76
   },
   {
     "id": 377,
@@ -3389,8 +3389,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਹਰੀਅੰ ॥",
     "english": "Destroyer",
-    "start": 518.795,
-    "end": 519.337
+    "start": 567.76,
+    "end": 568.28
   },
   {
     "id": 378,
@@ -3398,8 +3398,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਕਰੀਅੰ ॥",
     "english": "Creator",
-    "start": 519.337,
-    "end": 519.857
+    "start": 568.28,
+    "end": 568.66
   },
   {
     "id": 379,
@@ -3407,8 +3407,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ੍ਰਿਨਾਮੇ ॥",
     "english": "Beyond names",
-    "start": 519.857,
-    "end": 520.417
+    "start": 568.66,
+    "end": 569.28
   },
   {
     "id": 380,
@@ -3416,8 +3416,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਕਾਮੇ ॥੯੫॥",
     "english": "Desireless",
-    "start": 520.417,
-    "end": 521.02
+    "start": 569.28,
+    "end": 570.1
   },
   {
     "id": 381,
@@ -3425,8 +3425,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥",
     "english": "Bhujang Prayat · a metre with a flowing, serpent-like motion",
-    "start": 521.02,
-    "end": 523.895
+    "start": 570.1,
+    "end": 571.88
   },
   {
     "id": 382,
@@ -3434,8 +3434,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤ੍ਰੁ ਚੱਕ੍ਰ ਕਰਤਾ ॥",
     "english": "Creator in all directions",
-    "start": 523.895,
-    "end": 525.027
+    "start": 571.88,
+    "end": 572.98
   },
   {
     "id": 383,
@@ -3443,8 +3443,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤ੍ਰੁ ਚੱਕ੍ਰ ਹਰਤਾ ॥",
     "english": "Destroyer in all directions",
-    "start": 525.027,
-    "end": 526.245
+    "start": 572.98,
+    "end": 574.38
   },
   {
     "id": 384,
@@ -3452,8 +3452,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤ੍ਰੁ ਚੱਕ੍ਰ ਦਾਨੇ ॥",
     "english": "Giver in all directions",
-    "start": 526.245,
-    "end": 527.457
+    "start": 574.38,
+    "end": 575.46
   },
   {
     "id": 385,
@@ -3461,8 +3461,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤ੍ਰੁ ਚੱਕ੍ਰ ਜਾਨੇ ॥੯੬॥",
     "english": "Knower of every region",
-    "start": 527.457,
-    "end": 528.735
+    "start": 575.46,
+    "end": 576.78
   },
   {
     "id": 386,
@@ -3470,8 +3470,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤੁ੍ਰ ਚੱਕ੍ਰ ਵਰਤੀ ॥",
     "english": "Present throughout the four quarters",
-    "start": 528.735,
-    "end": 529.877
+    "start": 576.78,
+    "end": 577.86
   },
   {
     "id": 387,
@@ -3479,8 +3479,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤੁ੍ਰ ਚੱਕ੍ਰ ਭਰਤੀ ॥",
     "english": "Nourisher in every direction",
-    "start": 529.877,
-    "end": 531.135
+    "start": 577.86,
+    "end": 579.24
   },
   {
     "id": 388,
@@ -3488,8 +3488,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤੁ੍ਰ ਚੱਕ੍ਰ ਪਾਲੇ ॥",
     "english": "Guardian of every region",
-    "start": 531.135,
-    "end": 532.317
+    "start": 579.24,
+    "end": 580.34
   },
   {
     "id": 389,
@@ -3497,8 +3497,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤੁ੍ਰ ਚੱਕ੍ਰ ਕਾਲੇ ॥੯੭॥",
     "english": "Death in every direction",
-    "start": 532.317,
-    "end": 533.585
+    "start": 580.34,
+    "end": 581.7
   },
   {
     "id": 390,
@@ -3506,8 +3506,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤੁ੍ਰ ਚੱਕ੍ਰ ਪਾਸੇ ॥",
     "english": "On every side",
-    "start": 533.585,
-    "end": 534.757
+    "start": 581.7,
+    "end": 582.82
   },
   {
     "id": 391,
@@ -3515,8 +3515,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤੁ੍ਰ ਚੱਕ੍ਰ ਵਾਸੇ ॥",
     "english": "Dwelling everywhere",
-    "start": 534.757,
-    "end": 536.025
+    "start": 582.82,
+    "end": 584.22
   },
   {
     "id": 392,
@@ -3524,8 +3524,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤੁ੍ਰ ਚੱਕ੍ਰ ਮਾਨ੍ਯੈ ॥",
     "english": "Honoured everywhere",
-    "start": 536.025,
-    "end": 537.197
+    "start": 584.22,
+    "end": 585.42
   },
   {
     "id": 393,
@@ -3533,8 +3533,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤ੍ਰੁ ਚੱਕ੍ਰ ਦਾਨ੍ਯੈ ॥੯੮॥",
     "english": "Generous everywhere",
-    "start": 537.197,
-    "end": 538.41
+    "start": 585.42,
+    "end": 586.88
   },
   {
     "id": 394,
@@ -3542,8 +3542,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਚਾਚਰੀ ਛੰਦ ॥",
     "english": "Chachari metre",
-    "start": 538.41,
-    "end": 540.095
+    "start": 586.88,
+    "end": 588.22
   },
   {
     "id": 395,
@@ -3551,8 +3551,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ ਸੱਤ੍ਰੈ ॥",
     "english": "You have no enemy",
-    "start": 540.095,
-    "end": 540.687
+    "start": 588.22,
+    "end": 588.88
   },
   {
     "id": 396,
@@ -3560,8 +3560,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ ਮਿੱਤ੍ਰੈ ॥",
     "english": "You favour no particular friend",
-    "start": 540.687,
-    "end": 541.247
+    "start": 588.88,
+    "end": 589.48
   },
   {
     "id": 397,
@@ -3569,8 +3569,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ ਭਰਮੰ ॥",
     "english": "You are free of confusion",
-    "start": 541.247,
-    "end": 541.737
+    "start": 589.48,
+    "end": 590.06
   },
   {
     "id": 398,
@@ -3578,8 +3578,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ ਭਿੱਤ੍ਰੈ ॥੯੯॥",
     "english": "You cannot be enclosed",
-    "start": 541.737,
-    "end": 542.515
+    "start": 590.06,
+    "end": 590.9
   },
   {
     "id": 399,
@@ -3587,8 +3587,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ ਕਰਮੰ ॥",
     "english": "Karma cannot bind You",
-    "start": 542.515,
-    "end": 543.217
+    "start": 590.9,
+    "end": 591.48
   },
   {
     "id": 400,
@@ -3596,8 +3596,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ ਕਾਏ ॥",
     "english": "No body limits You",
-    "start": 543.217,
-    "end": 543.717
+    "start": 591.48,
+    "end": 592.1
   },
   {
     "id": 401,
@@ -3605,8 +3605,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜਨਮੰ ॥",
     "english": "You are unborn",
-    "start": 543.717,
-    "end": 544.317
+    "start": 592.1,
+    "end": 592.66
   },
   {
     "id": 402,
@@ -3614,8 +3614,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜਾਏ ॥੧੦੦॥",
     "english": "You do not enter birth",
-    "start": 544.317,
-    "end": 545.035
+    "start": 592.66,
+    "end": 593.4
   },
   {
     "id": 403,
@@ -3623,8 +3623,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ ਚਿੱਤ੍ਰੈ ॥",
     "english": "No picture captures You",
-    "start": 545.035,
-    "end": 545.617
+    "start": 593.4,
+    "end": 593.98
   },
   {
     "id": 404,
@@ -3632,8 +3632,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨ ਮਿੱਤ੍ਰੈ ॥",
     "english": "No friendship confines You",
-    "start": 545.617,
-    "end": 546.197
+    "start": 593.98,
+    "end": 594.56
   },
   {
     "id": 405,
@@ -3641,8 +3641,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਪਰੇ ਹੈਂ ॥",
     "english": "You are beyond all",
-    "start": 546.197,
-    "end": 546.787
+    "start": 594.56,
+    "end": 595.1
   },
   {
     "id": 406,
@@ -3650,8 +3650,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਪਵਿੱਤ੍ਰੈ ॥੧੦੧॥",
     "english": "You are pure",
-    "start": 546.787,
-    "end": 547.505
+    "start": 595.1,
+    "end": 595.9
   },
   {
     "id": 407,
@@ -3659,8 +3659,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਪ੍ਰਿਥੀਸੈ ॥",
     "english": "You rule the earth",
-    "start": 547.505,
-    "end": 548.167
+    "start": 595.9,
+    "end": 596.54
   },
   {
     "id": 408,
@@ -3668,8 +3668,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਦੀਸੈ ॥",
     "english": "You are unseen",
-    "start": 548.167,
-    "end": 548.797
+    "start": 596.54,
+    "end": 597.1
   },
   {
     "id": 409,
@@ -3677,8 +3677,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਦ੍ਰਿਸੈ ॥",
     "english": "You elude the eye",
-    "start": 548.797,
-    "end": 549.407
+    "start": 597.1,
+    "end": 597.62
   },
   {
     "id": 410,
@@ -3686,8 +3686,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਕ੍ਰਿਸੈ ॥੧੦੨॥",
     "english": "You do not diminish",
-    "start": 549.407,
-    "end": 549.95
+    "start": 597.62,
+    "end": 598.6
   },
   {
     "id": 411,
@@ -3695,8 +3695,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਭਗਵਤੀ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ਕਥਤੇ ॥",
     "english": "Bhagvati metre · By Your grace",
-    "start": 549.95,
-    "end": 552.795
+    "start": 598.6,
+    "end": 602.12
   },
   {
     "id": 412,
@@ -3704,8 +3704,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਆਛਿੱਜ ਦੇਸੈ ॥",
     "english": "Your realm is undivided",
-    "start": 552.795,
-    "end": 553.897
+    "start": 602.12,
+    "end": 603.2
   },
   {
     "id": 413,
@@ -3713,8 +3713,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਆਭਿੱਜ ਭੇਸੈ ॥",
     "english": "No guise affects You",
-    "start": 553.897,
-    "end": 555.155
+    "start": 603.2,
+    "end": 604.66
   },
   {
     "id": 414,
@@ -3722,8 +3722,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਆਗੰਜ ਕਰਮੈ ॥",
     "english": "Your actions cannot be overcome",
-    "start": 555.155,
-    "end": 556.267
+    "start": 604.66,
+    "end": 605.76
   },
   {
     "id": 415,
@@ -3731,8 +3731,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਆਭੰਜ ਭਰਮੈ ॥੧੦੩॥",
     "english": "You break through delusion",
-    "start": 556.267,
-    "end": 557.535
+    "start": 605.76,
+    "end": 607.12
   },
   {
     "id": 416,
@@ -3740,8 +3740,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਆਭਿਜ ਲੋਕੈ ॥",
     "english": "The world cannot stain You",
-    "start": 557.535,
-    "end": 558.637
+    "start": 607.12,
+    "end": 608.22
   },
   {
     "id": 417,
@@ -3749,8 +3749,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਆਦਿਤ ਸੋਕੈ ॥",
     "english": "You dry up sorrow like the sun",
-    "start": 558.637,
-    "end": 559.935
+    "start": 608.22,
+    "end": 609.64
   },
   {
     "id": 418,
@@ -3758,8 +3758,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਅਵਧੂਤ ਬਰਨੈ ॥",
     "english": "You transcend social divisions",
-    "start": 559.935,
-    "end": 561.007
+    "start": 609.64,
+    "end": 610.72
   },
   {
     "id": 419,
@@ -3767,8 +3767,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਬਿਭੂਤ ਕਰਨੈ ॥੧੦੪॥",
     "english": "Your deeds are glorious",
-    "start": 561.007,
-    "end": 562.315
+    "start": 610.72,
+    "end": 612.02
   },
   {
     "id": 420,
@@ -3776,8 +3776,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਰਾਜੰ ਪ੍ਰਭਾ ਹੈਂ ॥",
     "english": "You are the radiance of sovereignty",
-    "start": 562.315,
-    "end": 563.507
+    "start": 612.02,
+    "end": 613.18
   },
   {
     "id": 421,
@@ -3785,8 +3785,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਧਰਮੰ ਧੁਜਾ ਹੈਂ ॥",
     "english": "You carry the banner of righteousness",
-    "start": 563.507,
-    "end": 564.875
+    "start": 613.18,
+    "end": 614.6
   },
   {
     "id": 422,
@@ -3794,8 +3794,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਆਸੋਕ ਬਰਨੈ ॥",
     "english": "Sorrow cannot colour You",
-    "start": 564.875,
-    "end": 566.007
+    "start": 614.6,
+    "end": 615.72
   },
   {
     "id": 423,
@@ -3803,8 +3803,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬਾ ਅਭਰਨੈ ॥੧੦੫॥",
     "english": "You adorn all",
-    "start": 566.007,
-    "end": 567.355
+    "start": 615.72,
+    "end": 617.14
   },
   {
     "id": 424,
@@ -3812,8 +3812,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਜਗਤੰ ਕ੍ਰਿਤੀ ਹੈਂ ॥",
     "english": "The world is Your handiwork",
-    "start": 567.355,
-    "end": 568.517
+    "start": 617.14,
+    "end": 618.28
   },
   {
     "id": 425,
@@ -3821,8 +3821,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਛਤ੍ਰੰ ਛਤ੍ਰੀ ਹੈਂ ॥",
     "english": "You shelter even those who give shelter",
-    "start": 568.517,
-    "end": 569.905
+    "start": 618.28,
+    "end": 619.84
   },
   {
     "id": 426,
@@ -3830,8 +3830,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਬ੍ਰਹਮੰ ਸਰੂਪੈ ॥",
     "english": "You embody ultimate reality",
-    "start": 569.905,
-    "end": 571.107
+    "start": 619.84,
+    "end": 621.04
   },
   {
     "id": 427,
@@ -3839,8 +3839,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਅਨਭਉ ਅਨੂਪੈ ॥੧੦੬॥",
     "english": "Your direct presence is incomparable",
-    "start": 571.107,
-    "end": 573.945
+    "start": 621.04,
+    "end": 622.52
   },
   {
     "id": 428,
@@ -3848,8 +3848,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਆਦਿ ਅਦੇਵ ਹੈਂ ॥",
     "english": "Primal, You are beyond all deities",
-    "start": 573.945,
-    "end": 575.067
+    "start": 622.52,
+    "end": 624.12
   },
   {
     "id": 429,
@@ -3857,8 +3857,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਆਪਿ ਅਭੇਵ ਹੈਂ ॥",
     "english": "Your mystery is Your own",
-    "start": 575.067,
-    "end": 576.405
+    "start": 624.12,
+    "end": 625.66
   },
   {
     "id": 430,
@@ -3866,8 +3866,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਚਿੱਤ੍ਰੰ ਬਿਹੀਨੈ ॥",
     "english": "No image contains You",
-    "start": 576.405,
-    "end": 577.597
+    "start": 625.66,
+    "end": 626.8
   },
   {
     "id": 431,
@@ -3875,8 +3875,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਏਕੈ ਅਧੀਨੈ ॥੧੦੭॥",
     "english": "You answer only to Yourself",
-    "start": 577.597,
-    "end": 578.975
+    "start": 626.8,
+    "end": 628.3
   },
   {
     "id": 432,
@@ -3884,8 +3884,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਰੋਜ਼ੀ ਰਜ਼ਾਕੈ ॥",
     "english": "You provide daily sustenance",
-    "start": 578.975,
-    "end": 580.287
+    "start": 628.3,
+    "end": 629.48
   },
   {
     "id": 433,
@@ -3893,8 +3893,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਰਹੀਮੈ ਰਿਹਾਕੈ ॥",
     "english": "Merciful One, You set us free",
-    "start": 580.287,
-    "end": 581.535
+    "start": 629.48,
+    "end": 630.96
   },
   {
     "id": 434,
@@ -3902,8 +3902,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਪਾਕ ਬਿਐਬ ਹੈਂ ॥",
     "english": "Pure and without fault",
-    "start": 581.535,
-    "end": 582.797
+    "start": 630.96,
+    "end": 632.52
   },
   {
     "id": 435,
@@ -3911,8 +3911,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਗੈਬੁਲ ਗ਼ੈਬ ਹੈਂ ॥੧੦੮॥",
     "english": "Hidden even from the unseen",
-    "start": 582.797,
-    "end": 584.285
+    "start": 632.52,
+    "end": 634.1
   },
   {
     "id": 436,
@@ -3920,8 +3920,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਅਫਵੁਲ ਗੁਨਾਹ ਹੈਂ ॥",
     "english": "You pardon wrongdoing",
-    "start": 584.285,
-    "end": 585.377
+    "start": 634.1,
+    "end": 635.34
   },
   {
     "id": 437,
@@ -3929,8 +3929,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸ਼ਾਹਾਨ ਸ਼ਾਹ ਹੈਂ ॥",
     "english": "You are sovereign over sovereigns",
-    "start": 585.377,
-    "end": 586.795
+    "start": 635.34,
+    "end": 637.04
   },
   {
     "id": 438,
@@ -3938,8 +3938,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਕਾਰਨ ਕੁਨਿੰਦ ਹੈਂ ॥",
     "english": "You cause things to happen",
-    "start": 586.795,
-    "end": 588.007
+    "start": 637.04,
+    "end": 638.26
   },
   {
     "id": 439,
@@ -3947,8 +3947,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਰੋਜ਼ੀ ਦਿਹੰਦ ਹੈਂ ॥੧੦੯॥",
     "english": "You grant a livelihood",
-    "start": 588.007,
-    "end": 589.395
+    "start": 638.26,
+    "end": 639.9
   },
   {
     "id": 440,
@@ -3956,8 +3956,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਰਾਜ਼ਕ ਰਹੀਮ ਹੈਂ ॥",
     "english": "You provide with mercy",
-    "start": 589.395,
-    "end": 590.547
+    "start": 639.9,
+    "end": 641.12
   },
   {
     "id": 441,
@@ -3965,8 +3965,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਕਰਮੰ ਕਰੀਮ ਹੈਂ ॥",
     "english": "Your deeds express generosity",
-    "start": 590.547,
-    "end": 591.945
+    "start": 641.12,
+    "end": 642.72
   },
   {
     "id": 442,
@@ -3974,8 +3974,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੰ ਕਲੀ ਹੈਂ ॥",
     "english": "Your power works through all",
-    "start": 591.945,
-    "end": 593.297
+    "start": 642.72,
+    "end": 643.86
   },
   {
     "id": 443,
@@ -3983,8 +3983,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੰ ਦਲੀ ਹੈਂ ॥੧੧੦॥",
     "english": "You can crush all",
-    "start": 593.297,
-    "end": 595.385
+    "start": 643.86,
+    "end": 645.32
   },
   {
     "id": 444,
@@ -3992,8 +3992,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਮਾਨਿਯੈ ॥",
     "english": "Everywhere You are honoured",
-    "start": 595.385,
-    "end": 596.577
+    "start": 645.32,
+    "end": 646.42
   },
   {
     "id": 445,
@@ -4001,8 +4001,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਦਾਨਿਯੈ ॥",
     "english": "Everywhere You give",
-    "start": 596.577,
-    "end": 597.915
+    "start": 646.42,
+    "end": 647.92
   },
   {
     "id": 446,
@@ -4010,8 +4010,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਗਉਨੈ ॥",
     "english": "You move everywhere",
-    "start": 597.915,
-    "end": 599.007
+    "start": 647.92,
+    "end": 649.04
   },
   {
     "id": 447,
@@ -4019,8 +4019,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਭਉਨੈ ॥੧੧੧॥",
     "english": "You dwell everywhere",
-    "start": 599.007,
-    "end": 600.325
+    "start": 649.04,
+    "end": 650.52
   },
   {
     "id": 448,
@@ -4028,8 +4028,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਦੇਸੈ ॥",
     "english": "You are in every land",
-    "start": 600.325,
-    "end": 601.477
+    "start": 650.52,
+    "end": 651.68
   },
   {
     "id": 449,
@@ -4037,8 +4037,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਭੇਸੈ ॥",
     "english": "You appear in every guise",
-    "start": 601.477,
-    "end": 602.815
+    "start": 651.68,
+    "end": 653.2
   },
   {
     "id": 450,
@@ -4046,8 +4046,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਰਾਜੈ ॥",
     "english": "You reign everywhere",
-    "start": 602.815,
-    "end": 603.997
+    "start": 653.2,
+    "end": 654.38
   },
   {
     "id": 451,
@@ -4055,8 +4055,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਸਾਜੈ ॥੧੧੨॥",
     "english": "You create everywhere",
-    "start": 603.997,
-    "end": 605.365
+    "start": 654.38,
+    "end": 655.86
   },
   {
     "id": 452,
@@ -4064,8 +4064,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਦੀਨੈ ॥",
     "english": "You are present among the humble everywhere",
-    "start": 605.365,
-    "end": 606.537
+    "start": 655.86,
+    "end": 656.98
   },
   {
     "id": 453,
@@ -4073,8 +4073,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਲੀਨੈ ॥",
     "english": "You permeate everything",
-    "start": 606.537,
-    "end": 607.875
+    "start": 656.98,
+    "end": 658.38
   },
   {
     "id": 454,
@@ -4082,8 +4082,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਜਾਹੋ ॥",
     "english": "Your majesty is everywhere",
-    "start": 607.875,
-    "end": 609.117
+    "start": 658.38,
+    "end": 659.5
   },
   {
     "id": 455,
@@ -4091,8 +4091,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਭਾਹੋ ॥੧੧੩॥",
     "english": "Your light is everywhere",
-    "start": 609.117,
-    "end": 610.495
+    "start": 659.5,
+    "end": 661
   },
   {
     "id": 456,
@@ -4100,8 +4100,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਦੇਸੈ ॥",
     "english": "You are in every land",
-    "start": 610.495,
-    "end": 611.677
+    "start": 661,
+    "end": 662.14
   },
   {
     "id": 457,
@@ -4109,8 +4109,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਭੇਸੈ ॥",
     "english": "You are in every guise",
-    "start": 611.677,
-    "end": 613.025
+    "start": 662.14,
+    "end": 663.64
   },
   {
     "id": 458,
@@ -4118,8 +4118,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਕਾਲੈ ॥",
     "english": "Time and death operate everywhere",
-    "start": 613.025,
-    "end": 614.207
+    "start": 663.64,
+    "end": 664.78
   },
   {
     "id": 459,
@@ -4127,8 +4127,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਪਾਲੈ ॥੧੧੪॥",
     "english": "You sustain everywhere",
-    "start": 614.207,
-    "end": 615.555
+    "start": 664.78,
+    "end": 666.24
   },
   {
     "id": 460,
@@ -4136,8 +4136,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਹੰਤਾ ॥",
     "english": "You destroy everywhere",
-    "start": 615.555,
-    "end": 616.667
+    "start": 666.24,
+    "end": 667.38
   },
   {
     "id": 461,
@@ -4145,8 +4145,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਗੰਤਾ ॥",
     "english": "You move everywhere",
-    "start": 616.667,
-    "end": 618.015
+    "start": 667.38,
+    "end": 668.96
   },
   {
     "id": 462,
@@ -4154,8 +4154,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਭੇਖੀ ॥",
     "english": "You wear every guise",
-    "start": 618.015,
-    "end": 619.137
+    "start": 668.96,
+    "end": 670.14
   },
   {
     "id": 463,
@@ -4163,8 +4163,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਪੇਖੀ ॥੧੧੫॥",
     "english": "You see everywhere",
-    "start": 619.137,
-    "end": 620.495
+    "start": 670.14,
+    "end": 671.66
   },
   {
     "id": 464,
@@ -4172,8 +4172,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਕਾਜੈ ॥",
     "english": "You work everywhere",
-    "start": 620.495,
-    "end": 621.647
+    "start": 671.66,
+    "end": 672.8
   },
   {
     "id": 465,
@@ -4181,8 +4181,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਰਾਜੈ ॥",
     "english": "You reign everywhere",
-    "start": 621.647,
-    "end": 623.085
+    "start": 672.8,
+    "end": 674.26
   },
   {
     "id": 466,
@@ -4190,8 +4190,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਸੋਖੈ ॥",
     "english": "You absorb everywhere",
-    "start": 623.085,
-    "end": 624.237
+    "start": 674.26,
+    "end": 675.4
   },
   {
     "id": 467,
@@ -4199,8 +4199,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਪੋਖੈ ॥੧੧੬॥",
     "english": "You nourish everywhere",
-    "start": 624.237,
-    "end": 625.605
+    "start": 675.4,
+    "end": 676.96
   },
   {
     "id": 468,
@@ -4208,8 +4208,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਤ੍ਰਾਣੈ ॥",
     "english": "Everywhere You protect",
-    "start": 625.605,
-    "end": 626.797
+    "start": 676.96,
+    "end": 678.2
   },
   {
     "id": 469,
@@ -4217,8 +4217,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਪ੍ਰਾਣੈ ॥",
     "english": "You are the breath of life everywhere",
-    "start": 626.797,
-    "end": 628.215
+    "start": 678.2,
+    "end": 679.76
   },
   {
     "id": 470,
@@ -4226,8 +4226,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਦੇਸੈ ॥",
     "english": "You are in every land",
-    "start": 628.215,
-    "end": 629.397
+    "start": 679.76,
+    "end": 680.96
   },
   {
     "id": 471,
@@ -4235,8 +4235,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਭੇਸੈ ॥੧੧੭॥",
     "english": "You are in every guise",
-    "start": 629.397,
-    "end": 630.785
+    "start": 680.96,
+    "end": 682.54
   },
   {
     "id": 472,
@@ -4244,8 +4244,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਮਾਨਿਯੈਂ ॥",
     "english": "You are honoured everywhere",
-    "start": 630.785,
-    "end": 631.967
+    "start": 682.54,
+    "end": 683.74
   },
   {
     "id": 473,
@@ -4253,8 +4253,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਦੈਵੰ ਪ੍ਰਧਾਨਿਯੈਂ ॥",
     "english": "You are forever supreme",
-    "start": 631.967,
-    "end": 634.565
+    "start": 683.74,
+    "end": 685.3
   },
   {
     "id": 474,
@@ -4262,8 +4262,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਜਾਪਿਯੈ ॥",
     "english": "Your name is recited everywhere",
-    "start": 634.565,
-    "end": 635.757
+    "start": 685.3,
+    "end": 686.48
   },
   {
     "id": 475,
@@ -4271,8 +4271,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਥਾਪਿਯੈ ॥੧੧੮॥",
     "english": "You are established everywhere",
-    "start": 635.757,
-    "end": 637.195
+    "start": 686.48,
+    "end": 688.04
   },
   {
     "id": 476,
@@ -4280,8 +4280,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਭਾਨੈ ॥",
     "english": "You shine like the sun everywhere",
-    "start": 637.195,
-    "end": 638.327
+    "start": 688.04,
+    "end": 689.16
   },
   {
     "id": 477,
@@ -4289,8 +4289,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਮਾਨੈ ॥",
     "english": "You are honoured everywhere",
-    "start": 638.327,
-    "end": 639.665
+    "start": 689.16,
+    "end": 690.6
   },
   {
     "id": 478,
@@ -4298,8 +4298,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਇੰਦ੍ਰੈ ॥",
     "english": "You rule everywhere",
-    "start": 639.665,
-    "end": 640.807
+    "start": 690.6,
+    "end": 691.76
   },
   {
     "id": 479,
@@ -4307,8 +4307,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੱਤ੍ਰ ਚੰਦ੍ਰੈ ॥੧੧੯॥",
     "english": "You shine like the moon everywhere",
-    "start": 640.807,
-    "end": 642.115
+    "start": 691.76,
+    "end": 693.22
   },
   {
     "id": 480,
@@ -4316,8 +4316,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੰ ਕਲੀਮੈ ॥",
     "english": "You speak to all",
-    "start": 642.115,
-    "end": 643.267
+    "start": 693.22,
+    "end": 694.4
   },
   {
     "id": 481,
@@ -4325,8 +4325,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਪਰਮੰ ਫ਼ਹੀਮੈ ॥",
     "english": "Your understanding is supreme",
-    "start": 643.267,
-    "end": 644.595
+    "start": 694.4,
+    "end": 695.84
   },
   {
     "id": 482,
@@ -4334,8 +4334,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਆਕਲ ਅਲਾਮੈ ॥",
     "english": "You are wise and know all",
-    "start": 644.595,
-    "end": 645.707
+    "start": 695.84,
+    "end": 696.98
   },
   {
     "id": 483,
@@ -4343,8 +4343,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਾਹਿਬ ਕਲਾਮੈ ॥੧੨੦॥",
     "english": "You are master of speech",
-    "start": 645.707,
-    "end": 647.245
+    "start": 696.98,
+    "end": 698.46
   },
   {
     "id": 484,
@@ -4352,8 +4352,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਹੁਸਨਲ ਵਜੂ ਹੈਂ ॥",
     "english": "Your existence is beauty",
-    "start": 647.245,
-    "end": 648.417
+    "start": 698.46,
+    "end": 699.64
   },
   {
     "id": 485,
@@ -4361,8 +4361,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਤਮਾਮੁਲ ਰੁਜੂ ਹੈਂ ॥",
     "english": "All turn to You",
-    "start": 648.417,
-    "end": 649.775
+    "start": 699.64,
+    "end": 701.1
   },
   {
     "id": 486,
@@ -4370,8 +4370,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਹਮੇਸੁਲ ਸਲਾਮੈਂ ॥",
     "english": "Eternal salutations to You",
-    "start": 649.775,
-    "end": 650.997
+    "start": 701.1,
+    "end": 702.28
   },
   {
     "id": 487,
@@ -4379,8 +4379,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਲੀਖਤ ਮੁਦਾਮੈਂ ॥੧੨੧॥",
     "english": "Your judgement is always sound",
-    "start": 650.997,
-    "end": 652.385
+    "start": 702.28,
+    "end": 703.76
   },
   {
     "id": 488,
@@ -4388,8 +4388,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਗ਼ਨੀਮੁਲ ਸ਼ਿਕਸਤੈ ॥",
     "english": "You defeat enemies",
-    "start": 652.385,
-    "end": 653.457
+    "start": 703.76,
+    "end": 704.92
   },
   {
     "id": 489,
@@ -4397,8 +4397,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਗ਼ਰੀਬੁਲ ਪਰਸਤੈ ॥",
     "english": "You care for the poor",
-    "start": 653.457,
-    "end": 655.015
+    "start": 704.92,
+    "end": 706.38
   },
   {
     "id": 490,
@@ -4406,8 +4406,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਬਿਲੰਦੁਲ ਮਕਾਨੈਂ ॥",
     "english": "Your dwelling is exalted",
-    "start": 655.015,
-    "end": 656.287
+    "start": 706.38,
+    "end": 707.48
   },
   {
     "id": 491,
@@ -4415,8 +4415,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਜ਼ਮੀਨਲ ਜ਼ਮਾਨੈਂ ॥੧੨੨॥",
     "english": "You hold earth and time",
-    "start": 656.287,
-    "end": 657.675
+    "start": 707.48,
+    "end": 708.88
   },
   {
     "id": 492,
@@ -4424,8 +4424,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਤਮੀਜ਼ੁਲ ਤਮਾਮੈਂ ॥",
     "english": "Your discernment is complete",
-    "start": 657.675,
-    "end": 658.887
+    "start": 708.88,
+    "end": 710.02
   },
   {
     "id": 493,
@@ -4433,8 +4433,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਰੁਜੂਅਲ ਨਿਧਾਨੈਂ ॥",
     "english": "You are a treasure of refuge",
-    "start": 658.887,
-    "end": 660.255
+    "start": 710.02,
+    "end": 711.48
   },
   {
     "id": 494,
@@ -4442,8 +4442,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਹਰੀਫੁਲ ਅਜੀਮੈਂ ॥",
     "english": "You are mighty against opponents",
-    "start": 660.255,
-    "end": 661.527
+    "start": 711.48,
+    "end": 712.62
   },
   {
     "id": 495,
@@ -4451,8 +4451,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਰਜ਼ਾਇਕ ਯਕੀਨੈਂ ॥੧੨੩॥",
     "english": "Your provision is certain",
-    "start": 661.527,
-    "end": 662.775
+    "start": 712.62,
+    "end": 714.16
   },
   {
     "id": 496,
@@ -4460,8 +4460,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਨੇਕੁਲ ਤਰੰਗ ਹੈਂ ॥",
     "english": "You rise in countless waves",
-    "start": 662.775,
-    "end": 663.937
+    "start": 714.16,
+    "end": 715.44
   },
   {
     "id": 497,
@@ -4469,8 +4469,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਭੇਦ ਹੈਂ ਅਭੰਗ ਹੈਂ ॥",
     "english": "You remain one and unbroken",
-    "start": 663.937,
-    "end": 665.305
+    "start": 715.44,
+    "end": 717.16
   },
   {
     "id": 498,
@@ -4478,8 +4478,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਜ਼ੀਜ਼ੁਲ ਨਿਵਾਜ਼ ਹੈਂ ॥",
     "english": "You bless those dear to You",
-    "start": 665.305,
-    "end": 666.547
+    "start": 717.16,
+    "end": 718.48
   },
   {
     "id": 499,
@@ -4487,8 +4487,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਗ਼ਨੀਮੁਲ ਖ਼ਿਰਾਜ ਹੈਂ ॥੧੨੪॥",
     "english": "Even enemies pay You tribute",
-    "start": 666.547,
-    "end": 669.965
+    "start": 718.48,
+    "end": 720.1
   },
   {
     "id": 500,
@@ -4496,8 +4496,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਨਿਰੁਕਤ ਸਰੂਪ ਹੈਂ ॥",
     "english": "Words cannot define Your form",
-    "start": 669.965,
-    "end": 671.057
+    "start": 720.1,
+    "end": 721.26
   },
   {
     "id": 501,
@@ -4505,8 +4505,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਤ੍ਰਿਮੁਕਤਿ ਬਿਭੂਤਿ ਹੈਂ ॥",
     "english": "Your glory transcends the three qualities",
-    "start": 671.057,
-    "end": 672.335
+    "start": 721.26,
+    "end": 722.86
   },
   {
     "id": 502,
@@ -4514,8 +4514,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਪ੍ਰਭੁਗਤਿ ਪ੍ਰਭਾ ਹੈਂ ॥",
     "english": "Your radiance rules",
-    "start": 672.335,
-    "end": 673.527
+    "start": 722.86,
+    "end": 724.02
   },
   {
     "id": 503,
@@ -4523,8 +4523,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸੁ ਜੁਗਤਿ ਸੁਧਾ ਹੈਂ ॥੧੨੫॥",
     "english": "Your way is sweet as nectar",
-    "start": 673.527,
-    "end": 674.835
+    "start": 724.02,
+    "end": 725.5
   },
   {
     "id": 504,
@@ -4532,8 +4532,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਦੈਵੰ ਸਰੂਪ ਹੈਂ ॥",
     "english": "Your being is eternal",
-    "start": 674.835,
-    "end": 675.997
+    "start": 725.5,
+    "end": 726.74
   },
   {
     "id": 505,
@@ -4541,8 +4541,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਭੇਦੀ ਅਨੂਪ ਹੈਂ ॥",
     "english": "Impenetrable and incomparable",
-    "start": 675.997,
-    "end": 677.395
+    "start": 726.74,
+    "end": 728.36
   },
   {
     "id": 506,
@@ -4550,8 +4550,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਮਸਤੋਪਰਾਜ ਹੈਂ ॥",
     "english": "You rule over all",
-    "start": 677.395,
-    "end": 678.587
+    "start": 728.36,
+    "end": 729.66
   },
   {
     "id": 507,
@@ -4559,8 +4559,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਦਾ ਸਰਬ ਸਾਜ ਹੈਂ ॥੧੨੬॥",
     "english": "You continually fashion everything",
-    "start": 678.587,
-    "end": 679.995
+    "start": 729.66,
+    "end": 731.36
   },
   {
     "id": 508,
@@ -4568,8 +4568,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਮਸਤੁਲ ਸਲਾਮ ਹੈਂ ॥",
     "english": "All bow before You",
-    "start": 679.995,
-    "end": 681.227
+    "start": 731.36,
+    "end": 732.64
   },
   {
     "id": 509,
@@ -4577,8 +4577,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਦੈਵਲ ਅਕਾਮ ਹੈਂ ॥",
     "english": "You are eternally free of desire",
-    "start": 681.227,
-    "end": 682.625
+    "start": 732.64,
+    "end": 734.22
   },
   {
     "id": 510,
@@ -4586,8 +4586,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਨ੍ਰਿਬਾਧ ਸਰੂਪ ਹੈਂ ॥",
     "english": "Nothing obstructs Your being",
-    "start": 682.625,
-    "end": 683.837
+    "start": 734.22,
+    "end": 735.5
   },
   {
     "id": 511,
@@ -4595,8 +4595,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਗਾਧ ਹੈਂ ਅਨੂਪ ਹੈਂ ॥੧੨੭॥",
     "english": "You are unfathomable and unique",
-    "start": 683.837,
-    "end": 685.325
+    "start": 735.5,
+    "end": 737.14
   },
   {
     "id": 512,
@@ -4604,8 +4604,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਓਅੰ ਆਦਿ ਰੂਪੇ ॥",
     "english": "You are the primal sound",
-    "start": 685.325,
-    "end": 686.357
+    "start": 737.14,
+    "end": 738.26
   },
   {
     "id": 513,
@@ -4613,8 +4613,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਨਾਦਿ ਸਰੂਪੇ ॥",
     "english": "Your being has no beginning",
-    "start": 686.357,
-    "end": 687.695
+    "start": 738.26,
+    "end": 739.38
   },
   {
     "id": 514,
@@ -4622,8 +4622,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਨੰਗੀ ਅਨਾਮੇ ॥",
     "english": "Without body or name",
-    "start": 687.695,
-    "end": 688.817
+    "start": 739.38,
+    "end": 740.88
   },
   {
     "id": 515,
@@ -4631,8 +4631,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਤ੍ਰਿਭੰਗੀ ਤ੍ਰਿਕਾਮੇ ॥੧੨੮॥",
     "english": "You dissolve the three worlds and fulfil their desires",
-    "start": 688.817,
-    "end": 690.205
+    "start": 740.88,
+    "end": 742.38
   },
   {
     "id": 516,
@@ -4640,8 +4640,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਤ੍ਰਿਬਰਗੰ ਤ੍ਰਿਬਾਧੇ ॥",
     "english": "You hold the three aims of life and overcome the three afflictions",
-    "start": 690.205,
-    "end": 691.417
+    "start": 742.38,
+    "end": 743.64
   },
   {
     "id": 517,
@@ -4649,8 +4649,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਗੰਜੇ ਅਗਾਧੇ ॥",
     "english": "Invincible and unfathomable",
-    "start": 691.417,
-    "end": 692.795
+    "start": 743.64,
+    "end": 745
   },
   {
     "id": 518,
@@ -4658,8 +4658,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸੁਭੰ ਸਰਬ ਭਾਗੇ ॥",
     "english": "You bring blessing and good fortune to all",
-    "start": 692.795,
-    "end": 693.987
+    "start": 745,
+    "end": 746.1
   },
   {
     "id": 519,
@@ -4667,8 +4667,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸੁ ਸਰਬਾ ਅਨੁਰਾਗੇ ॥੧੨੯॥",
     "english": "You love all",
-    "start": 693.987,
-    "end": 695.355
+    "start": 746.1,
+    "end": 747.6
   },
   {
     "id": 520,
@@ -4676,8 +4676,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਤ੍ਰਿਭੁਗਤ ਸਰੂਪ ਹੈਂ ॥",
     "english": "You experience the three worlds",
-    "start": 695.355,
-    "end": 696.567
+    "start": 747.6,
+    "end": 749.12
   },
   {
     "id": 521,
@@ -4685,8 +4685,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਛਿੱਜ ਹੈਂ ਅਛੂਤ ਹੈਂ ॥",
     "english": "Undivided and untouched",
-    "start": 696.567,
-    "end": 698.015
+    "start": 749.12,
+    "end": 750.88
   },
   {
     "id": 522,
@@ -4694,8 +4694,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਨਰਕੰ ਪ੍ਰਣਾਸ ਹੈਂ ॥",
     "english": "You destroy hell",
-    "start": 698.015,
-    "end": 699.047
+    "start": 750.88,
+    "end": 752.12
   },
   {
     "id": 523,
@@ -4703,8 +4703,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਪ੍ਰਿਥੀਉਲ ਪ੍ਰਵਾਸ ਹੈਂ ॥੧੩੦॥",
     "english": "You dwell on earth",
-    "start": 699.047,
-    "end": 700.535
+    "start": 752.12,
+    "end": 753.76
   },
   {
     "id": 524,
@@ -4712,8 +4712,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਨਿਰੁਕਤਿ ਪ੍ਰਭਾ ਹੈਂ ॥",
     "english": "Your brilliance is beyond words",
-    "start": 700.535,
-    "end": 701.627
+    "start": 753.76,
+    "end": 754.72
   },
   {
     "id": 525,
@@ -4721,8 +4721,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਦੈਵੰ ਸਦਾ ਹੈਂ ॥",
     "english": "You endure forever",
-    "start": 701.627,
-    "end": 702.915
+    "start": 754.72,
+    "end": 756.18
   },
   {
     "id": 526,
@@ -4730,8 +4730,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਬਿਭੁਗਤਿ ਸਰੂਪ ਹੈਂ ॥",
     "english": "You embody enjoyment",
-    "start": 702.915,
-    "end": 704.077
+    "start": 756.18,
+    "end": 757.36
   },
   {
     "id": 527,
@@ -4739,8 +4739,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਪ੍ਰਜੁਗਤਿ ਅਨੂਪ ਹੈਂ ॥੧੩੧॥",
     "english": "Your way of union is unique",
-    "start": 704.077,
-    "end": 705.405
+    "start": 757.36,
+    "end": 758.9
   },
   {
     "id": 528,
@@ -4748,8 +4748,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਨਿਰੁਕਤਿ ਸਦਾ ਹੈਂ ॥",
     "english": "Forever beyond expression",
-    "start": 705.405,
-    "end": 706.567
+    "start": 758.9,
+    "end": 759.94
   },
   {
     "id": 529,
@@ -4757,8 +4757,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਬਿਭੁਗਤਿ ਪ੍ਰਭਾ ਹੈਂ ॥",
     "english": "Your radiance shines through experience",
-    "start": 706.567,
-    "end": 707.725
+    "start": 759.94,
+    "end": 761.4
   },
   {
     "id": 530,
@@ -4766,8 +4766,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਨਉਕਤਿ ਸਰੂਪ ਹੈਂ ॥",
     "english": "Your very form defies description",
-    "start": 707.725,
-    "end": 708.757
+    "start": 761.4,
+    "end": 762.56
   },
   {
     "id": 531,
@@ -4775,8 +4775,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਪ੍ਰਜੁਗਤਿ ਅਨੂਪ ਹੈਂ ॥੧੩੨॥",
     "english": "Your way of union is unique",
-    "start": 708.757,
-    "end": 709.88
+    "start": 762.56,
+    "end": 764.08
   },
   {
     "id": 532,
@@ -4784,8 +4784,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਚਾਚਰੀ ਛੰਦ ॥",
     "english": "Chachari metre",
-    "start": 709.88,
-    "end": 712.365
+    "start": 764.08,
+    "end": 765.02
   },
   {
     "id": 533,
@@ -4793,8 +4793,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੰਗ ਹੈਂ ॥",
     "english": "You are unbroken",
-    "start": 712.365,
-    "end": 712.977
+    "start": 765.02,
+    "end": 766.18
   },
   {
     "id": 534,
@@ -4802,8 +4802,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨੰਗ ਹੈਂ ॥",
     "english": "You are bodiless",
-    "start": 712.977,
-    "end": 713.567
+    "start": 766.18,
+    "end": 766.8
   },
   {
     "id": 535,
@@ -4811,8 +4811,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੇਖ ਹੈਂ ॥",
     "english": "You are beyond attire",
-    "start": 713.567,
-    "end": 714.197
+    "start": 766.8,
+    "end": 767.5
   },
   {
     "id": 536,
@@ -4820,8 +4820,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਲੇਖ ਹੈਂ ॥੧੩੩॥",
     "english": "You are indescribable",
-    "start": 714.197,
-    "end": 714.925
+    "start": 767.5,
+    "end": 768.52
   },
   {
     "id": 537,
@@ -4829,8 +4829,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭਰਮ ਹੈਂ ॥",
     "english": "You are free of doubt",
-    "start": 714.925,
-    "end": 715.637
+    "start": 768.52,
+    "end": 769.18
   },
   {
     "id": 538,
@@ -4838,8 +4838,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਕਰਮ ਹੈਂ ॥",
     "english": "You are beyond karma",
-    "start": 715.637,
-    "end": 716.117
+    "start": 769.18,
+    "end": 769.78
   },
   {
     "id": 539,
@@ -4847,8 +4847,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨਾਦਿ ਹੈਂ ॥",
     "english": "You are beginningless",
-    "start": 716.117,
-    "end": 716.747
+    "start": 769.78,
+    "end": 770.38
   },
   {
     "id": 540,
@@ -4856,8 +4856,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਜੁਗਾਦਿ ਹੈਂ ॥੧੩੪॥",
     "english": "You have been present since the beginning of time",
-    "start": 716.747,
-    "end": 717.505
+    "start": 770.38,
+    "end": 771.4
   },
   {
     "id": 541,
@@ -4865,8 +4865,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜੈ ਹੈਂ ॥",
     "english": "You are invincible",
-    "start": 717.505,
-    "end": 718.107
+    "start": 771.4,
+    "end": 772.04
   },
   {
     "id": 542,
@@ -4874,8 +4874,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਬੈ ਹੈਂ ॥",
     "english": "You are imperishable",
-    "start": 718.107,
-    "end": 718.717
+    "start": 772.04,
+    "end": 772.62
   },
   {
     "id": 543,
@@ -4883,8 +4883,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੂਤ ਹੈਂ ॥",
     "english": "You are immaterial",
-    "start": 718.717,
-    "end": 719.167
+    "start": 772.62,
+    "end": 773.28
   },
   {
     "id": 544,
@@ -4892,8 +4892,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਧੂਤ ਹੈਂ ॥੧੩੫॥",
     "english": "You are unstained",
-    "start": 719.167,
-    "end": 720.125
+    "start": 773.28,
+    "end": 774.32
   },
   {
     "id": 545,
@@ -4901,8 +4901,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨਾਸ ਹੈਂ ॥",
     "english": "You are imperishable",
-    "start": 720.125,
-    "end": 720.727
+    "start": 774.32,
+    "end": 774.98
   },
   {
     "id": 546,
@@ -4910,8 +4910,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਉਦਾਸ ਹੈਂ ॥",
     "english": "You are detached",
-    "start": 720.727,
-    "end": 721.357
+    "start": 774.98,
+    "end": 775.56
   },
   {
     "id": 547,
@@ -4919,8 +4919,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਧੰਧ ਹੈਂ ॥",
     "english": "You are free of worldly business",
-    "start": 721.357,
-    "end": 721.957
+    "start": 775.56,
+    "end": 776.26
   },
   {
     "id": 548,
@@ -4928,8 +4928,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਬੰਧ ਹੈਂ ॥੧੩੬॥",
     "english": "You are unbound",
-    "start": 721.957,
-    "end": 722.705
+    "start": 776.26,
+    "end": 777.3
   },
   {
     "id": 549,
@@ -4937,8 +4937,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭਗਤ ਹੈਂ ॥",
     "english": "You are beyond devotion",
-    "start": 722.705,
-    "end": 723.307
+    "start": 777.3,
+    "end": 777.96
   },
   {
     "id": 550,
@@ -4946,8 +4946,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਬਿਰਕਤ ਹੈਂ ॥",
     "english": "You are detached",
-    "start": 723.307,
-    "end": 723.897
+    "start": 777.96,
+    "end": 778.56
   },
   {
     "id": 551,
@@ -4955,8 +4955,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨਾਸ ਹੈਂ ॥",
     "english": "You are imperishable",
-    "start": 723.897,
-    "end": 724.497
+    "start": 778.56,
+    "end": 779.16
   },
   {
     "id": 552,
@@ -4964,8 +4964,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਪ੍ਰਕਾਸ ਹੈਂ ॥੧੩੭॥",
     "english": "You are light",
-    "start": 724.497,
-    "end": 725.305
+    "start": 779.16,
+    "end": 780.22
   },
   {
     "id": 553,
@@ -4973,8 +4973,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਨਿਚਿੰਤ ਹੈਂ ॥",
     "english": "You are carefree",
-    "start": 725.305,
-    "end": 725.957
+    "start": 780.22,
+    "end": 780.9
   },
   {
     "id": 554,
@@ -4982,8 +4982,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਸੁਨਿੰਤ ਹੈਂ ॥",
     "english": "You are governed by perfect order",
-    "start": 725.957,
-    "end": 726.547
+    "start": 780.9,
+    "end": 781.62
   },
   {
     "id": 555,
@@ -4991,8 +4991,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਲਿੱਖ ਹੈਂ ॥",
     "english": "You are unwritten",
-    "start": 726.547,
-    "end": 727.127
+    "start": 781.62,
+    "end": 782.28
   },
   {
     "id": 556,
@@ -5000,8 +5000,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਦਿੱਖ ਹੈਂ ॥੧੩੮॥",
     "english": "You are invisible",
-    "start": 727.127,
-    "end": 727.925
+    "start": 782.28,
+    "end": 783.34
   },
   {
     "id": 557,
@@ -5009,8 +5009,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਲੇਖ ਹੈਂ ॥",
     "english": "You are indescribable",
-    "start": 727.925,
-    "end": 728.667
+    "start": 783.34,
+    "end": 784.06
   },
   {
     "id": 558,
@@ -5018,8 +5018,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਭੇਖ ਹੈਂ ॥",
     "english": "You are beyond attire",
-    "start": 728.667,
-    "end": 729.177
+    "start": 784.06,
+    "end": 784.72
   },
   {
     "id": 559,
@@ -5027,8 +5027,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਢਾਹ ਹੈਂ ॥",
     "english": "You are indestructible",
-    "start": 729.177,
-    "end": 729.817
+    "start": 784.72,
+    "end": 785.44
   },
   {
     "id": 560,
@@ -5036,8 +5036,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਗਾਹ ਹੈਂ ॥੧੩੯॥",
     "english": "You are unfathomable",
-    "start": 729.817,
-    "end": 730.615
+    "start": 785.44,
+    "end": 786.46
   },
   {
     "id": 561,
@@ -5045,8 +5045,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਸੰਭ ਹੈਂ ॥",
     "english": "You are self-existent",
-    "start": 730.615,
-    "end": 731.247
+    "start": 786.46,
+    "end": 787.18
   },
   {
     "id": 562,
@@ -5054,8 +5054,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਗੰਭ ਹੈਂ ॥",
     "english": "You are unfathomable",
-    "start": 731.247,
-    "end": 731.857
+    "start": 787.18,
+    "end": 787.84
   },
   {
     "id": 563,
@@ -5063,8 +5063,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨੀਲ ਹੈਂ ॥",
     "english": "You are colourless",
-    "start": 731.857,
-    "end": 732.477
+    "start": 787.84,
+    "end": 788.44
   },
   {
     "id": 564,
@@ -5072,8 +5072,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨਾਦਿ ਹੈਂ ॥੧੪੦॥",
     "english": "You are beginningless",
-    "start": 732.477,
-    "end": 733.275
+    "start": 788.44,
+    "end": 789.52
   },
   {
     "id": 565,
@@ -5081,8 +5081,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਨਿੱਤ ਹੈਂ ॥",
     "english": "You are beyond temporal change",
-    "start": 733.275,
-    "end": 733.827
+    "start": 789.52,
+    "end": 790.2
   },
   {
     "id": 566,
@@ -5090,8 +5090,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਸੁ ਨਿੱਤ ਹੈਂ ॥",
     "english": "You are ever constant",
-    "start": 733.827,
-    "end": 734.407
+    "start": 790.2,
+    "end": 791.14
   },
   {
     "id": 567,
@@ -5099,8 +5099,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜਾਤ ਹੈਂ ॥",
     "english": "You are without caste",
-    "start": 734.407,
-    "end": 735.087
+    "start": 791.14,
+    "end": 791.96
   },
   {
     "id": 568,
@@ -5108,8 +5108,8 @@
     "metre": "ਚਾਚਰੀ",
     "text": "ਅਜਾਦਿ ਹੈਂ ॥੧੪੧॥",
     "english": "You are free",
-    "start": 735.087,
-    "end": 735.72
+    "start": 791.96,
+    "end": 793.1
   },
   {
     "id": 569,
@@ -5117,8 +5117,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਚਰਪਟ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥",
     "english": "Charpat metre · By Your grace",
-    "start": 735.72,
-    "end": 738.265
+    "start": 793.1,
+    "end": 795.64
   },
   {
     "id": 570,
@@ -5126,8 +5126,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਹੰਤਾ ॥",
     "english": "You bring all to an end",
-    "start": 738.265,
-    "end": 739.097
+    "start": 795.64,
+    "end": 796.6
   },
   {
     "id": 571,
@@ -5135,8 +5135,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਗੰਤਾ ॥",
     "english": "You reach everywhere",
-    "start": 739.097,
-    "end": 740.135
+    "start": 796.6,
+    "end": 797.86
   },
   {
     "id": 572,
@@ -5144,8 +5144,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਖਿਆਤਾ ॥",
     "english": "All know of You",
-    "start": 740.135,
-    "end": 740.987
+    "start": 797.86,
+    "end": 798.8
   },
   {
     "id": 573,
@@ -5153,8 +5153,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਗਿਆਤਾ ॥੧੪੨॥",
     "english": "You know all",
-    "start": 740.987,
-    "end": 742.075
+    "start": 798.8,
+    "end": 800.04
   },
   {
     "id": 574,
@@ -5162,8 +5162,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਹਰਤਾ ॥",
     "english": "You take everything away",
-    "start": 742.075,
-    "end": 742.897
+    "start": 800.04,
+    "end": 800.96
   },
   {
     "id": 575,
@@ -5171,8 +5171,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਕਰਤਾ ॥",
     "english": "You create everything",
-    "start": 742.897,
-    "end": 743.925
+    "start": 800.96,
+    "end": 801.9
   },
   {
     "id": 576,
@@ -5180,8 +5180,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਪ੍ਰਾਣੰ ॥",
     "english": "You are the life of all",
-    "start": 743.925,
-    "end": 744.787
+    "start": 801.9,
+    "end": 802.84
   },
   {
     "id": 577,
@@ -5189,8 +5189,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਤ੍ਰਾਣੰ ॥੧੪੩॥",
     "english": "You protect everyone",
-    "start": 744.787,
-    "end": 745.865
+    "start": 802.84,
+    "end": 804.12
   },
   {
     "id": 578,
@@ -5198,8 +5198,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਕਰਮੰ ॥",
     "english": "All action belongs to You",
-    "start": 745.865,
-    "end": 746.697
+    "start": 804.12,
+    "end": 805.04
   },
   {
     "id": 579,
@@ -5207,8 +5207,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਧਰਮੰ ॥",
     "english": "You are the way of righteousness for all",
-    "start": 746.697,
-    "end": 747.735
+    "start": 805.04,
+    "end": 805.98
   },
   {
     "id": 580,
@@ -5216,8 +5216,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਜੁਗਤਾ ॥",
     "english": "You are joined with all",
-    "start": 747.735,
-    "end": 748.557
+    "start": 805.98,
+    "end": 806.92
   },
   {
     "id": 581,
@@ -5225,8 +5225,8 @@
     "metre": "ਚਰਪਟ",
     "text": "ਸਰਬੰ ਮੁਕਤਾ ॥੧੪੪॥",
     "english": "You are free of all",
-    "start": 748.557,
-    "end": 749.28
+    "start": 806.92,
+    "end": 808.18
   },
   {
     "id": 582,
@@ -5234,8 +5234,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਰਸਾਵਲ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥",
     "english": "Rasaval metre · By Your grace",
-    "start": 749.28,
-    "end": 752.435
+    "start": 808.18,
+    "end": 810.94
   },
   {
     "id": 583,
@@ -5243,8 +5243,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਨਮੋ ਨਰਕ ਨਾਸੇ ॥",
     "english": "I bow to You, destroyer of hell",
-    "start": 752.435,
-    "end": 753.577
+    "start": 810.94,
+    "end": 812.04
   },
   {
     "id": 584,
@@ -5252,8 +5252,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਸਦੈਵੰ ਪ੍ਰਕਾਸੇ ॥",
     "english": "Your light shines forever",
-    "start": 753.577,
-    "end": 754.935
+    "start": 812.04,
+    "end": 813.46
   },
   {
     "id": 585,
@@ -5261,8 +5261,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਅਨੰਗੰ ਸਰੂਪੇ ॥",
     "english": "Your being has no body",
-    "start": 754.935,
-    "end": 756.287
+    "start": 813.46,
+    "end": 814.68
   },
   {
     "id": 586,
@@ -5270,8 +5270,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਅਭੰਗੰ ਬਿਭੂਤੇ ॥੧੪੫॥",
     "english": "Your splendour cannot be broken",
-    "start": 756.287,
-    "end": 757.555
+    "start": 814.68,
+    "end": 816.02
   },
   {
     "id": 587,
@@ -5279,8 +5279,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਪ੍ਰਮਾਥੰ ਪ੍ਰਮਾਥੇ ॥",
     "english": "You overcome even the destroyers",
-    "start": 757.555,
-    "end": 758.797
+    "start": 816.02,
+    "end": 817.14
   },
   {
     "id": 588,
@@ -5288,8 +5288,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਸਦਾ ਸਰਬ ਸਾਥੇ ॥",
     "english": "You are always with everyone",
-    "start": 758.797,
-    "end": 760.105
+    "start": 817.14,
+    "end": 818.66
   },
   {
     "id": 589,
@@ -5297,8 +5297,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਅਗਾਧ ਸਰੂਪੇ ॥",
     "english": "Your being is unfathomable",
-    "start": 760.105,
-    "end": 761.017
+    "start": 818.66,
+    "end": 819.72
   },
   {
     "id": 590,
@@ -5306,8 +5306,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਨ੍ਰਿਬਾਧ ਬਿਭੂਤੇ ॥੧੪੬॥",
     "english": "Your glory meets no obstacle",
-    "start": 761.017,
-    "end": 762.505
+    "start": 819.72,
+    "end": 821.18
   },
   {
     "id": 591,
@@ -5315,8 +5315,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਅਨੰਗੀ ਅਨਾਮੇ ॥",
     "english": "Without body or name",
-    "start": 762.505,
-    "end": 763.647
+    "start": 821.18,
+    "end": 822.26
   },
   {
     "id": 592,
@@ -5324,8 +5324,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਤ੍ਰਿਭੰਗੀ ਤ੍ਰਿਕਾਮੇ ॥",
     "english": "You dissolve the three worlds and fulfil their desires",
-    "start": 763.647,
-    "end": 765.025
+    "start": 822.26,
+    "end": 823.66
   },
   {
     "id": 593,
@@ -5333,8 +5333,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਨ੍ਰਿਭੰਗੀ ਸਰੂਪੇ ॥",
     "english": "Your being is unbreakable",
-    "start": 765.025,
-    "end": 766.207
+    "start": 823.66,
+    "end": 824.84
   },
   {
     "id": 594,
@@ -5342,8 +5342,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਸਰਬੰਗੀ ਅਨੂਪੇ ॥੧੪੭॥",
     "english": "You are present in every limb, without equal",
-    "start": 766.207,
-    "end": 767.495
+    "start": 824.84,
+    "end": 826.3
   },
   {
     "id": 595,
@@ -5351,8 +5351,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਨ ਪੋਤ੍ਰੈ ਨ ਪੁਤ੍ਰੈ ॥",
     "english": "You have neither grandson nor son",
-    "start": 767.495,
-    "end": 768.437
+    "start": 826.3,
+    "end": 827.52
   },
   {
     "id": 596,
@@ -5360,8 +5360,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਨ ਸੱਤ੍ਰੈ ਨ ਮਿਤ੍ਰੈ ॥",
     "english": "You have neither enemy nor favoured friend",
-    "start": 768.437,
-    "end": 769.935
+    "start": 827.52,
+    "end": 828.98
   },
   {
     "id": 597,
@@ -5369,8 +5369,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਨ ਤਾਤੈ ਨ ਮਾਤੈ ॥",
     "english": "You have neither father nor mother",
-    "start": 769.935,
-    "end": 770.927
+    "start": 828.98,
+    "end": 830.22
   },
   {
     "id": 598,
@@ -5378,8 +5378,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਨ ਜਾਤੈ ਨ ਪਾਤੈ ॥੧੪੮॥",
     "english": "You have neither caste nor lineage",
-    "start": 770.927,
-    "end": 772.535
+    "start": 830.22,
+    "end": 831.7
   },
   {
     "id": 599,
@@ -5387,8 +5387,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਨ੍ਰਿਸਾਕੰ ਸਰੀਕ ਹੈਂ ॥",
     "english": "You have no relatives or rivals",
-    "start": 772.535,
-    "end": 773.657
+    "start": 831.7,
+    "end": 833.44
   },
   {
     "id": 600,
@@ -5396,8 +5396,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਅਮਿਤੋ ਅਮੀਕ ਹੈਂ ॥",
     "english": "Your depth cannot be measured",
-    "start": 773.657,
-    "end": 775.225
+    "start": 833.44,
+    "end": 834.98
   },
   {
     "id": 601,
@@ -5405,8 +5405,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਸਦੈਵੰ ਪ੍ਰਭਾ ਹੈਂ ॥",
     "english": "Your brilliance is eternal",
-    "start": 775.225,
-    "end": 776.387
+    "start": 834.98,
+    "end": 836.2
   },
   {
     "id": 602,
@@ -5414,8 +5414,8 @@
     "metre": "ਰਸਾਵਲ",
     "text": "ਅਜੈ ਹੈਂ ਅਜਾ ਹੈਂ ॥੧੪੯॥",
     "english": "You are unconquered and unborn",
-    "start": 776.387,
-    "end": 777.64
+    "start": 836.2,
+    "end": 837.8
   },
   {
     "id": 603,
@@ -5423,8 +5423,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਭਗਵਤੀ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥",
     "english": "Bhagvati metre · By Your grace",
-    "start": 777.64,
-    "end": 780.505
+    "start": 837.8,
+    "end": 840.14
   },
   {
     "id": 604,
@@ -5432,8 +5432,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਜ਼ਾਹਰ ਜ਼ਹੂਰ ਹੈਂ ॥",
     "english": "You are openly manifest",
-    "start": 780.505,
-    "end": 781.767
+    "start": 840.14,
+    "end": 841.5
   },
   {
     "id": 605,
@@ -5441,8 +5441,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਹਾਜ਼ਰ ਹਜ਼ੂਰ ਹੈਂ ॥",
     "english": "Your presence is here now",
-    "start": 781.767,
-    "end": 783.155
+    "start": 841.5,
+    "end": 843.2
   },
   {
     "id": 606,
@@ -5450,8 +5450,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਹਮੇਸੁਲ ਸਲਾਮ ਹੈਂ ॥",
     "english": "I offer my enduring salutations",
-    "start": 783.155,
-    "end": 784.387
+    "start": 843.2,
+    "end": 844.54
   },
   {
     "id": 607,
@@ -5459,8 +5459,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਮਸਤੁਲ ਕਲਾਮ ਹੈਂ ॥੧੫੦॥",
     "english": "All speech belongs to You",
-    "start": 784.387,
-    "end": 785.785
+    "start": 844.54,
+    "end": 846.1
   },
   {
     "id": 608,
@@ -5468,8 +5468,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਾਹਿਬ ਦਿਮਾਗ਼ ਹੈਂ ॥",
     "english": "You are master of the mind",
-    "start": 785.785,
-    "end": 787.067
+    "start": 846.1,
+    "end": 847.44
   },
   {
     "id": 609,
@@ -5477,8 +5477,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਹੁਸਨਲ ਚਰਾਗ਼ ਹੈਂ ॥",
     "english": "You are the lamp of beauty",
-    "start": 787.067,
-    "end": 788.455
+    "start": 847.44,
+    "end": 849.04
   },
   {
     "id": 610,
@@ -5486,8 +5486,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਕਾਮਲ ਕਰੀਮ ਹੈਂ ॥",
     "english": "Your generosity is perfect",
-    "start": 788.455,
-    "end": 789.697
+    "start": 849.04,
+    "end": 850.26
   },
   {
     "id": 611,
@@ -5495,8 +5495,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਰਾਜ਼ਕ ਰਹੀਮ ਹੈਂ ॥੧੫੧॥",
     "english": "You provide with mercy",
-    "start": 789.697,
-    "end": 791.055
+    "start": 850.26,
+    "end": 851.96
   },
   {
     "id": 612,
@@ -5504,8 +5504,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਰੋਜ਼ੀ ਦਿਹਿੰਦ ਹੈਂ ॥",
     "english": "You give daily bread",
-    "start": 791.055,
-    "end": 792.237
+    "start": 851.96,
+    "end": 853.16
   },
   {
     "id": 613,
@@ -5513,8 +5513,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਰਾਜ਼ਕ ਰਹਿੰਦ ਹੈਂ ॥",
     "english": "You remain the sustainer",
-    "start": 792.237,
-    "end": 793.685
+    "start": 853.16,
+    "end": 854.78
   },
   {
     "id": 614,
@@ -5522,8 +5522,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਰੀਮੁਲ ਕਮਾਲ ਹੈਂ ॥",
     "english": "Your generosity is complete",
-    "start": 793.685,
-    "end": 794.767
+    "start": 854.78,
+    "end": 856.02
   },
   {
     "id": 615,
@@ -5531,8 +5531,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਹੁਸਨਲ ਜਮਾਲ ਹੈਂ ॥੧੫੨॥",
     "english": "You are beauty and splendour",
-    "start": 794.767,
-    "end": 796.175
+    "start": 856.02,
+    "end": 857.64
   },
   {
     "id": 616,
@@ -5540,8 +5540,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਗ਼ਨੀਮੁਲ ਖ਼ਿਰਾਜ ਹੈਂ ॥",
     "english": "Enemies pay You tribute",
-    "start": 796.175,
-    "end": 797.407
+    "start": 857.64,
+    "end": 858.94
   },
   {
     "id": 617,
@@ -5549,8 +5549,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਗ਼ਰੀਬੁਲ ਨਿਵਾਜ਼ ਹੈਂ ॥",
     "english": "You uplift the poor",
-    "start": 797.407,
-    "end": 798.755
+    "start": 858.94,
+    "end": 860.54
   },
   {
     "id": 618,
@@ -5558,8 +5558,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਹਰੀਫ਼ੁਲ ਸ਼ਿਕੰਨ ਹੈਂ ॥",
     "english": "You break the power of opponents",
-    "start": 798.755,
-    "end": 799.897
+    "start": 860.54,
+    "end": 861.74
   },
   {
     "id": 619,
@@ -5567,8 +5567,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਹਿਰਾਸੁਲ ਫਿਕੰਨ ਹੈਂ ॥੧੫੩॥",
     "english": "You cast out fear",
-    "start": 799.897,
-    "end": 801.435
+    "start": 861.74,
+    "end": 863.3
   },
   {
     "id": 620,
@@ -5576,8 +5576,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਲੰਕੰ ਪ੍ਰਣਾਸ ਹੈਂ ॥",
     "english": "You remove stains",
-    "start": 801.435,
-    "end": 802.747
+    "start": 863.3,
+    "end": 864.64
   },
   {
     "id": 621,
@@ -5585,8 +5585,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਮਸਤੁਲ ਨਿਵਾਸ ਹੈਂ ॥",
     "english": "You dwell within all",
-    "start": 802.747,
-    "end": 804.175
+    "start": 864.64,
+    "end": 866.32
   },
   {
     "id": 622,
@@ -5594,8 +5594,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਗੰਜੁਲ ਗਨੀਮ ਹੈਂ ॥",
     "english": "No enemy can conquer You",
-    "start": 804.175,
-    "end": 805.507
+    "start": 866.32,
+    "end": 867.6
   },
   {
     "id": 623,
@@ -5603,8 +5603,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਰਜਾਇਕ ਰਹੀਮ ਹੈਂ ॥੧੫੪॥",
     "english": "You sustain with compassion",
-    "start": 805.507,
-    "end": 806.805
+    "start": 867.6,
+    "end": 869.26
   },
   {
     "id": 624,
@@ -5612,8 +5612,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਮਸਤੁਲ ਜੁਬਾਂ ਹੈਂ ॥",
     "english": "You speak through every tongue",
-    "start": 806.805,
-    "end": 807.987
+    "start": 869.26,
+    "end": 870.44
   },
   {
     "id": 625,
@@ -5621,8 +5621,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਾਹਿਬ ਕਿਰਾਂ ਹੈਂ ॥",
     "english": "You are master of auspicious fortune",
-    "start": 807.987,
-    "end": 809.395
+    "start": 870.44,
+    "end": 871.96
   },
   {
     "id": 626,
@@ -5630,8 +5630,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਨਰਕੰ ਪ੍ਰਣਾਸ ਹੈਂ ॥",
     "english": "You destroy hell",
-    "start": 809.395,
-    "end": 810.927
+    "start": 871.96,
+    "end": 873.26
   },
   {
     "id": 627,
@@ -5639,8 +5639,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਬਹਿਸਤੁਲ ਨਿਵਾਸ ਹੈਂ ॥੧੫੫॥",
     "english": "You dwell in paradise",
-    "start": 810.927,
-    "end": 813.775
+    "start": 873.26,
+    "end": 874.92
   },
   {
     "id": 628,
@@ -5648,8 +5648,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਸਰਬੁਲ ਗਵੰਨ ਹੈਂ ॥",
     "english": "You move through everything",
-    "start": 813.775,
-    "end": 814.927
+    "start": 874.92,
+    "end": 876.16
   },
   {
     "id": 629,
@@ -5657,8 +5657,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਹਮੇਸੁਲ ਰਵੰਨ ਹੈਂ ॥",
     "english": "You move without ceasing",
-    "start": 814.927,
-    "end": 816.225
+    "start": 876.16,
+    "end": 877.72
   },
   {
     "id": 630,
@@ -5666,8 +5666,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਤਮਾਮੁਲ ਤਮੀਜ ਹੈਂ ॥",
     "english": "You possess complete discernment",
-    "start": 816.225,
-    "end": 817.477
+    "start": 877.72,
+    "end": 879.06
   },
   {
     "id": 631,
@@ -5675,8 +5675,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਮਸਤੁਲ ਅਜੀਜ ਹੈਂ ॥੧੫੬॥",
     "english": "You are dear to all",
-    "start": 817.477,
-    "end": 818.855
+    "start": 879.06,
+    "end": 880.72
   },
   {
     "id": 632,
@@ -5684,8 +5684,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਪਰੰ ਪਰਮ ਈਸ ਹੈਂ ॥",
     "english": "Supreme Lord above all",
-    "start": 818.855,
-    "end": 820.177
+    "start": 880.72,
+    "end": 882.08
   },
   {
     "id": 633,
@@ -5693,8 +5693,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਸਮਸਤੁਲ ਅਦੀਸ ਹੈਂ ॥",
     "english": "Unseen by all",
-    "start": 820.177,
-    "end": 821.555
+    "start": 882.08,
+    "end": 883.68
   },
   {
     "id": 634,
@@ -5702,8 +5702,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਦੇਸੁਲ ਅਲੇਖ ਹੈਂ ॥",
     "english": "Beyond place and description",
-    "start": 821.555,
-    "end": 822.537
+    "start": 883.68,
+    "end": 884.92
   },
   {
     "id": 635,
@@ -5711,8 +5711,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਹਮੇਸੁਲ ਅਭੇਖ ਹੈਂ ॥੧੫੭॥",
     "english": "Forever beyond outward garb",
-    "start": 822.537,
-    "end": 824.085
+    "start": 884.92,
+    "end": 886.58
   },
   {
     "id": 636,
@@ -5720,8 +5720,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਜ਼ਮੀਨੁਲ ਜ਼ਮਾ ਹੈਂ ॥",
     "english": "You encompass earth and time",
-    "start": 824.085,
-    "end": 825.447
+    "start": 886.58,
+    "end": 887.76
   },
   {
     "id": 637,
@@ -5729,8 +5729,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਅਮੀਕੁਲ ਇਮਾ ਹੈਂ ॥",
     "english": "Your faithfulness is deep",
-    "start": 825.447,
-    "end": 826.845
+    "start": 887.76,
+    "end": 889.22
   },
   {
     "id": 638,
@@ -5738,8 +5738,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਰੀਮੁਲ ਕਮਾਲ ਹੈਂ ॥",
     "english": "Your generosity is perfect",
-    "start": 826.845,
-    "end": 827.977
+    "start": 889.22,
+    "end": 890.42
   },
   {
     "id": 639,
@@ -5747,8 +5747,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਜੁਰਅਤਿ ਜਮਾਲ ਹੈਂ ॥੧੫੮॥",
     "english": "Yours are courage and beauty",
-    "start": 827.977,
-    "end": 829.445
+    "start": 890.42,
+    "end": 892.06
   },
   {
     "id": 640,
@@ -5756,8 +5756,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਅਚਲੰ ਪ੍ਰਕਾਸ ਹੈਂ ॥",
     "english": "Your light is unwavering",
-    "start": 829.445,
-    "end": 830.567
+    "start": 892.06,
+    "end": 893.4
   },
   {
     "id": 641,
@@ -5765,8 +5765,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਅਮਿਤੋ ਸੁਬਾਸ ਹੈਂ ॥",
     "english": "Your fragrance knows no bounds",
-    "start": 830.567,
-    "end": 831.995
+    "start": 893.4,
+    "end": 895.04
   },
   {
     "id": 642,
@@ -5774,8 +5774,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਅਜਬ ਸਰੂਪ ਹੈਂ ॥",
     "english": "Your form inspires wonder",
-    "start": 831.995,
-    "end": 833.037
+    "start": 895.04,
+    "end": 896.42
   },
   {
     "id": 643,
@@ -5783,8 +5783,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਅਮਿਤੋ ਬਿਭੂਤ ਹੈਂ ॥੧੫੯॥",
     "english": "Your glory has no measure",
-    "start": 833.037,
-    "end": 834.365
+    "start": 896.42,
+    "end": 898.12
   },
   {
     "id": 644,
@@ -5792,8 +5792,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਅਮਿਤੋ ਪਸਾ ਹੈਂ ॥",
     "english": "Your expanse is limitless",
-    "start": 834.365,
-    "end": 835.527
+    "start": 898.12,
+    "end": 899.36
   },
   {
     "id": 645,
@@ -5801,8 +5801,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਆਤਮ ਪ੍ਰਭਾ ਹੈਂ ॥",
     "english": "You shine by Your own light",
-    "start": 835.527,
-    "end": 836.925
+    "start": 899.36,
+    "end": 900.88
   },
   {
     "id": 646,
@@ -5810,8 +5810,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਅਚਲੰ ਅਨੰਗ ਹੈਂ ॥",
     "english": "Unmoving and bodiless",
-    "start": 836.925,
-    "end": 838.047
+    "start": 900.88,
+    "end": 902.18
   },
   {
     "id": 647,
@@ -5819,8 +5819,8 @@
     "metre": "ਭਗਵਤੀ",
     "text": "ਕਿ ਅਮਿਤੋ ਅਭੰਗ ਹੈਂ ॥੧੬੦॥",
     "english": "Boundless and unbroken",
-    "start": 838.047,
-    "end": 839.26
+    "start": 902.18,
+    "end": 903.96
   },
   {
     "id": 648,
@@ -5828,8 +5828,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਮਧੁਭਾਰ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥",
     "english": "Madhubhar metre · By Your grace",
-    "start": 839.26,
-    "end": 841.995
+    "start": 903.96,
+    "end": 906.74
   },
   {
     "id": 649,
@@ -5837,8 +5837,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਮੁਨਿ ਮਨਿ ਪ੍ਰਨਾਮ ॥",
     "english": "Sages bow inwardly to You",
-    "start": 841.995,
-    "end": 843.167
+    "start": 906.74,
+    "end": 907.74
   },
   {
     "id": 650,
@@ -5846,8 +5846,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਗੁਨਿ ਗਨ ਮੁਦਾਮ ॥",
     "english": "Your virtues endure forever",
-    "start": 843.167,
-    "end": 844.365
+    "start": 907.74,
+    "end": 909.18
   },
   {
     "id": 651,
@@ -5855,8 +5855,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਰਿ ਬਰ ਅਗੰਜ ॥",
     "english": "Even powerful enemies cannot overcome You",
-    "start": 844.365,
-    "end": 845.527
+    "start": 909.18,
+    "end": 910.12
   },
   {
     "id": 652,
@@ -5864,8 +5864,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਹਰਿ ਨਰ ਪ੍ਰਭੰਜ ॥੧੬੧॥",
     "english": "You can dissolve gods and humans alike",
-    "start": 845.527,
-    "end": 846.715
+    "start": 910.12,
+    "end": 911.1
   },
   {
     "id": 653,
@@ -5873,8 +5873,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਗਨ ਪ੍ਰਨਾਮ ॥",
     "english": "Countless salutations to You",
-    "start": 846.715,
-    "end": 847.837
+    "start": 911.1,
+    "end": 912.44
   },
   {
     "id": 654,
@@ -5882,8 +5882,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਮੁਨਿ ਮਨਿ ਸਲਾਮ ॥",
     "english": "The minds of sages salute You",
-    "start": 847.837,
-    "end": 849.095
+    "start": 912.44,
+    "end": 913.76
   },
   {
     "id": 655,
@@ -5891,8 +5891,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਹਰਿ ਨਰ ਅਖੰਡ ॥",
     "english": "Undivided among gods and humans",
-    "start": 849.095,
-    "end": 850.237
+    "start": 913.76,
+    "end": 914.72
   },
   {
     "id": 656,
@@ -5900,8 +5900,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਬਰ ਨਰ ਅਮੰਡ ॥੧੬੨॥",
     "english": "Beyond the ornaments of even the greatest people",
-    "start": 850.237,
-    "end": 851.475
+    "start": 914.72,
+    "end": 915.66
   },
   {
     "id": 657,
@@ -5909,8 +5909,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਭਵ ਅਨਾਸ ॥",
     "english": "Imperishable, known by direct experience",
-    "start": 851.475,
-    "end": 852.387
+    "start": 915.66,
+    "end": 916.94
   },
   {
     "id": 658,
@@ -5918,8 +5918,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਮੁਨਿ ਮਨਿ ਪ੍ਰਕਾਸ ॥",
     "english": "You illuminate the minds of sages",
-    "start": 852.387,
-    "end": 853.905
+    "start": 916.94,
+    "end": 918.42
   },
   {
     "id": 659,
@@ -5927,8 +5927,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਗੁਨਿ ਗਨ ਪ੍ਰਨਾਮ ॥",
     "english": "The virtuous bow before You",
-    "start": 853.905,
-    "end": 855.157
+    "start": 918.42,
+    "end": 919.34
   },
   {
     "id": 660,
@@ -5936,8 +5936,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਜਲ ਥਲ ਮੁਦਾਮ ॥੧੬੩॥",
     "english": "Forever in water and on land",
-    "start": 855.157,
-    "end": 856.375
+    "start": 919.34,
+    "end": 920.76
   },
   {
     "id": 661,
@@ -5945,8 +5945,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਛਿੱਜ ਅੰਗ ॥",
     "english": "Your being cannot be divided",
-    "start": 856.375,
-    "end": 857.547
+    "start": 920.76,
+    "end": 921.62
   },
   {
     "id": 662,
@@ -5954,8 +5954,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਆਸਨ ਅਭੰਗ ॥",
     "english": "Your throne cannot be broken",
-    "start": 857.547,
-    "end": 858.805
+    "start": 921.62,
+    "end": 923.18
   },
   {
     "id": 663,
@@ -5963,8 +5963,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਉਪਮਾ ਅਪਾਰ ॥",
     "english": "Your praise has no limit",
-    "start": 858.805,
-    "end": 859.957
+    "start": 923.18,
+    "end": 924.22
   },
   {
     "id": 664,
@@ -5972,8 +5972,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਗਤਿ ਮਿਤਿ ਉਦਾਰ ॥੧੬੪॥",
     "english": "Your ways reveal generosity",
-    "start": 859.957,
-    "end": 861.235
+    "start": 924.22,
+    "end": 925.94
   },
   {
     "id": 665,
@@ -5981,8 +5981,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਜਲ ਥਲ ਅਮੰਡ ॥",
     "english": "You need no adornment on land or water",
-    "start": 861.235,
-    "end": 862.447
+    "start": 925.94,
+    "end": 926.92
   },
   {
     "id": 666,
@@ -5990,8 +5990,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਦਿਸ ਵਿਸ ਅਭੰਡ ॥",
     "english": "You are inexhaustible in every direction",
-    "start": 862.447,
-    "end": 863.685
+    "start": 926.92,
+    "end": 928.66
   },
   {
     "id": 667,
@@ -5999,8 +5999,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਜਲ ਥਲ ਮਹੰਤ ॥",
     "english": "Supreme on land and in water",
-    "start": 863.685,
-    "end": 864.587
+    "start": 928.66,
+    "end": 929.7
   },
   {
     "id": 668,
@@ -6008,8 +6008,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਦਿਸ ਵਿਸ ਬਿਅੰਤ ॥੧੬੫॥",
     "english": "Endless in every region",
-    "start": 864.587,
-    "end": 866.085
+    "start": 929.7,
+    "end": 930.86
   },
   {
     "id": 669,
@@ -6017,8 +6017,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਭਵ ਅਨਾਸ ॥",
     "english": "Your presence is imperishable",
-    "start": 866.085,
-    "end": 867.277
+    "start": 930.86,
+    "end": 932.6
   },
   {
     "id": 670,
@@ -6026,8 +6026,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਧ੍ਰਿਤ ਧਰ ਧੁਰਾਸ ॥",
     "english": "You are the primal support of steadfastness",
-    "start": 867.277,
-    "end": 868.625
+    "start": 932.6,
+    "end": 934.3
   },
   {
     "id": 671,
@@ -6035,8 +6035,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਆਜਾਨ ਬਾਹੁ ॥",
     "english": "Your long arms signify majesty",
-    "start": 868.625,
-    "end": 869.827
+    "start": 934.3,
+    "end": 935.48
   },
   {
     "id": 672,
@@ -6044,8 +6044,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਏਕੈ ਸਦਾਹੁ ॥੧੬੬॥",
     "english": "You are forever One",
-    "start": 869.827,
-    "end": 871.075
+    "start": 935.48,
+    "end": 936.54
   },
   {
     "id": 673,
@@ -6053,8 +6053,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਓਅੰਕਾਰ ਆਦਿ ॥",
     "english": "Oankar, the primal One",
-    "start": 871.075,
-    "end": 872.327
+    "start": 936.54,
+    "end": 937.98
   },
   {
     "id": 674,
@@ -6062,8 +6062,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਕਥਨੀ ਅਨਾਦਿ ॥",
     "english": "Your story has no beginning",
-    "start": 872.327,
-    "end": 873.605
+    "start": 937.98,
+    "end": 939.38
   },
   {
     "id": 675,
@@ -6071,8 +6071,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਖਲ ਖੰਡ ਖਿਆਲ ॥",
     "english": "The very thought of You shatters wickedness",
-    "start": 873.605,
-    "end": 874.837
+    "start": 939.38,
+    "end": 940.42
   },
   {
     "id": 676,
@@ -6080,8 +6080,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਗੁਰ ਬਰ ਅਕਾਲ ॥੧੬੭॥",
     "english": "Great and timeless Guru",
-    "start": 874.837,
-    "end": 876.935
+    "start": 940.42,
+    "end": 941.94
   },
   {
     "id": 677,
@@ -6089,8 +6089,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਘਰ ਘਰਿ ਪ੍ਰਨਾਮ ॥",
     "english": "Every household bows to You",
-    "start": 876.935,
-    "end": 878.137
+    "start": 941.94,
+    "end": 942.94
   },
   {
     "id": 678,
@@ -6098,8 +6098,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਚਿਤ ਚਰਨ ਨਾਮ ॥",
     "english": "Let the mind rest at Your feet and in Your Name",
-    "start": 878.137,
-    "end": 879.395
+    "start": 942.94,
+    "end": 944.42
   },
   {
     "id": 679,
@@ -6107,8 +6107,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਛਿੱਜ ਗਾਤ ॥",
     "english": "Your being cannot be pierced",
-    "start": 879.395,
-    "end": 880.377
+    "start": 944.42,
+    "end": 945.48
   },
   {
     "id": 680,
@@ -6116,8 +6116,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਆਜਿਜ ਨ ਬਾਤ ॥੧੬੮॥",
     "english": "No words can reduce You to helplessness",
-    "start": 880.377,
-    "end": 881.955
+    "start": 945.48,
+    "end": 947.06
   },
   {
     "id": 681,
@@ -6125,8 +6125,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਝੰਝ ਗਾਤ ॥",
     "english": "Your being is untroubled",
-    "start": 881.955,
-    "end": 882.937
+    "start": 947.06,
+    "end": 948.12
   },
   {
     "id": 682,
@@ -6134,8 +6134,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਰੰਜ ਬਾਤ ॥",
     "english": "Your speech is unstained",
-    "start": 882.937,
-    "end": 884.485
+    "start": 948.12,
+    "end": 949.56
   },
   {
     "id": 683,
@@ -6143,8 +6143,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਟੁਟ ਭੰਡਾਰ ॥",
     "english": "Your storehouse never runs out",
-    "start": 884.485,
-    "end": 885.717
+    "start": 949.56,
+    "end": 950.54
   },
   {
     "id": 684,
@@ -6152,8 +6152,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਨਠਟ ਅਪਾਰ ॥੧੬੯॥",
     "english": "Unmade and limitless",
-    "start": 885.717,
-    "end": 887.035
+    "start": 950.54,
+    "end": 952.02
   },
   {
     "id": 685,
@@ -6161,8 +6161,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਆਡੀਠ ਧਰਮ ॥",
     "english": "Your way is unseen",
-    "start": 887.035,
-    "end": 888.067
+    "start": 952.02,
+    "end": 952.9
   },
   {
     "id": 686,
@@ -6170,8 +6170,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਤਿ ਢੀਠ ਕਰਮ ॥",
     "english": "Your actions are resolute",
-    "start": 888.067,
-    "end": 889.435
+    "start": 952.9,
+    "end": 953.96
   },
   {
     "id": 687,
@@ -6179,8 +6179,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਅਣਬ੍ਰਣ ਅਨੰਤ ॥",
     "english": "Unwounded and infinite",
-    "start": 889.435,
-    "end": 890.377
+    "start": 953.96,
+    "end": 955.42
   },
   {
     "id": 688,
@@ -6188,8 +6188,8 @@
     "metre": "ਮਧੁਭਾਰ",
     "text": "ਦਾਤਾ ਮਹੰਤ ॥੧੭੦॥",
     "english": "You are the great giver",
-    "start": 890.377,
-    "end": 891.61
+    "start": 955.42,
+    "end": 957.08
   },
   {
     "id": 689,
@@ -6197,8 +6197,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਹਰਿਬੋਲਮਨਾ ਛੰਦ ॥ ਤ੍ਵ ਪ੍ਰਸਾਦਿ ॥",
     "english": "O mind, speak of the Divine · By Your grace",
-    "start": 891.61,
-    "end": 894.725
+    "start": 957.08,
+    "end": 960.5
   },
   {
     "id": 690,
@@ -6206,8 +6206,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਕਰੁਣਾਲਯ ਹੈਂ ॥",
     "english": "You are the home of compassion",
-    "start": 894.725,
-    "end": 895.707
+    "start": 960.5,
+    "end": 961.52
   },
   {
     "id": 691,
@@ -6215,8 +6215,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਰਿ ਘਾਲਯ ਹੈਂ ॥",
     "english": "You defeat enemies",
-    "start": 895.707,
-    "end": 897.025
+    "start": 961.52,
+    "end": 962.8
   },
   {
     "id": 692,
@@ -6224,8 +6224,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਖਲ ਖੰਡਨ ਹੈਂ ॥",
     "english": "You break the power of the wicked",
-    "start": 897.025,
-    "end": 897.917
+    "start": 962.8,
+    "end": 963.76
   },
   {
     "id": 693,
@@ -6233,8 +6233,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਮਹਿ ਮੰਡਨ ਹੈਂ ॥੧੭੧॥",
     "english": "You adorn the earth",
-    "start": 897.917,
-    "end": 899.195
+    "start": 963.76,
+    "end": 965.12
   },
   {
     "id": 694,
@@ -6242,8 +6242,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਜਗਤੇਸ੍ਵਰ ਹੈਂ ॥",
     "english": "You rule the world",
-    "start": 899.195,
-    "end": 900.197
+    "start": 965.12,
+    "end": 966.1
   },
   {
     "id": 695,
@@ -6251,8 +6251,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਪਰਮੇਸ੍ਵਰ ਹੈਂ ॥",
     "english": "You are the supreme Lord",
-    "start": 900.197,
-    "end": 901.425
+    "start": 966.1,
+    "end": 967.44
   },
   {
     "id": 696,
@@ -6260,8 +6260,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਕਲਿ ਕਾਰਣ ਹੈਂ ॥",
     "english": "You are the cause behind strife",
-    "start": 901.425,
-    "end": 902.417
+    "start": 967.44,
+    "end": 968.42
   },
   {
     "id": 697,
@@ -6269,8 +6269,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਸਰਬ ਉਬਾਰਣ ਹੈਂ ॥੧੭੨॥",
     "english": "You rescue all",
-    "start": 902.417,
-    "end": 903.845
+    "start": 968.42,
+    "end": 970.02
   },
   {
     "id": 698,
@@ -6278,8 +6278,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਧ੍ਰਿਤ ਕੇ ਧ੍ਰਣ ਹੈਂ ॥",
     "english": "You uphold what is steadfast",
-    "start": 903.845,
-    "end": 904.827
+    "start": 970.02,
+    "end": 971.2
   },
   {
     "id": 699,
@@ -6287,8 +6287,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਜਗ ਕੇ ਕ੍ਰਣ ਹੈਂ ॥",
     "english": "You make the world",
-    "start": 904.827,
-    "end": 906.015
+    "start": 971.2,
+    "end": 972.76
   },
   {
     "id": 700,
@@ -6296,8 +6296,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਮਨ ਮਾਨਿਯ ਹੈਂ ॥",
     "english": "The mind honours You",
-    "start": 906.015,
-    "end": 906.987
+    "start": 972.76,
+    "end": 973.72
   },
   {
     "id": 701,
@@ -6305,8 +6305,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਜਗ ਜਾਨਿਯ ਹੈਂ ॥੧੭੩॥",
     "english": "The world knows You",
-    "start": 906.987,
-    "end": 908.215
+    "start": 973.72,
+    "end": 975.1
   },
   {
     "id": 702,
@@ -6314,8 +6314,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਸਰਬੰ ਭਰ ਹੈਂ ॥",
     "english": "You fill and sustain all",
-    "start": 908.215,
-    "end": 909.137
+    "start": 975.1,
+    "end": 976.06
   },
   {
     "id": 703,
@@ -6323,8 +6323,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਸਰਬੰ ਕਰ ਹੈਂ ॥",
     "english": "You do everything",
-    "start": 909.137,
-    "end": 910.275
+    "start": 976.06,
+    "end": 977.36
   },
   {
     "id": 704,
@@ -6332,8 +6332,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਸਰਬ ਪਾਸਿਯ ਹੈਂ ॥",
     "english": "You are on every side",
-    "start": 910.275,
-    "end": 911.257
+    "start": 977.36,
+    "end": 978.48
   },
   {
     "id": 705,
@@ -6341,8 +6341,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਸਰਬ ਨਾਸਿਯ ਹੈਂ ॥੧੭੪॥",
     "english": "You dissolve all",
-    "start": 911.257,
-    "end": 912.445
+    "start": 978.48,
+    "end": 979.92
   },
   {
     "id": 706,
@@ -6350,8 +6350,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਕਰੁਣਾਕਰ ਹੈਂ ॥",
     "english": "You are the source of compassion",
-    "start": 912.445,
-    "end": 913.507
+    "start": 979.92,
+    "end": 980.94
   },
   {
     "id": 707,
@@ -6359,8 +6359,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਬਿਸ੍ਵੰਭਰ ਹੈਂ ॥",
     "english": "You sustain the universe",
-    "start": 913.507,
-    "end": 914.515
+    "start": 980.94,
+    "end": 982.24
   },
   {
     "id": 708,
@@ -6368,8 +6368,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਸਰਬੇਸ੍ਵਰ ਹੈਂ ॥",
     "english": "You are the Lord of all",
-    "start": 914.515,
-    "end": 915.437
+    "start": 982.24,
+    "end": 983.2
   },
   {
     "id": 709,
@@ -6377,8 +6377,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਜਗਤੇਸ੍ਵਰ ਹੈਂ ॥੧੭੫॥",
     "english": "You are the Lord of the world",
-    "start": 915.437,
-    "end": 916.615
+    "start": 983.2,
+    "end": 984.56
   },
   {
     "id": 710,
@@ -6386,8 +6386,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਬ੍ਰਹਮੰਡਸ ਹੈਂ ॥",
     "english": "You encompass the cosmos",
-    "start": 916.615,
-    "end": 917.707
+    "start": 984.56,
+    "end": 985.5
   },
   {
     "id": 711,
@@ -6395,8 +6395,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਖਲ ਖੰਡਸ ਹੈਂ ॥",
     "english": "You break the power of the wicked",
-    "start": 917.707,
-    "end": 918.945
+    "start": 985.5,
+    "end": 986.92
   },
   {
     "id": 712,
@@ -6404,8 +6404,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਪਰ ਤੇ ਪਰ ਹੈਂ ॥",
     "english": "You are beyond the farthest reach",
-    "start": 918.945,
-    "end": 919.917
+    "start": 986.92,
+    "end": 987.94
   },
   {
     "id": 713,
@@ -6413,8 +6413,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਕਰੁਣਾਕਰ ਹੈਂ ॥੧੭੬॥",
     "english": "You are the source of mercy",
-    "start": 919.917,
-    "end": 922.945
+    "start": 987.94,
+    "end": 989.26
   },
   {
     "id": 714,
@@ -6422,8 +6422,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਜਪਾ ਜਪ ਹੈਂ ॥",
     "english": "We repeat the Name that no recitation can contain",
-    "start": 922.945,
-    "end": 924.037
+    "start": 989.26,
+    "end": 990.46
   },
   {
     "id": 715,
@@ -6431,8 +6431,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਥਪਾ ਥਪ ਹੈਂ ॥",
     "english": "You establish what none can establish",
-    "start": 924.037,
-    "end": 925.155
+    "start": 990.46,
+    "end": 991.88
   },
   {
     "id": 716,
@@ -6440,8 +6440,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਕ੍ਰਿਤਾ ਕ੍ਰਿਤ ਹੈਂ ॥",
     "english": "Uncreated, You create",
-    "start": 925.155,
-    "end": 925.947
+    "start": 991.88,
+    "end": 993.1
   },
   {
     "id": 717,
@@ -6449,8 +6449,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅੰਮ੍ਰਿਤਾ ਮ੍ਰਿਤ ਹੈਂ ॥੧੭੭॥",
     "english": "Death even to the immortal",
-    "start": 925.947,
-    "end": 927.325
+    "start": 993.1,
+    "end": 994.52
   },
   {
     "id": 718,
@@ -6458,8 +6458,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਮ੍ਰਿਤਾ ਮ੍ਰਿਤ ਹੈਂ ॥",
     "english": "Death even to the immortal",
-    "start": 927.325,
-    "end": 928.297
+    "start": 994.52,
+    "end": 995.56
   },
   {
     "id": 719,
@@ -6467,8 +6467,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਕਰਣਾ ਕ੍ਰਿਤ ਹੈਂ ॥",
     "english": "You bring deeds to completion",
-    "start": 928.297,
-    "end": 929.435
+    "start": 995.56,
+    "end": 996.88
   },
   {
     "id": 720,
@@ -6476,8 +6476,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਕ੍ਰਿਤਾ ਕ੍ਰਿਤ ਹੈਂ ॥",
     "english": "Uncreated, You create",
-    "start": 929.435,
-    "end": 930.527
+    "start": 996.88,
+    "end": 997.9
   },
   {
     "id": 721,
@@ -6485,8 +6485,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਧਰਣੀ ਧ੍ਰਿਤ ਹੈਂ ॥੧੭੮॥",
     "english": "You support the earth",
-    "start": 930.527,
-    "end": 931.675
+    "start": 997.9,
+    "end": 999.2
   },
   {
     "id": 722,
@@ -6494,8 +6494,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਮਿਤੇਸ੍ਵਰ ਹੈਂ ॥",
     "english": "Lord without limit",
-    "start": 931.675,
-    "end": 932.607
+    "start": 999.2,
+    "end": 1000.14
   },
   {
     "id": 723,
@@ -6503,8 +6503,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਪਰਮੇਸ੍ਵਰ ਹੈਂ ॥",
     "english": "Supreme Lord",
-    "start": 932.607,
-    "end": 933.775
+    "start": 1000.14,
+    "end": 1001.46
   },
   {
     "id": 724,
@@ -6512,17 +6512,17 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਕ੍ਰਿਤਾ ਕ੍ਰਿਤ ਹੈਂ ॥",
     "english": "Uncreated, You create",
-    "start": 933.775,
-    "end": 934.567
+    "start": 1001.46,
+    "end": 1002.56
   },
   {
     "id": 725,
     "verse": 179,
     "metre": "ਹਰਿਬੋਲਮਨਾ",
-    "text": "ਅਮ੍ਰਿਤਾ ਮ੍ਰਿਤ ਹੈਂ॥੧੭੯॥",
+    "text": "ਅਮ੍ਰਿਤਾ ਮ੍ਰਿਤ ਹੈਂ ॥੧੭੯॥",
     "english": "Death even to the immortal",
-    "start": 934.567,
-    "end": 935.935
+    "start": 1002.56,
+    "end": 1003.92
   },
   {
     "id": 726,
@@ -6530,8 +6530,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਜਬਾ ਕ੍ਰਿਤ ਹੈਂ ॥",
     "english": "Your deeds inspire wonder",
-    "start": 935.935,
-    "end": 936.997
+    "start": 1003.92,
+    "end": 1004.82
   },
   {
     "id": 727,
@@ -6539,8 +6539,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਮ੍ਰਿਤਾ ਅਮ੍ਰਿਤ ਹੈਂ ॥",
     "english": "The nectar of immortality itself",
-    "start": 936.997,
-    "end": 937.995
+    "start": 1004.82,
+    "end": 1006.28
   },
   {
     "id": 728,
@@ -6548,8 +6548,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਨਰ ਨਾਇਕ ਹੈਂ ॥",
     "english": "You guide humanity",
-    "start": 937.995,
-    "end": 938.977
+    "start": 1006.28,
+    "end": 1007.18
   },
   {
     "id": 729,
@@ -6557,8 +6557,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਖਲ ਘਾਇਕ ਹੈਂ ॥੧੮੦॥",
     "english": "You strike down wickedness",
-    "start": 938.977,
-    "end": 940.155
+    "start": 1007.18,
+    "end": 1008.5
   },
   {
     "id": 730,
@@ -6566,8 +6566,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਬਿਸ੍ਵੰਭਰ ਹੈਂ ॥",
     "english": "You sustain the universe",
-    "start": 940.155,
-    "end": 941.157
+    "start": 1008.5,
+    "end": 1009.4
   },
   {
     "id": 731,
@@ -6575,8 +6575,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਕਰੁਣਾਲਯ ਹੈਂ ॥",
     "english": "You are the home of compassion",
-    "start": 941.157,
-    "end": 942.305
+    "start": 1009.4,
+    "end": 1010.62
   },
   {
     "id": 732,
@@ -6584,8 +6584,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਨ੍ਰਿਪ ਨਾਇਕ ਹੈਂ ॥",
     "english": "You lead kings",
-    "start": 942.305,
-    "end": 943.267
+    "start": 1010.62,
+    "end": 1011.56
   },
   {
     "id": 733,
@@ -6593,8 +6593,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਸਰਬ ਪਾਇਕ ਹੈਂ ॥੧੮੧॥",
     "english": "All serve You",
-    "start": 943.267,
-    "end": 944.405
+    "start": 1011.56,
+    "end": 1013.02
   },
   {
     "id": 734,
@@ -6602,8 +6602,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਭਵ ਭੰਜਨ ਹੈਂ ॥",
     "english": "You break the cycle of worldly existence",
-    "start": 944.405,
-    "end": 945.337
+    "start": 1013.02,
+    "end": 1014.02
   },
   {
     "id": 735,
@@ -6611,8 +6611,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਰਿ ਗੰਜਨ ਹੈਂ ॥",
     "english": "You crush enemies",
-    "start": 945.337,
-    "end": 946.515
+    "start": 1014.02,
+    "end": 1015.3
   },
   {
     "id": 736,
@@ -6620,8 +6620,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਰਿਪੁ ਤਾਪਨ ਹੈਂ ॥",
     "english": "You torment adversaries",
-    "start": 946.515,
-    "end": 947.527
+    "start": 1015.3,
+    "end": 1016.26
   },
   {
     "id": 737,
@@ -6629,8 +6629,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਜਪੁ ਜਾਪਨ ਹੈਂ ॥੧੮੨॥",
     "english": "You inspire remembrance",
-    "start": 947.527,
-    "end": 948.705
+    "start": 1016.26,
+    "end": 1017.6
   },
   {
     "id": 738,
@@ -6638,8 +6638,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਅਕਲੰ ਕ੍ਰਿਤ ਹੈਂ ॥",
     "english": "You act while remaining undivided",
-    "start": 948.705,
-    "end": 949.697
+    "start": 1017.6,
+    "end": 1018.5
   },
   {
     "id": 739,
@@ -6647,8 +6647,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਸਰਬਾ ਕ੍ਰਿਤ ਹੈਂ ॥",
     "english": "You make everything",
-    "start": 949.697,
-    "end": 950.835
+    "start": 1018.5,
+    "end": 1019.76
   },
   {
     "id": 740,
@@ -6656,8 +6656,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਕਰਤਾ ਕਰ ਹੈਂ ॥",
     "english": "You are the maker of makers",
-    "start": 950.835,
-    "end": 951.787
+    "start": 1019.76,
+    "end": 1020.72
   },
   {
     "id": 741,
@@ -6665,8 +6665,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਹਰਤਾ ਹਰਿ ਹੈਂ ॥੧੮੩॥",
     "english": "You dissolve even the destroyers",
-    "start": 951.787,
-    "end": 952.905
+    "start": 1020.72,
+    "end": 1022.02
   },
   {
     "id": 742,
@@ -6674,8 +6674,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਪਰਮਾਤਮ ਹੈਂ ॥",
     "english": "You are the supreme Self",
-    "start": 952.905,
-    "end": 953.797
+    "start": 1022.02,
+    "end": 1023.3
   },
   {
     "id": 743,
@@ -6683,8 +6683,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਸਰਬਾਤਮ ਹੈਂ ॥",
     "english": "You are the Self in all",
-    "start": 953.797,
-    "end": 954.985
+    "start": 1023.3,
+    "end": 1024.88
   },
   {
     "id": 744,
@@ -6692,8 +6692,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਆਤਮ ਬਸ ਹੈਂ ॥",
     "english": "You dwell within the soul",
-    "start": 954.985,
-    "end": 955.907
+    "start": 1024.88,
+    "end": 1026.22
   },
   {
     "id": 745,
@@ -6701,8 +6701,8 @@
     "metre": "ਹਰਿਬੋਲਮਨਾ",
     "text": "ਜਸ ਕੇ ਜਸ ਹੈਂ ॥੧੮੪॥",
     "english": "You are the glory within all praise",
-    "start": 955.907,
-    "end": 956.85
+    "start": 1026.22,
+    "end": 1027.82
   },
   {
     "id": 746,
@@ -6710,8 +6710,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥",
     "english": "Bhujang Prayat · a metre with a flowing, serpent-like motion",
-    "start": 956.85,
-    "end": 959.955
+    "start": 1027.82,
+    "end": 1029.66
   },
   {
     "id": 747,
@@ -6719,8 +6719,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਸੂਰਜ ਸੂਰਜੇ ਨਮੋ ਚੰਦ੍ਰ ਚੰਦ੍ਰੇ ॥",
     "english": "I bow to You, the sun within the sun and moon within the moon",
-    "start": 959.955,
-    "end": 962.565
+    "start": 1029.66,
+    "end": 1032.32
   },
   {
     "id": 748,
@@ -6728,8 +6728,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਰਾਜ ਰਾਜੇ ਨਮੋ ਇੰਦ੍ਰ ਇੰਦ੍ਰੇ ॥",
     "english": "I bow to You, king of kings and Indra of Indras",
-    "start": 962.565,
-    "end": 964.975
+    "start": 1032.32,
+    "end": 1035.32
   },
   {
     "id": 749,
@@ -6737,8 +6737,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਅੰਧਕਾਰੇ ਨਮੋ ਤੇਜ ਤੇਜੇ ॥",
     "english": "I bow to You, the darkness and the light within light",
-    "start": 964.975,
-    "end": 967.425
+    "start": 1035.32,
+    "end": 1037.52
   },
   {
     "id": 750,
@@ -6746,8 +6746,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਬ੍ਰਿੰਦ ਬ੍ਰਿੰਦੇ ਨਮੋ ਬੀਜ ਬੀਜੇ ॥੧੮੫॥",
     "english": "I bow to You, the multitude within multitudes and seed of seeds",
-    "start": 967.425,
-    "end": 969.895
+    "start": 1037.52,
+    "end": 1040.02
   },
   {
     "id": 751,
@@ -6755,8 +6755,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਰਾਜਸੰ ਤਾਮਸੰ ਸਾਂਤ ਰੂਪੇ ॥",
     "english": "I bow to You, manifest in activity, darkness and peace",
-    "start": 969.895,
-    "end": 972.455
+    "start": 1040.02,
+    "end": 1042.58
   },
   {
     "id": 752,
@@ -6764,8 +6764,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਪਰਮ ਤੱਤੰ ਅਤੱਤੰ ਸਰੂਪੇ ॥",
     "english": "I bow to You, the highest essence and the One beyond all elements",
-    "start": 972.455,
-    "end": 974.885
+    "start": 1042.58,
+    "end": 1045.1
   },
   {
     "id": 753,
@@ -6773,8 +6773,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਜੋਗ ਜੋਗੇ ਨਮੋ ਗਿਆਨ ਗਿਆਨੇ ॥",
     "english": "I bow to You, the heart of union and wisdom within wisdom",
-    "start": 974.885,
-    "end": 977.295
+    "start": 1045.1,
+    "end": 1047.58
   },
   {
     "id": 754,
@@ -6782,8 +6782,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਮੰਤ੍ਰ ਮੰਤ੍ਰੇ ਨਮੋ ਧਿਆਨ ਧਿਆਨੇ ॥੧੮੬॥",
     "english": "I bow to You, the heart of mantra and meditation",
-    "start": 977.295,
-    "end": 979.735
+    "start": 1047.58,
+    "end": 1050.04
   },
   {
     "id": 755,
@@ -6791,8 +6791,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਜੁਧ ਜੁਧੇ ਨਮੋ ਗਿਆਨ ਗਿਆਨੇ ॥",
     "english": "I bow to You, the power in battle and the wisdom within knowledge",
-    "start": 979.735,
-    "end": 982.065
+    "start": 1050.04,
+    "end": 1052.46
   },
   {
     "id": 756,
@@ -6800,8 +6800,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਭੋਜ ਭੋਜੇ ਨਮੋ ਪਾਨ ਪਾਨੇ ॥",
     "english": "I bow to You, nourishment in food and refreshment in drink",
-    "start": 982.065,
-    "end": 984.485
+    "start": 1052.46,
+    "end": 1054.86
   },
   {
     "id": 757,
@@ -6809,8 +6809,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਕਲਹ ਕਰਤਾ ਨਮੋ ਸਾਂਤ ਰੂਪੇ ॥",
     "english": "I bow to You, the source of conflict and embodiment of peace",
-    "start": 984.485,
-    "end": 986.915
+    "start": 1054.86,
+    "end": 1057.44
   },
   {
     "id": 758,
@@ -6818,8 +6818,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਇੰਦ੍ਰ ਇੰਦ੍ਰੇ ਅਨਾਦੰ ਬਿਭੂਤੇ ॥੧੮੭॥",
     "english": "I bow to You, sovereign above Indra, whose glory has no beginning",
-    "start": 986.915,
-    "end": 989.395
+    "start": 1057.44,
+    "end": 1060.04
   },
   {
     "id": 759,
@@ -6827,8 +6827,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਕਲੰਕਾਰ ਰੂਪੇ ਅਲੰਕਾਰ ਅਲੰਕੇ ॥",
     "english": "Present in both blemish and ornament",
-    "start": 989.395,
-    "end": 991.995
+    "start": 1060.04,
+    "end": 1062.64
   },
   {
     "id": 760,
@@ -6836,8 +6836,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮੋ ਆਸ ਆਸੇ ਨਮੋ ਬਾਂਕ ਬੰਕੇ ॥",
     "english": "I bow to You, hope behind hope and beauty within beauty",
-    "start": 991.995,
-    "end": 994.625
+    "start": 1062.64,
+    "end": 1065.22
   },
   {
     "id": 761,
@@ -6845,8 +6845,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਭੰਗੀ ਸਰੂਪੇ ਅਨੰਗੀ ਅਨਾਮੇ ॥",
     "english": "Unbreakable, bodiless and beyond names",
-    "start": 994.625,
-    "end": 997.135
+    "start": 1065.22,
+    "end": 1067.82
   },
   {
     "id": 762,
@@ -6854,8 +6854,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਤ੍ਰਿਭੰਗੀ ਤ੍ਰਿਕਾਲੇ ਅਨੰਗੀ ਅਕਾਮੇ ॥੧੮੮॥",
     "english": "Beyond the three times, without body or desire",
-    "start": 997.135,
-    "end": 999.46
+    "start": 1067.82,
+    "end": 1069.9
   },
   {
     "id": 763,
@@ -6863,8 +6863,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਏਕ ਅਛਰੀ ਛੰਦ ॥",
     "english": "one syllable",
-    "start": 999.46,
-    "end": 1002.125
+    "start": 1069.9,
+    "end": 1071.7
   },
   {
     "id": 764,
@@ -6872,8 +6872,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਜੈ ॥",
     "english": "Invincible",
-    "start": 1002.125,
-    "end": 1002.597
+    "start": 1071.7,
+    "end": 1072.78
   },
   {
     "id": 765,
@@ -6881,8 +6881,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਲੈ ॥",
     "english": "Indissoluble",
-    "start": 1002.597,
-    "end": 1003.037
+    "start": 1072.78,
+    "end": 1073.24
   },
   {
     "id": 766,
@@ -6890,8 +6890,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਭੈ ॥",
     "english": "Fearless",
-    "start": 1003.037,
-    "end": 1003.487
+    "start": 1073.24,
+    "end": 1073.58
   },
   {
     "id": 767,
@@ -6899,8 +6899,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਬੈ ॥੧੮੯॥",
     "english": "Imperishable",
-    "start": 1003.487,
-    "end": 1004.215
+    "start": 1073.58,
+    "end": 1074.38
   },
   {
     "id": 768,
@@ -6908,8 +6908,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਭੂ ॥",
     "english": "Self-existent",
-    "start": 1004.215,
-    "end": 1004.657
+    "start": 1074.38,
+    "end": 1074.88
   },
   {
     "id": 769,
@@ -6917,8 +6917,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਜੂ ॥",
     "english": "Unborn",
-    "start": 1004.657,
-    "end": 1005.017
+    "start": 1074.88,
+    "end": 1075.3
   },
   {
     "id": 770,
@@ -6926,8 +6926,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਨਾਸ ॥",
     "english": "Imperishable",
-    "start": 1005.017,
-    "end": 1005.457
+    "start": 1075.3,
+    "end": 1075.92
   },
   {
     "id": 771,
@@ -6935,8 +6935,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਕਾਸ ॥੧੯੦॥",
     "english": "Sky",
-    "start": 1005.457,
-    "end": 1006.135
+    "start": 1075.92,
+    "end": 1076.9
   },
   {
     "id": 772,
@@ -6944,8 +6944,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਗੰਜ ॥",
     "english": "Invincible",
-    "start": 1006.135,
-    "end": 1006.567
+    "start": 1076.9,
+    "end": 1077.3
   },
   {
     "id": 773,
@@ -6953,8 +6953,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਭੰਜ ॥",
     "english": "Unbreakable",
-    "start": 1006.567,
-    "end": 1007.047
+    "start": 1077.3,
+    "end": 1077.78
   },
   {
     "id": 774,
@@ -6962,8 +6962,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਲੱਖ ॥",
     "english": "Unseen",
-    "start": 1007.047,
-    "end": 1007.447
+    "start": 1077.78,
+    "end": 1078.34
   },
   {
     "id": 775,
@@ -6971,8 +6971,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਭੱਖ ॥੧੯੧॥",
     "english": "Not consumed",
-    "start": 1007.447,
-    "end": 1008.175
+    "start": 1078.34,
+    "end": 1079.2
   },
   {
     "id": 776,
@@ -6980,8 +6980,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਕਾਲ ॥",
     "english": "Timeless",
-    "start": 1008.175,
-    "end": 1008.637
+    "start": 1079.2,
+    "end": 1079.7
   },
   {
     "id": 777,
@@ -6989,8 +6989,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਦਿਆਲ ॥",
     "english": "Compassionate",
-    "start": 1008.637,
-    "end": 1009.067
+    "start": 1079.7,
+    "end": 1080.18
   },
   {
     "id": 778,
@@ -6998,8 +6998,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਲੇਖ ॥",
     "english": "Indescribable",
-    "start": 1009.067,
-    "end": 1009.477
+    "start": 1080.18,
+    "end": 1080.68
   },
   {
     "id": 779,
@@ -7007,8 +7007,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਭੇਖ ॥੧੯੨॥",
     "english": "Beyond attire",
-    "start": 1009.477,
-    "end": 1010.195
+    "start": 1080.68,
+    "end": 1081.72
   },
   {
     "id": 780,
@@ -7016,8 +7016,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਨਾਮ ॥",
     "english": "Beyond names",
-    "start": 1010.195,
-    "end": 1010.607
+    "start": 1081.72,
+    "end": 1082.26
   },
   {
     "id": 781,
@@ -7025,8 +7025,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਕਾਮ ॥",
     "english": "Desireless",
-    "start": 1010.607,
-    "end": 1011.077
+    "start": 1082.26,
+    "end": 1082.82
   },
   {
     "id": 782,
@@ -7034,8 +7034,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਗਾਹ ॥",
     "english": "Unfathomable",
-    "start": 1011.077,
-    "end": 1011.457
+    "start": 1082.82,
+    "end": 1083.28
   },
   {
     "id": 783,
@@ -7043,8 +7043,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਢਾਹ ॥੧੯੩॥",
     "english": "Indestructible",
-    "start": 1011.457,
-    "end": 1012.105
+    "start": 1083.28,
+    "end": 1084.34
   },
   {
     "id": 784,
@@ -7052,8 +7052,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਨਾਥੇ ॥",
     "english": "Without any master",
-    "start": 1012.105,
-    "end": 1012.557
+    "start": 1084.34,
+    "end": 1084.94
   },
   {
     "id": 785,
@@ -7061,8 +7061,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਪ੍ਰਮਾਥੇ ॥",
     "english": "Destroyer",
-    "start": 1012.557,
-    "end": 1012.937
+    "start": 1084.94,
+    "end": 1085.66
   },
   {
     "id": 786,
@@ -7070,8 +7070,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਜੋਨੀ ॥",
     "english": "Beyond birth",
-    "start": 1012.937,
-    "end": 1013.487
+    "start": 1085.66,
+    "end": 1086.28
   },
   {
     "id": 787,
@@ -7079,8 +7079,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਮੋਨੀ ॥੧੯੪॥",
     "english": "Beyond silence",
-    "start": 1013.487,
-    "end": 1014.155
+    "start": 1086.28,
+    "end": 1087.18
   },
   {
     "id": 788,
@@ -7088,8 +7088,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਨ ਰਾਗੇ ॥",
     "english": "No attachment binds You",
-    "start": 1014.155,
-    "end": 1014.537
+    "start": 1087.18,
+    "end": 1087.82
   },
   {
     "id": 789,
@@ -7097,8 +7097,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਨ ਰੰਗੇ ॥",
     "english": "No colour defines You",
-    "start": 1014.537,
-    "end": 1015.107
+    "start": 1087.82,
+    "end": 1088.46
   },
   {
     "id": 790,
@@ -7106,8 +7106,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਨ ਰੂਪੇ ॥",
     "english": "No shape confines You",
-    "start": 1015.107,
-    "end": 1015.477
+    "start": 1088.46,
+    "end": 1089.12
   },
   {
     "id": 791,
@@ -7115,8 +7115,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਨ ਰੇਖੇ ॥੧੯੫॥",
     "english": "No line can trace You",
-    "start": 1015.477,
-    "end": 1016.245
+    "start": 1089.12,
+    "end": 1090.08
   },
   {
     "id": 792,
@@ -7124,8 +7124,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਕਰਮੰ ॥",
     "english": "Beyond karma",
-    "start": 1016.245,
-    "end": 1016.747
+    "start": 1090.08,
+    "end": 1090.58
   },
   {
     "id": 793,
@@ -7133,8 +7133,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਭਰਮੰ ॥",
     "english": "Free of doubt",
-    "start": 1016.747,
-    "end": 1017.247
+    "start": 1090.58,
+    "end": 1091.16
   },
   {
     "id": 794,
@@ -7142,8 +7142,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਗੰਜੇ ॥",
     "english": "Invincible",
-    "start": 1017.247,
-    "end": 1017.717
+    "start": 1091.16,
+    "end": 1091.92
   },
   {
     "id": 795,
@@ -7151,8 +7151,8 @@
     "metre": "ਏਕ ਅਛਰੀ",
     "text": "ਅਲੇਖੇ ॥੧੯੬॥",
     "english": "Beyond description",
-    "start": 1017.717,
-    "end": 1018.2
+    "start": 1091.92,
+    "end": 1092.88
   },
   {
     "id": 796,
@@ -7160,8 +7160,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ ਛੰਦ ॥",
     "english": "Bhujang Prayat · a metre with a flowing, serpent-like motion",
-    "start": 1018.2,
-    "end": 1020.605
+    "start": 1092.88,
+    "end": 1094.9
   },
   {
     "id": 797,
@@ -7169,8 +7169,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨਮਸਤੁਲ ਪ੍ਰਨਾਮੇ ਸਮਸਤੁਲ ਪ੍ਰਣਾਸੇ ॥",
     "english": "I bow in reverence to the One who dissolves all",
-    "start": 1020.605,
-    "end": 1023.095
+    "start": 1094.9,
+    "end": 1097.7
   },
   {
     "id": 798,
@@ -7178,8 +7178,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਗੰਜੁਲ ਅਨਾਮੇ ਸਮਸਤੁਲ ਨਿਵਾਸੇ ॥",
     "english": "Invincible and nameless, You dwell within all",
-    "start": 1023.095,
-    "end": 1025.535
+    "start": 1097.7,
+    "end": 1100.3
   },
   {
     "id": 799,
@@ -7187,8 +7187,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਨ੍ਰਿਕਾਮੰ ਬਿਭੂਤੇ ਸਮਸਤੁਲ ਸਰੂਪੇ ॥",
     "english": "Free of desire, Your splendour appears in every form",
-    "start": 1025.535,
-    "end": 1028.055
+    "start": 1100.3,
+    "end": 1103.04
   },
   {
     "id": 800,
@@ -7196,8 +7196,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਕੁਕਰਮੰ ਪ੍ਰਣਾਸੀ ਸੁਧਰਮੰ ਬਿਭੂਤੇ ॥੧੯੭॥",
     "english": "You destroy wrongdoing and reveal the glory of righteousness",
-    "start": 1028.055,
-    "end": 1030.605
+    "start": 1103.04,
+    "end": 1105.8
   },
   {
     "id": 801,
@@ -7205,8 +7205,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਦਾ ਸੱਚਿਦਾਨੰਦ ਸੱਤ੍ਰੰ ਪ੍ਰਣਾਸੀ ॥",
     "english": "Eternal truth, consciousness and bliss, You overcome all hostility",
-    "start": 1030.605,
-    "end": 1033.095
+    "start": 1105.8,
+    "end": 1109.02
   },
   {
     "id": 802,
@@ -7214,8 +7214,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਕਰੀਮੁਲ ਕੁਨਿੰਦਾ ਸਮਸਤੁਲ ਨਿਵਾਸੀ ॥",
     "english": "Generous Creator, You dwell in everyone",
-    "start": 1033.095,
-    "end": 1035.435
+    "start": 1109.02,
+    "end": 1111.74
   },
   {
     "id": 803,
@@ -7223,8 +7223,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਅਜਾਇਬ ਬਿਭੂਤੇ ਗਜਾਇਬ ਗਨੀਮੇ ॥",
     "english": "Your glory inspires wonder and Your might astonishes opponents",
-    "start": 1035.435,
-    "end": 1037.895
+    "start": 1111.74,
+    "end": 1114.32
   },
   {
     "id": 804,
@@ -7232,8 +7232,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਹਰੀਅੰ ਕਰੀਅੰ ਕਰੀਮਲੁ ਰਹੀਮੇ ॥੧੯੮॥",
     "english": "You dissolve and create, generous and merciful",
-    "start": 1037.895,
-    "end": 1040.115
+    "start": 1114.32,
+    "end": 1116.92
   },
   {
     "id": 805,
@@ -7241,8 +7241,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਚੱਤ੍ਰ ਚੱਕ੍ਰ ਵਰਤੀ ਚੱਤ੍ਰ ਚੱਕ੍ਰ ਭੁਗਤੇ ॥",
     "english": "In all four directions You are present and experience everything",
-    "start": 1040.115,
-    "end": 1042.785
+    "start": 1116.92,
+    "end": 1119.58
   },
   {
     "id": 806,
@@ -7250,8 +7250,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸੁਯੰਭਵ ਸੁਭੰ ਸਰਬਦਾ ਸਰਬ ਜੁਗਤੇ ॥",
     "english": "Self-existent and auspicious, You are always united with all",
-    "start": 1042.785,
-    "end": 1045.145
+    "start": 1119.58,
+    "end": 1122.46
   },
   {
     "id": 807,
@@ -7259,8 +7259,8 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਦੁਕਾਲੰ ਪ੍ਰਣਾਸੀ ਦਿਆਲੰ ਸਰੂਪੇ ॥",
     "english": "You remove calamity and embody compassion",
-    "start": 1045.145,
-    "end": 1047.765
+    "start": 1122.46,
+    "end": 1125.14
   },
   {
     "id": 808,
@@ -7268,7 +7268,7 @@
     "metre": "ਭੁਜੰਗ ਪ੍ਰਯਾਤ",
     "text": "ਸਦਾ ਅੰਗ ਸੰਗੇ ਅਭੰਗੰ ਬਿਭੂਤੇ ॥੧੯੯॥",
     "english": "You are always here beside us, Your splendour forever unbroken",
-    "start": 1047.765,
-    "end": 1050
+    "start": 1125.14,
+    "end": 1128.9
   }
 ]
