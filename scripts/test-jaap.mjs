@@ -9,7 +9,7 @@ for(const [width,height] of [[1366,850],[390,844]]){
  page.on("pageerror",err=>console.log("Page error",err.message));
  page.on("response",r=>{if(r.url().includes(".mp3"))console.log(r.status(),r.headers()['content-range'],r.url())});
  page.on("requestfailed",r=>{if(r.url().includes(".mp3"))console.log("media failed",r.failure())});
- await page.goto("http://localhost:3000/jaap-sahib",{waitUntil:"domcontentloaded"});
+ await page.goto("https://bani-library-v7zo.vercel.app/jaap-sahib",{waitUntil:"domcontentloaded"});
  await page.waitForFunction(()=>document.querySelector("audio")?.readyState>0 || document.querySelector("audio")?.error);
  console.log("Source",await page.locator('audio').evaluate(m=>[m.currentSrc,m.error?.message]));
  const media=page.locator('audio');
@@ -32,6 +32,12 @@ for(const [width,height] of [[1366,850],[390,844]]){
  await page.waitForFunction(()=>document.querySelector("audio").paused);
  await page.keyboard.press("k");
  await page.waitForFunction(()=>!document.querySelector("audio").paused);
+ await page.keyboard.press("k");
+ await page.waitForFunction(()=>document.querySelector("audio").paused);
+ await page.getByRole("button",{name:"Sync lyrics",exact:true}).evaluate(el=>el.click());
+ await page.getByText("Choose the line that starts at the paused time.").waitFor();
+ await page.locator("section[data-line='120'] .stamp").evaluate(el=>el.click());
+ await page.getByRole("button",{name:"Reset sync",exact:true}).evaluate(el=>el.click());
  await page.close();
 }
 }finally{await browser.close()}

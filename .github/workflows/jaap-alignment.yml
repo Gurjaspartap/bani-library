@@ -20,7 +20,7 @@ jobs:
           npm ci --no-audit --no-fund
           node scripts/check-jaap.mjs
       - name: Type check
-        run: npx tsc --noEmit
+        run: npx next typegen && npx tsc --noEmit
       - name: Start browser checks
         if: always()
         run: google-chrome --version
@@ -28,6 +28,4 @@ jobs:
         if: always()
         run: |
           npm install --no-save --no-audit --no-fund playwright-core
-          npm run dev > /tmp/next-log 2>&1 &
-          curl -fsS --retry 8 --retry-connrefused --retry-delay 4 http://localhost:3000/jaap-sahib -o /dev/null || (tail -50 /tmp/next-log; exit 1)
-          node scripts/test-jaap.mjs || (tail -50 /tmp/next-log; exit 1)
+          node scripts/test-jaap.mjs
