@@ -52,7 +52,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
   const [browsing, setBrowsing] = useState(false);
   const [index, select] = useState(0);
   const [follow, setFollow] = useState(true);
-  const {mode,controls,attrs}=useReaderMode(glossary,next=>{
+  const {mode,controls,toggleFullscreen,attrs}=useReaderMode(glossary,next=>{
     if(next==="plain")audio.current?.pause();
     if(next!=="inline")setSyncing(false);
   });
@@ -188,6 +188,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
 
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
+      if (shortcutHelp) {if (e.key === "Escape") {e.preventDefault();setShortcutHelp(false);}return;}
       if (e.defaultPrevented || e.isComposing || e.ctrlKey || e.metaKey || e.altKey || document.querySelector("dialog[open]")) return;
       const target = e.target instanceof HTMLElement ? e.target : null;
       if (target?.closest("input, select, textarea, [contenteditable], audio, video")) return;
@@ -210,6 +211,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
         }
         case "arrowup": jump(Math.max(0,index-1)); break;
         case "arrowdown": jump(Math.min(lines.length-1,index+1)); break;
+        case "f": toggleFullscreen();break;
         case "m": media.muted=!media.muted;setMuted(media.muted);break;
         case "[": case "]": {
           const options=[.6,.8,1,1.2,1.5];
@@ -392,7 +394,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
     {shortcutHelp && <div className="shortcut-overlay" role="presentation" onMouseDown={e=>{if(e.target===e.currentTarget)setShortcutHelp(false)}}>
       <section className="shortcut-panel" role="dialog" aria-modal="true" aria-label="Keyboard shortcuts">
         <h2>Keyboard shortcuts</h2>
-        <p>Space / K — Play or pause<br/>← / → — Seek 5 seconds<br/>↑ / ↓ — Previous / next line<br/>M — Mute or unmute ({muted?"muted":"unmuted"})<br/>[ / ] — Playback speed<br/>R — Repeat current line<br/>W — Word meanings<br/>S — Return to synced line<br/>? — Show this guide</p>
+        <p>Space / K — Play or pause<br/>← / → — Seek 5 seconds<br/>↑ / ↓ — Previous / next line<br/>F — Toggle full screen<br/>Esc — Close shortcuts / exit full screen<br/>M — Mute or unmute ({muted?"muted":"unmuted"})<br/>[ / ] — Playback speed<br/>R — Repeat current line<br/>W — Word meanings<br/>S — Return to synced line<br/>? — Show this guide</p>
         <button type="button" autoFocus onClick={()=>setShortcutHelp(false)}>Close</button>
       </section>
     </div>}
