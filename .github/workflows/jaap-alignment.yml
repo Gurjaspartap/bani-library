@@ -1,0 +1,30 @@
+name: Check Jaap Sahib alignment
+on:
+  push:
+    branches: [align-jaap-sahib-004]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch spoken paath for temporary alignment
+        run: |
+          curl --proto '=https' -fLsS --retry 2 --max-time 120 -D headers -o "$RUNNER_TEMP/jaap.mp3" 'https://gurmatveechar.com/audios/Gurbani_Ucharan/Kabaal_Singh_%28Hazoor_Sahib_wale%29/Sri_Dasam_Granth_Sahib_%28Hazoor_Sahib_Bir%29/004--Kabaal.Singh.Hazoor.Sahib--Sri.Dasam.Granth.Sahib.Paath.Jaap.Sahib.mp3'
+          grep -Ei '^(HTTP/|Content-Length|Accept-Ranges|Content-Type)' headers
+          sha256sum "$RUNNER_TEMP/jaap.mp3"
+      - name: Install alignment dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q uroman numpy
+      - name: Measure word starts
+        run: python -u scripts/jaap-alignment.py "$RUNNER_TEMP/jaap.mp3"
