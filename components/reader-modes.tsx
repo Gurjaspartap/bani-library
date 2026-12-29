@@ -80,7 +80,7 @@ export function useReaderMode(glossary:Record<string,string>,onChange?:(mode:Mod
     <strong lang="pa">{entry.word}</strong><span lang="en">{entry.note}</span>
     <button aria-label="Close meaning" onClick={()=>show(undefined)}><X size={18}/></button>
   </div>}</>;
-  return {mode,controls,attrs:{...(full?gesture:{}),"data-mode":mode,"data-full":full}};
+  return {mode,controls,toggleFullscreen:expand,attrs:{...(full?gesture:{}),"data-mode":mode,"data-full":full}};
 }
 
 export function LineNote({line,n,note}:{line:string;n:number;note?:string}){
