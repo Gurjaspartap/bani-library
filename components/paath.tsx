@@ -3,7 +3,7 @@
 import {LineNote,WordTokens,useReaderMode} from "./reader-modes";
 import ReadingTheme from "@/components/ReadingTheme";
 import Link from "next/link";
-import {retime, type Marks} from "@/lib/retime";
+import {retime, retimeToDuration, type Marks} from "@/lib/retime";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { BookOpen, Pause, Play, SkipBack, SkipForward, Plus, Keyboard } from "lucide-react";
 import "./paath.css";
@@ -24,6 +24,7 @@ type Props = {
   references?: string[];
   studyWords?: English;
   wordLines?: string[];
+  allowLocalRecording?: boolean;
 };
 
 function clock(seconds: number) {
@@ -31,12 +32,19 @@ function clock(seconds: number) {
 }
 
 const noGlossary = {};
-export default function Paath({title, name, voice, sources, lines:original, words:rawWords, glossary=noGlossary, textLink, parts, drafts, references,studyWords,wordLines}: Props) {
+export default function Paath({title, name, voice, sources, lines:original, words:rawWords, glossary=noGlossary, textLink, parts, drafts, references,studyWords,wordLines,allowLocalRecording=false}: Props) {
   const [marks, setMarks] = useState<Marks>({});
   const [syncing, setSyncing] = useState(false);
+  const [customAudio,setCustomAudio] = useState<string|null>(null);
+  const [customName,setCustomName] = useState("");
+  const [customDuration,setCustomDuration] = useState<number|null>(null);
+  const customUrl=useRef<string|null>(null);
+  useEffect(()=>()=>{if(customUrl.current)URL.revokeObjectURL(customUrl.current);},[]);
   const end=original.at(-1)?.end ?? 0;
-  const storageKey="paath-sync:"+sources[0]+":"+end;
-  const adjust=useMemo(()=>Object.keys(marks).length ? retime(marks,end) : null,[marks,end]);
+  const storageKey="paath-sync:"+(customName ? "local:"+customName : sources[0])+":"+end;
+  const adjust=useMemo(()=>customAudio
+    ? (customDuration ? retimeToDuration(marks,end,customDuration) : null)
+    : (Object.keys(marks).length ? retime(marks,end) : null),[marks,end,customAudio,customDuration]);
   const lines=useMemo(()=>adjust ? original.map(line=>({...line,
     start:line.start===null ? null : adjust(line.start),
     end:line.end===null ? null : adjust(line.end)
@@ -62,6 +70,26 @@ export default function Paath({title, name, voice, sources, lines:original, word
   const [speed, setSpeed] = useState(1);
   const [muted, setMuted] = useState(false);
   const [error, report] = useState("");
+  function loadLocalRecording(file:File){
+    if(!file.type.startsWith("audio/") && !/\.(mp3|m4a|aac|wav|ogg|opus)$/i.test(file.name)){
+      report("Choose an audio recording such as MP3 or M4A.");return;
+    }
+    audio.current?.pause();
+    if(customUrl.current)URL.revokeObjectURL(customUrl.current);
+    const url=URL.createObjectURL(file);
+    customUrl.current=url;
+    setCustomName([file.name,file.size,file.lastModified].join(":"));
+    setCustomDuration(null);
+    setMarks({});setSyncing(false);setTime(0);setBrowsing(false);
+    readingOpening.current=true;
+    setCustomAudio(url);
+    report("New recording loaded. Timing is an estimate until you align individual lines.");
+  }
+  function restoreOriginalRecording(){
+    audio.current?.pause();setCustomAudio(null);setCustomName("");setCustomDuration(null);
+    setMarks({});setSyncing(false);setTime(0);readingOpening.current=true;
+    report("");
+  }
   function saveMarks(next: Marks) {
     setMarks(next);
     setSyncing(false);
@@ -277,19 +305,26 @@ export default function Paath({title, name, voice, sources, lines:original, word
     <button type="button" className="shortcuts-trigger" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts" onClick={()=>setShortcutHelp(true)}><Keyboard size={17}/> Shortcuts</button>
     <nav>
       {parts}
+      {allowLocalRecording && <label className="local-recording">Use clearer recording
+        <input type="file" accept="audio/*,.mp3,.m4a,.wav,.ogg,.opus" aria-label="Choose your own Jaap Sahib recording" onChange={e=>{
+          const file=e.target.files?.[0];if(file)loadLocalRecording(file);e.target.value="";
+        }}/>
+      </label>}
+      {customAudio && <button onClick={restoreOriginalRecording}>Original audio</button>}
       <select aria-label={verses ? "Jump to verse" : "Jump to line"} value={lines[index].verse}
         onChange={e => jump(lines.findIndex(l => l.verse === Number(e.target.value)))}>
         {options}
       </select>
       {english && words && <button aria-pressed={lyrics} onClick={() => {setLyrics(!lyrics); define("");}}>Lyrics</button>}
       <button aria-pressed={follow} onClick={() => {setBrowsing(false); setFollow(!follow);}}>Auto-scroll</button>
-      {english && !verses && <button aria-pressed={syncing} onClick={()=>{
+      {english && (!verses || customAudio) && <button aria-pressed={syncing} onClick={()=>{
         audio.current?.pause();
         setSyncing(!syncing);
         report("");
       }}>{syncing ? "Cancel sync" : "Sync lyrics"}</button>}
       {syncing && <span>Choose the line that starts at the paused time.</span>}
-      {adjust && <button onClick={()=>saveMarks({})}>Reset sync</button>}
+      {adjust && Object.keys(marks).length>0 && <button onClick={()=>saveMarks({})}>Reset sync</button>}
+      {customAudio && <span className="sync-warning" role="status">Your recording · {Object.keys(marks).length} aligned lines · estimated sync</span>}
       <button className="words-toggle" aria-expanded={showWords} aria-controls="meanings"
         onClick={() => toggleWords(!showWords)}>Glossary</button>
     </nav></div>
@@ -347,11 +382,19 @@ export default function Paath({title, name, voice, sources, lines:original, word
     </aside>
     </div>
     <footer>
-      <audio ref={audio} preload="metadata" onPlay={() => {setSyncing(false); setPlaying(true); report("");}}
+      <audio ref={audio} src={customAudio || undefined} preload="metadata" onPlay={() => {setSyncing(false); setPlaying(true); report("");}}
         onPause={() => setPlaying(false)} onError={() => report("Recording unavailable.")}
         onEnded={() => {if (audio.current && loopLine.current !== null) jump(loopLine.current, true);}}
         onLoadedMetadata={e => {
           setDuration(e.currentTarget.duration);
+          if(customAudio){
+            setCustomDuration(e.currentTarget.duration);
+            try {
+              const saved=JSON.parse(localStorage.getItem(storageKey) || "{}");
+              if(retimeToDuration(saved,end,e.currentTarget.duration))setMarks(saved);
+            }catch{ /* Storage may be unavailable. */ }
+            return;
+          }
           if (verses) return;
           try {
             const saved=JSON.parse(localStorage.getItem(storageKey) || "{}");
@@ -359,7 +402,7 @@ export default function Paath({title, name, voice, sources, lines:original, word
           } catch { /* Storage may be unavailable. */ }
         }}
         onTimeUpdate={e => setTime(e.currentTarget.currentTime)}>
-        {sources.map(src => <source key={src} src={src}/>)}
+        {!customAudio && sources.map(src => <source key={src} src={src}/>)}
       </audio>
       {browsing ? <button className="details" onClick={() => setBrowsing(false)}>Back to paath</button> :
         <div className="details">{error || (picked && contextual[picked] && picked+" · "+contextual[picked]) || (index < first ? "Recording begins during line " + (first+1) : [voice,lines[index].metre].filter(Boolean).join(" · "))}</div>}
