@@ -3,19 +3,19 @@
     "id": 1,
     "verse": 1,
     "metre": "Opening",
-    "text": "ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
-    "english": "The One Creator is known through the true Guru’s grace",
-    "start": 6.5,
-    "end": 10.08
+    "text": "ਸ੍ਰੀ ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫਤਹ ॥",
+    "english": "Victory belongs to the wondrous Guru",
+    "start": 0,
+    "end": 6.5
   },
   {
     "id": 2,
     "verse": 1,
     "metre": "Opening",
-    "text": "ਸ੍ਰੀ ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫਤਹ ॥",
-    "english": "Victory belongs to the wondrous Guru",
-    "start": null,
-    "end": null
+    "text": "ੴ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ॥",
+    "english": "The One Creator is known through the true Guru’s grace",
+    "start": 6.5,
+    "end": 10.08
   },
   {
     "id": 3,
